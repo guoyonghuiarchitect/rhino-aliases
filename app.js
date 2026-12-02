@@ -19,16 +19,18 @@ function changed(message='已修改'){revision++;saveState="idle";updateGitHub()
 function download(list){const url=URL.createObjectURL(new Blob([A.exportTxt(list)],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=A.filename();a.click();setTimeout(()=>URL.revokeObjectURL(url),5000);}
 $('#categories').onclick=e=>{
  const b=e.target.closest('[data-category]');if(!b)return;
- const next=b.dataset.category,previous=category;
+ const next=b.dataset.category;
  if(categoryMode!=='official'){
   const group=Yunshang.groups.find(g=>g.id===next||g.children.some(child=>child.id===next));
-  const close=next==='全部快捷键'?Yunshang.groups.every(g=>expandedYunshang.has(g.id)):previous===next&&group&&expandedYunshang.has(group.id);
-  expandedYunshang.clear();collapsedYunshang.clear();
-  if(next==='全部快捷键')Yunshang.groups.forEach(g=>{(close?collapsedYunshang:expandedYunshang).add(g.id);});
-  else if(group){if(close){collapsedYunshang.add(group.id);}else expandedYunshang.add(group.id);}
-  category=close&&next!=='全部快捷键'?'全部快捷键':next;
- }else category=next;
- render();
+  if(next==='全部快捷键'){
+   const close=Yunshang.groups.every(g=>expandedYunshang.has(g.id));
+   Yunshang.groups.forEach(g=>{if(close){expandedYunshang.delete(g.id);collapsedYunshang.add(g.id);}else{expandedYunshang.add(g.id);collapsedYunshang.delete(g.id);}});
+  }else if(group){
+   if(next===group.id&&expandedYunshang.has(group.id)){expandedYunshang.delete(group.id);collapsedYunshang.add(group.id);}
+   else{expandedYunshang.add(group.id);collapsedYunshang.delete(group.id);}
+  }
+ }
+ category=next;render();
 };$('#search').oninput=render;
 $('#exportBtn').onclick=()=>download(entries);$('#importBtn').onclick=()=>$('#file').click();
 $('#file').onchange=async e=>{const file=e.target.files[0];if(!file)return;try{const bytes=new Uint8Array(await file.arrayBuffer());let text;if(bytes[0]===255&&bytes[1]===254)text=new TextDecoder('utf-16le').decode(bytes);else if(bytes[0]===254&&bytes[1]===255)text=new TextDecoder('utf-16be').decode(bytes);else{try{text=new TextDecoder('utf-8',{fatal:true}).decode(bytes);}catch{text=new TextDecoder('gb18030').decode(bytes);}}const parsed=A.parse(text);if(parsed.issues.length)throw Error(parsed.issues.slice(0,12).join('\n')+'\n未载入，请修正后重试。');if(!parsed.entries.length)throw Error('文件没有可识别的别名。');if(!confirm(`已识别 ${parsed.entries.length} 条别名。载入将替换当前资料库，是否继续？`))return;entries=parsed.entries;source=file.name;category='全部快捷键';changed('文件已载入');}catch(err){alert(err.message);}finally{e.target.value='';}};
