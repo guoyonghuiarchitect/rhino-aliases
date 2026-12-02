@@ -458,3 +458,6 @@ aside .sidebar-tools{padding-bottom:22px;margin-bottom:0}
 .category-combo-menu.opens-up::-webkit-scrollbar-track{margin:5px 0 0}
 /* Align the file title's center with the sidebar brand row. */
 @media(min-width:651px){main>.heading{padding-top:20px;padding-bottom:8px}}
+
+/* Five visible rows, unlimited scrollable history. */
+.title-history #versions{max-height:200px;overflow-y:auto;overflow-x:hidden}

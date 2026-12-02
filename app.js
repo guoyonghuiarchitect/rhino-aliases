@@ -37,12 +37,44 @@ async function connectGitHub(config){if(busy||connecting)return false;clearTimeo
 $('#connectBtn').onclick=()=>{if(connection)return sync();const saved=rememberedConnection();return saved&&!connectionNeedsSetup?connectGitHub(saved):openGitHub();};
 $('#githubForm').onsubmit=async e=>{e.preventDefault();if(busy||connecting)return;const f=e.target.elements;const previous=rememberedConnection();const repo=f.owner.value.trim()+'/'+f.repository.value.trim();const token=f.token.value.trim()||(previous?.repo===repo?previous.token:'');if(!token){$('#githubError').textContent='首次连接或更换仓库，请填写访问授权 Token。';return;}const path=f.path.value.trim();if(!path.endsWith('.json')||path.startsWith('/')||path.includes('\\')||path.split('/').some(p=>!p||p==='.'||p==='..')){$('#githubError').textContent='请输入仓库内的 JSON 路径，例如 data/aliases.json。';return;}const submit=e.target.querySelector('button.primary');submit.disabled=true;try{await connectGitHub({repo,branch:f.branch.value.trim(),path,token});}finally{f.token.value='';submit.disabled=false;}};
 $('#disconnectBtn').onclick=()=>{if(busy||connecting)return;clearTimeout(timer);connection=null;localStorage.removeItem(connectionKey);$('#versions').textContent='连接 GitHub 后显示历史版本';$('#moreHistory').hidden=true;$('#githubForm').elements.token.value='';saveState='idle';syncError();updateGitHub();$('#github').close();};
-// Temporary design preview; never persisted or uploaded.
+// Original imported versions remain alongside cloud history.
 function renderLocalHistory(){
  const box=$('#versions');box.replaceChildren();$('#moreHistory').hidden=true;
- for(const version of window.LOCAL_VERSIONS){const div=document.createElement('div');div.className='version';div.textContent=version.source.replace(/\.txt$/i,'');div.tabIndex=0;div.role='button';div.onclick=()=>{entries=A.parse(version.text).entries;source=version.source;category='全部快捷键';if(typeof inlineEditDraft!=='undefined')inlineEditDraft=null;if(typeof newAliasDraft!=='undefined')newAliasDraft=null;render();document.getElementById('versionDropdown').open=false;};div.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();div.click();}};box.append(div);}
+ for(const version of window.LOCAL_VERSIONS){const div=document.createElement('div');div.className='version';div.dataset.date=(version.source.match(/(\d{8})(?=\.txt$)/)||[])[1]||'';div.textContent=version.source.replace(/\.txt$/i,'');div.tabIndex=0;div.role='button';div.onclick=()=>{entries=A.parse(version.text).entries;source=version.source;category='全部快捷键';if(typeof inlineEditDraft!=='undefined')inlineEditDraft=null;if(typeof newAliasDraft!=='undefined')newAliasDraft=null;render();document.getElementById('versionDropdown').open=false;};div.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();div.click();}};box.append(div);}
 }
-async function loadHistory(){const box=$('#versions');try{const commits=await api(`commits?path=${encodeURIComponent(connection.path)}&sha=${encodeURIComponent(connection.branch)}&per_page=20&page=${historyPage}`);if(historyPage===1)box.replaceChildren();if(!commits.length&&historyPage===1)box.textContent='尚无云端历史。';for(const c of commits){const div=document.createElement('div');div.className='version';div.textContent='Cyber-Arc Rhino Aliases '+new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(c.commit.author.date)).replace(/-/g,'');div.tabIndex=0;div.setAttribute('role','button');div.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();div.click();}};div.onclick=async()=>{try{selectedVersion=validData(await api(contentPath()+`?ref=${c.sha}`));$('#versionText').textContent=A.exportTxt(selectedVersion.entries);$('#preview').showModal();}catch(err){status(err.message);}};box.append(div);}$('#moreHistory').hidden=commits.length<20;}catch(err){box.textContent=err.message;}}
+let historyRequest=0;
+async function loadHistory(){
+ const request=++historyRequest,active=connection,box=$('#versions');
+ renderLocalHistory();
+ if(!active)return;
+ const commits=[];
+ try{
+  for(let page=1;;page++){
+   const batch=await api('commits?path='+encodeURIComponent(active.path)+'&sha='+encodeURIComponent(active.branch)+'&per_page=100&page='+page);
+   if(request!==historyRequest||connection!==active)return;
+   commits.push(...batch);
+   if(batch.length<100)break;
+  }
+  const formatter=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'});
+  const timestamp=c=>c.commit.committer?.date||c.commit.author.date;
+  commits.sort((a,b)=>new Date(timestamp(b))-new Date(timestamp(a)));
+  const days=new Set();
+  for(const c of commits){
+   const day=formatter.format(new Date(timestamp(c))).replace(/-/g,'');
+   if(days.has(day))continue;
+   days.add(day);
+   const original=Array.from(box.children).find(el=>el.dataset.date===day);
+   if(original)original.remove();
+   const div=document.createElement('div');div.className='version';div.dataset.date=day;
+   div.textContent='Cyber-Arc Rhino Aliases '+day;div.tabIndex=0;div.setAttribute('role','button');
+   div.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();div.click();}};
+   div.onclick=async()=>{try{selectedVersion=validData(await api(contentPath()+'?ref='+c.sha));$('#versionText').textContent=A.exportTxt(selectedVersion.entries);$('#preview').showModal();}catch(err){status(err.message);}};
+   box.append(div);
+  }
+  Array.from(box.children).sort((a,b)=>b.dataset.date.localeCompare(a.dataset.date)).forEach(el=>box.append(el));
+  $('#moreHistory').hidden=true;
+ }catch(err){if(request===historyRequest&&connection===active)status(err.message);}
+}
 $('#historyBtn').onclick=()=>{if(!connection){renderLocalHistory();return;}historyPage=1;$('#versions').textContent='正在读取历史…';loadHistory();};$('#moreHistory').onclick=()=>{historyPage++;loadHistory();};$('#downloadVersion').onclick=()=>download(selectedVersion.entries);$('#restoreVersion').onclick=()=>{if(!confirm('用此历史版本替换当前资料库，并保存为新版本？'))return;entries=structuredClone(selectedVersion.entries);source=selectedVersion.source;changed('已恢复历史版本');$('#preview').close();};
 window.addEventListener('beforeunload',e=>{if(busy){e.preventDefault();e.returnValue='';}});render();
 
