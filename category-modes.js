@@ -1,0 +1,45 @@
+let categoryMode='official';try{categoryMode=['yunshang','cyberarc'].includes(localStorage.getItem('rhino-category-mode'))?localStorage.getItem('rhino-category-mode'):'official';}catch{}
+const expandedYunshang=new Set(), collapsedYunshang=new Set();
+function categoryName(entry){if(categoryMode==='official')return entry.category;const id=classifyCategory(entry);return Yunshang.leaves.find(l=>l.id===id)?.name||(id==='ys-unmatched'?'未对应':id);}
+function categoryMatches(entry){if(category==='全部快捷键')return true;if(categoryMode==='official')return entry.category===category;const id=classifyCategory(entry),group=Yunshang.groups.find(g=>g.id===category);return group?group.children.some(l=>l.id===id):id===category;}
+function categoryChoices(){return categoryMode==='official'?officialCategories().map(c=>({value:c,label:c})): [...Yunshang.groups.flatMap(g=>g.children.map(l=>({value:l.id,label:l.name,group:g.name}))),{value:'ys-unmatched',label:'未对应'},...customCategories().map(c=>({value:c,label:c}))];}
+function fillCategorySelect(select){select.replaceChildren();let lastGroup='',target=select;for(const item of categoryChoices()){if(item.group&&item.group!==lastGroup){target=document.createElement('optgroup');target.label=item.group;select.append(target);lastGroup=item.group;}if(!item.group)target=select;const option=document.createElement('option');option.value=item.value;option.textContent=item.label;target.append(option);}}
+function renderCategories(){
+ const nav=document.getElementById('categories');
+ const button=(label,value,count)=>`<button class="${category===value?'active':''}" data-category="${escape(value)}"><span class="category-label">${escape(label)}</span><span>${count}</span></button>`;
+ if(categoryMode==='official'){nav.innerHTML=['全部快捷键',...officialCategories()].map(c=>button(c,c,c==='全部快捷键'?entries.length:entries.filter(e=>e.category===c).length)).join('');return;}
+ const counts={};for(const entry of entries){const id=classifyCategory(entry);counts[id]=(counts[id]||0)+1;}
+ const allExpanded=Yunshang.groups.every(g=>expandedYunshang.has(g.id));
+ nav.innerHTML=`<button class="ys-parent ${category==='全部快捷键'?'active':' '}" data-category="全部快捷键" aria-expanded="${allExpanded}"><span class="category-label">全部快捷键</span><span>${entries.length}</span><i aria-hidden="true">${allExpanded?'▾':'▸'}</i></button>`+Yunshang.groups.map(g=>`<div class="ys-group${expandedYunshang.has(g.id)?' expanded':''}" data-group="${g.id}"><button class="ys-parent${category===g.id?' active':''}" data-category="${g.id}" aria-expanded="${expandedYunshang.has(g.id)}"><span class="category-label">${escape(g.name)}</span><span>${g.children.reduce((n,l)=>n+(counts[l.id]||0),0)}</span><i aria-hidden="true">▸</i></button><div class="ys-children">${g.children.map(l=>button(l.name,l.id,counts[l.id]||0)).join('')}</div></div>`).join('')+button('未对应','ys-unmatched',counts['ys-unmatched']||0)+customCategories().map(c=>button(c,c,counts[c]||0)).join('');
+ nav.querySelectorAll('.ys-group').forEach(group=>{group.onpointerenter=()=>{if(collapsedYunshang.has(group.dataset.group))return;group.classList.add('expanded');group.querySelector('.ys-parent').setAttribute('aria-expanded','true');};group.onpointerleave=()=>{collapsedYunshang.delete(group.dataset.group);if(!expandedYunshang.has(group.dataset.group)){group.classList.remove('expanded');group.querySelector('.ys-parent').setAttribute('aria-expanded','false');}};});
+}
+function installCategoryModes(){
+ const footer=document.createElement('div');footer.id='categoryModeSwitch';
+ footer.innerHTML='<button class="mode-current" aria-expanded="false" aria-controls="categoryModeOptions"></button><div id="categoryModeOptions"><button data-mode="official">Rhino office</button><button data-mode="yunshang">Yunshang</button><button data-mode="cyberarc">Cyber-Arc</button></div>';
+ document.querySelector('aside').append(footer);
+ const current=footer.querySelector('.mode-current');
+ const open=value=>{footer.classList.toggle('open',value);current.setAttribute('aria-expanded',String(value));};
+ const update=()=>{current.textContent=categoryMode==='official'?'Rhino office':categoryMode==='cyberarc'?'Cyber-Arc':'Yunshang';footer.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===categoryMode)));};
+ footer.onpointerenter=()=>open(true);footer.onpointerleave=()=>open(false);
+ current.onclick=()=>open(!footer.classList.contains('open'));
+ footer.onkeydown=e=>{if(e.key==='Escape'){open(false);current.focus();}};
+ footer.onfocusout=e=>{if(!footer.contains(e.relatedTarget))open(false);};
+ footer.onclick=e=>{const b=e.target.closest('[data-mode]');if(!b)return;if(b.dataset.mode!==categoryMode){categoryMode=b.dataset.mode;category='全部快捷键';if(categoryMode==='cyberarc'){entries=entries.map(e=>e.cyberArcCategory?e:{...e,cyberArcCategory:e.yunshangCategory||Yunshang.classify(e)});}try{localStorage.setItem('rhino-category-mode',categoryMode);}catch{}update();render();}open(false);};update();
+}
+function categoryField(){return categoryMode==='official'?'category':categoryMode==='cyberarc'?'cyberArcCategory':'yunshangCategory';}
+function classifyCategory(entry){return entry[categoryField()]||Yunshang.classify({...entry,yunshangCategory:undefined});}
+function customCategories(){return [...new Set(entries.map(classifyCategory))].filter(c=>c&&c!=='ys-unmatched'&&!Yunshang.leaves.some(l=>l.id===c));}
+function officialCategories(){return [...new Set([...A.categories,...entries.map(e=>e.category).filter(Boolean)])];}
+function categoryInputValue(entry){const v=categoryMode==='official'?entry.category:classifyCategory(entry);const choice=categoryChoices().find(c=>c.value===v);return localizedCategory(choice?.label||v);}
+function localizedCategory(label){if(document.documentElement.lang==='en'){const officialNames=['File','Edit','View','Curve','Surface','SubD','Solid','Mesh','Drafting','Transform','Tools','Analyze','Render','Panels','Help','Not on menus','Plugins','Custom & unclassified'];const officialIndex=A.categories.indexOf(label);if(officialIndex>=0)return officialNames[officialIndex]||label;const leaf=[...Yunshang.groups,...Yunshang.leaves].find(l=>l.name===label);if(leaf)return leaf.en;if(label==='未对应')return 'Unmatched';}return label;}
+function resolveCategory(value){const v=value.trim();return categoryChoices().find(c=>c.value===v||c.label===v||localizedCategory(c.label)===v)?.value||v;}
+function fillCategoryInput(input){
+ const wrapper=document.createElement('div');wrapper.className='category-combo';input.before(wrapper);wrapper.append(input);input.removeAttribute('list');
+ const arrow=document.createElement('span');arrow.className='category-combo-arrow';arrow.textContent='▾';arrow.setAttribute('aria-hidden','true');wrapper.append(arrow);
+ const menu=document.createElement('div');menu.className='category-combo-menu';menu.hidden=true;wrapper.append(menu);
+ let group='',groupContainer=menu;for(const c of categoryChoices()){if(c.group&&c.group!==group){groupContainer=document.createElement('div');groupContainer.className='category-option-group';menu.append(groupContainer);const heading=document.createElement('div');heading.className='category-combo-group';heading.textContent=localizedCategory(c.group);groupContainer.append(heading);group=c.group;}if(!c.group){groupContainer=menu;group='';}const option=document.createElement('button');option.type='button';if(c.group)option.classList.add('category-child-option');option.textContent=localizedCategory(c.label);option.onmousedown=e=>e.preventDefault();option.onclick=e=>{e.stopPropagation();input.value=localizedCategory(c.label);input.dispatchEvent(new Event('input',{bubbles:true}));menu.hidden=true;input.focus();};groupContainer.append(option);}
+ const open=()=>{menu.hidden=false;const r=input.getBoundingClientRect();menu.style.position='fixed';menu.style.left=r.left+'px';menu.style.width=r.width+'px';const bounds=input.closest('.tablewrap')?.getBoundingClientRect()||{top:0,bottom:window.innerHeight};const up=(r.top+r.bottom)/2>(bounds.top+bounds.bottom)/2;wrapper.classList.toggle('opens-up',up);menu.classList.toggle('opens-up',up);const space=up?r.top-Math.max(8,bounds.top):Math.min(window.innerHeight-8,bounds.bottom)-r.bottom;menu.style.maxHeight=Math.max(40,Math.min(800,space))+'px';menu.style.top=up?'auto':r.bottom+'px';menu.style.bottom=up?(window.innerHeight-r.top)+'px':'auto';};
+ wrapper.onpointerenter=open;wrapper.onpointerleave=()=>menu.hidden=true;arrow.onclick=()=>menu.hidden?open():menu.hidden=true;
+ input.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();e.stopPropagation();open();menu.querySelector('button')?.focus();}else if(e.key==='Escape'&&!menu.hidden){e.preventDefault();e.stopPropagation();menu.hidden=true;}});
+ menu.onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();menu.hidden=true;input.focus();}};
+}

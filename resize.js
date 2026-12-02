@@ -1,0 +1,12 @@
+(()=>{
+const table=document.querySelector('table'),headers=[...table.querySelectorAll('th')],key='cyber-arc-column-widths-category-time-v1';
+const minimums=[110,250,155,235];
+const initial=headers.map(h=>Math.round(h.getBoundingClientRect().width));let widths=initial;
+try{const saved=JSON.parse(localStorage.getItem(key));if(Array.isArray(saved)&&saved.length===headers.length&&saved.every(w=>Number.isFinite(w)&&w>=85&&w<=2000))widths=saved;}catch{}
+const group=document.createElement('colgroup');const cols=headers.map(()=>{const c=document.createElement('col');group.append(c);return c;});table.prepend(group);table.classList.add('resizable');
+function draw(){widths=widths.map((w,i)=>Math.max(minimums[i],w));const available=table.parentElement.clientWidth;const fixed=widths.slice(0,-1).reduce((a,b)=>a+b,0);widths[widths.length-1]=Math.max(minimums.at(-1),available-fixed);cols.forEach((c,i)=>c.style.width=i===cols.length-1?'':widths[i]+'px');table.style.width=Math.max(available,fixed+minimums.at(-1))+'px';headers.forEach((h,i)=>h.querySelector('.column-resizer')?.setAttribute('aria-valuenow',Math.round(widths[i])));}
+function save(){try{localStorage.setItem(key,JSON.stringify(widths));}catch{}}
+headers.slice(0,-1).forEach((h,i)=>{const grip=document.createElement('span');grip.className='column-resizer';grip.tabIndex=0;grip.role='separator';grip.setAttribute('aria-orientation','vertical');grip.setAttribute('aria-label','调整列宽 / Resize column');grip.setAttribute('aria-valuemin',String(minimums[i]));grip.setAttribute('aria-valuemax','2000');grip.title='拖动调整列宽 / Drag to resize';h.append(grip);
+grip.addEventListener('pointerdown',e=>{if(e.button!==0)return;e.preventDefault();e.stopPropagation();const start=e.clientX,original=widths[i];grip.setPointerCapture(e.pointerId);document.body.classList.add('resizing-columns');const move=event=>{widths[i]=Math.max(minimums[i],Math.min(2000,original+event.clientX-start));draw();};const end=()=>{grip.removeEventListener('pointermove',move);grip.removeEventListener('pointerup',end);grip.removeEventListener('pointercancel',end);document.body.classList.remove('resizing-columns');save();};grip.addEventListener('pointermove',move);grip.addEventListener('pointerup',end);grip.addEventListener('pointercancel',end);});
+grip.addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight'].includes(e.key))return;e.preventDefault();widths[i]=Math.max(minimums[i],Math.min(2000,widths[i]+(e.key==='ArrowRight'?16:-16)));draw();save();});});new ResizeObserver(draw).observe(table.parentElement);draw();
+})();

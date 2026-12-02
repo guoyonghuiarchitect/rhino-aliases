@@ -1,0 +1,411 @@
+YSID ToolbarReset
+YS '_4View ZEA
+V _MaxViewport
+B '_SetDisplayMode _Viewport=_Active _Mode=_Wireframe
+N1 '_SetDisplayMode _Viewport=_Active _Mode=_Shaded1
+M '_SetDisplayMode _Viewport=_Active _Mode=_Rendered
+GU ! _Gumball _Toggle
+HI ! _History _Record _Enter
+EX ! _ExtractSrf
+K '_Zoom
+KK '_Zoom _Selected
+SE '_SelCrv
+SW '_SelPt
+SR '_SelSrf
+SQ ! _SelDup
+H ! _Hide
+HH ! _Show
+HJ '_Invert
+HHH ! _ShowSelected
+PO ! _Points
+CV ! _Curve
+XC ! _Polyline
+CC ! _Line _BothSides
+CVV ! _InterpCrv
+CVVV ! _InterpcrvOnSrf
+FU fullscreen
+OP ! _Options
+CF ! _Divide _Pause _Length
+CG ! _Divide
+VF ! _Helix
+VG ! _Spiral
+SD ! _Lock
+DS ! _Unlock
+CU ! _Circle
+VC ! _Pipe _Pause _Cap=_No _Thick=_No
+CVB ! _TweenCurves
+CI ! _Ellipse
+CO ! _Sphere
+CP ! _Ellipsoid
+CJ ! _Rectangle
+CK ! _Polygon _Mode=_Inscribed
+CL ! _Box
+D ! _Scale1D
+DD ! _Scale2D
+DDD ! _Scale
+S ! _Sweep1
+SS ! _Sweep2
+W ! _Revolve _Pause _Pause _Pause  _Output=_Surface
+L ! _Loft
+ZZ ! _Move
+O ! _BooleanSplit
+P ! _Patch
+U ! _Blend
+I ! _PlanarSrf
+J ! _Join
+E ! _Explode
+Y ! _Split
+T ! _Trim
+F ! _FilletEdge _Pause _P=_Yes
+G ! _Mirror _Copy=_Yes
+R ! _Rebuild
+XX ! _Rotate
+BL ! _BlendSrf _ChainEdges
+FG _ExtrudeCrv
+X ! _SetPt
+WW ! _RailRevolve _S
+VB ! _Flip
+FF ! _BlendEdge _Pause _P=_Yes
+A ! _Project
+FFF ! _FilletSrf
+Q ! _Offset _
+QQ ! _OffsetSrf
+UU ! _BlendCrv
+JJ ! _Group
+EE ! _Ungroup
+YY ! _SplitEdge
+TT ! _MergeEdge
+BM ! _DraftAngleAnalysis
+BN ! _Zebra
+YU ! _ExtendSrf
+YK ! _SrfSeam
+SH ! _ShrinkTrimmedSrfToEdge
+BK ! _MatchSrf
+BJ ! _MergeSrf
+DF ! _Fillet _Dynamic=_Yes
+BZ ! _Dim
+FGG _ExtrudeSrf
+AS ! _InsertKnot
+SA ! _RemoveKnot
+ZX ! _DupEdge
+NM ! _Intersect
+AR ! _ArrayPolar
+AT ! _Array
+PL ! _Plane
+TU ! _TurnTable
+UV '_SelU
+VU '_SelV
+YI ! _ExtendDynamic _Type=_Natural
+RR ! _FitCrv
+RRR ! _FitSrf
+JK ! _Cap
+BKK ! _Match
+OO ! _BooleanUnion
+BNM _ShowEdges
+BO ! _CageEdit
+ZD ! _Make2D
+GH ! _Mirror _Pause _Y
+HG ! _Mirror _Pause _X
+AQ ! _Picture
+YII ! _Extend _Enter _Type=_Arc _Pause _ToPoint
+DFF ! _FilletCorners
+AA ! _Pull
+ZXX ! _ExtractIsoCurve
+KL ! _CreateUVCrv
+LK ! _FlowAlongSrf
+TY ! _Untrim _KeepTrimObjects=_No
+WZ ! _TextObject
+XXX ! _Rotate3D
+BB ! _Copy
+DW ! _Orient _Pause _S _A _Copy=_Yes
+DWW ! _Orient3Pt
+LKK ! _Flow
+LJF ! _Twist
+AE ! _ArrayCrv
+UVN ! _MoveUVN
+BX ! _DimAligned
+BC ! _DimAngle
+WQ ! _Bend
+GR ! _Radiate
+DOT ! _Dot
+YD ! _RoundHole
+BOO ! _BoundingBox
+YP ! _Smash
+JE ! _JoinEdge
+ZXXX ! _ExtractWireframe
+BV ! _DimRadius
+BVV ! _Leader
+UI ! _EdgeSrf
+JY ! _MakeUniform
+AQQ _SetObjectDisplayMode
+DE ! _ChangeDegree _Pause _Deformable=_Yes
+WE ! _AreaCentroid
+WEE ! _VolumeCentroid
+QQQ ! _VariableOffsetSrf
+YDD ! _PlaceHole
+QW ! _OffsetCrvOnSrf
+QWW ! _Fin
+YKK ! _CrvSeam
+PLL ! _SrfPt
+DEL ! _RemoveMultiKnot
+VBN ! _CurvatureGraph
+AW ! _ArrayLinear
+GRA grasshopper
+RX ! _SoftMove
+QX ! _Shear
+VBB ! _Dir
+PH ! _Smooth
+DJ ! _Contour
+RT ! _RebuildEdges
+DFFF ! _Chamfer
+XV _Between
+CCV ! _CurveThroughPt
+ERT ! _ConvertToSingleSpans _I _B
+OOO ! _BooleanDifference
+KKK _DollyZoom
+FFFF ! _ChamferEdge _Pause _P=_Yes
+HO ! _HidePt
+HOO ! ShowPt
+HOP ! _InvertPt
+QQQQ ! _Shell
+CZ ! _Line _Normal
+CUU ! _Circle _P _V
+POO ! _CrvStart
+LKKK ! _Splop
+II ! _NetworkSrf
+ZXC ! _CrvDeviation
+PM '_CPlane _3Point
+GUU _GumballReset
+NO Notes
+QA -ViewportProperties _W _R !
+FE ! _FilletEdge _Edit
+DELL ! _RemoveAllNakedMicroEdges
+OV ! _OneView _Enter
+OVV ! _OneView _E _Enter
+VI -ViewCaptureToFile
+ML ! _MeshFromLines _Pause _Pause '_SelLast _ToSubD _D=_Yes _Enter
+MN ! _UnifyMeshNormals
+MF ! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No
+TM ! _ExtractControlPolygon
+TNN ! _ToNurbs _Pause _D=_Yes _Enter _Undo _SetRedrawOff -Layer _O TN-SubD _Enter -ChangeLayer _N TN-SubD _Copy _Pause _InPlace  _ChangeToCurrentLayer -Layer _F TN-SubD _Enter _ToNurbs _Pause _D=_Yes _Enter _SetRedrawOn
+MDD ! _Subdivide _Pause _NoEcho _Undo _SetRedrawOff -Layer _O MD-SudD _Enter -ChangeLayer _N MD-SudD _Copy _Pause _InPlace _Subdivide _Pause Enter _ChangeToCurrentLayer -Layer _F MD-SudD _Enter _SetRedrawOn
+TNM ! _ToSubD _Pause _D=_Yes _Enter
+MQ ! _MeshPlane
+MW ! _MeshBox
+ME ! _MeshCylinder _Solid=_No
+MR ! _MeshSphere
+MT ! _MeshTorus
+FZ ! _BackgroundBitmap _Place _Pause _Pause _Grayscale=_No !
+FX ! _BackgroundBitmap _Remove !
+FC ! _BackgroundBitmap _Move _Pause _Pause !
+FV ! _BackgroundBitmap _Scale _Pause _Pause _Pause !
+MP '_CPlane _World _Top
+ZQ ! _MakePeriodic
+GHH ! _Mirror _Pause _Z
+XQ ! _SubDPlane
+XW ! _SubDBox
+XE ! _SubDCylinder _Solid=_No
+XR ! _SubDSphere
+XT ! _SubDTorus
+XY ! _MultiPipe
+ASD ! _InsertPoint
+AD ! _InsertEdge _Type=_Loop
+AC ! _Crease
+RC ! _RemoveCrease
+SL ! _Slide
+BF ! _Bevel
+BR ! _Bridge
+GT ! _Reflect
+OFF ! _OffsetSubD _Solid=_Yes _Deletelput=_Yes
+JS ! _Stitch
+QU ! _QuadRemesh
+XA _SelectionFilterVertices
+XS _SelectionFilterEdges
+XD _SelectionFilterFaces
+XF _SelectionFilterNone
+TG '_SubDFaceEdgeVertexToggle
+FH ! _BackgroundBitmap _Visible=_No !
+FHH ! _BackgroundBitmap _Visible=_Yes !
+WB ! _PackageManager
+YH ! _-NamedView Save _Pause _Enter
+HY ! _-NamedView _Restore _Pause _Enter
+XCV ! _ContinueCurve
+DDDD ! _ScalePositions
+3DM ! _Rescue3dmFile
+SDD ! _LockViewport
+ET SoftTransform _Enable=_No _Enter
+ER SoftTransform
+Name ! _NamedSelections
+MFF ! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No _A
+DZ ! _Align _Pause _ToCurve
+DX ! _Align _Pause _ToLine
+DC ! _Align _Pause _ToFitPlane
+DV ! _Align _Pause _ToPlane
+DVV ! _Align _Pause _ToPlane _3Point
+IO NoEcho -Options _C _S _C=_No _Enterend
+OI NoEcho -Options _C _S _C=_Yes _Enterend
+BMN ! _ShowEnds
+OL import "C:\Yunshang Rhino8.0 Behaviour package(Windows)20240120\GH\One Line-2.0.gh"
+EEE ! _ExplodeBlock
+KS KeyShotRender
+KU KeyShotUpdate
+SSX ! _SubDSweep2
+SX ! _SubDSweep1
+LX ! _SubDLoft
+MM ! _MakeSubDFriendly
+AV ! _AlignVertices
+JJJ ! _Block
+FUU CommandPrompt _S _T _Enter
+IX ! _Fill
+FB ! _BackgroundBitmap _Align _Pause _Pause _Pause _Pause !
+MG '_SetDisplayMode _Viewport=_Active _Mode=_Ghosted
+BCV ! _DimCurveLength
+TE ! _Text
+JB NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.2 _Enterend
+JM NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=1 _Enterend
+JN NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.6 _Enterend
+KLL ! _ApplyCrv
+WH ! _What
+GI ! _GumballAlignment _CPlane
+GO ! _GumballAlignment _Object
+GP ! _GumballAlignment _World
+GY ! _GumballRelocate _Pause _Pause _Enter
+ST '_SelPolySrf
+GF ! _RadiateFind
+GTT ! _RemoveSymmetry
+YYY ! _Intersect _Pause _SetRedrawOff '_Invert _Split '_SelPt _Enter '_Invert _Delete _SetRedrawOn
+RFG ! _Circle _FitPoints _Pause '_SelLast -Rebuild _D=3 _D=Yes _P _Pause _Enter _ExtrudeCrv _Pause _Solid=_No _B=_No _L=_Yes _Output=_SubD 2 _Enter
+POM '_CPlane _Object
+DQ ! _Distribute
+WX ! _Revolve _Pause _Pause _Pause _Output=_SubD
+JPM ! _ClippingPlane
+SZ ShowZBuffer
+HP ! _HistoryPurge _A
+MD ! _Subdivide
+TN ! _ToNurbs _D=_Yes
+SY '_SelMesh
+SU '_SelSubD
+BFF !_SubdExpandEdges
+DAC DivideAlongCreases
+HHM ShowRenderMesh
+HM HideRenderMesh
+EM ExtractRenderMesh
+HF ! _Heightfield
+XH ! _SetPerFaceColorByFacePack
+XHH ! _RemovePerFaceColors _Pause _Enter
+XN ! _Xnurbs
+ADD ! _Inset
+OK import "C:\Yunshang Rhino8.0 Behaviour package(Windows)20240120\GH\Hole array-AT2.0.gh"
+GH2 _NoEcho _SetRedrawOff -Squish _Enter _SplitSeams=_No _Enter  _SelLast -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn
+GH1 _NoEcho _SetRedrawOff -Mesh _Pause _D _A _Angle=2 _AspectRatio=1 _Enter _Enter _SelLast  -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn
+GH3 _NoEcho _SetRedrawOff -_Layer _F Mesh _Enter _SetRedrawOn
+GH4 _NoEcho _SetRedrawOff -_Layer _O Mesh _Enter _SetRedrawOn
+TMM ! _Mesh
+M2 -Squish _Enter _SplitSeams=_No _Enter
+OKK import "C:\Yunshang Rhino8.0 Behaviour package(Windows)20240120\GH\Hole array-AR2.0.gh"
+LKJ import "C:\Yunshang Rhino8.0 Behaviour package(Windows)20240120\GH\FlowAlongSrf-2.0.gh"
+ZXM ! _DupMeshEdge
+YYYY ! _SplitDisjointMesh
+OPS ! _Containers
+BVC ! _DimVolume
+PP ! _PushPull
+YR ! _SplitRefitSurface _CreateBeziers=_Yes _Deletelput=_Yes _Pause _Pause _Degree=5
+ACC ! _SubDCrease
+ES EnscapeStartCommand
+STL ShrinkWrap
+PMC ! _Hatch
+AM '_AutoAlignCPlane _Enabled _Enter
+YUU ! _ExtendTrimmedSrf
+RH RhinoHair
+CZZ ! _Line _Normal
+MK ! _ExtractControlPolygon
+PMM '_CPlane _World _Top
+SF SelectionFilter
+GXY ! _Reflect
+QUAD ! _QuadRemesh
+LL _Box
+CH ! _Cylinder
+FZZ ! _BackgroundBitmap _Grayscale=_No !
+JPL ! _ClippingPlane
+DG _Line _Normal _Pause _Pause 0.001 _NoEcho _Plane a '_SelLast 0 10 10 SetRedrawOff _SelLast '_CPlane _Object _Move v '_SelLast 0 200 _CPlane _World _Top _SelNone _SelSmall 0.01 Delete Enter SetRedrawOn
+S1 '_SelSubD
+YX .X 0
+CB circle
+AB _ApplyBoxMapping
+ABB _MatchMapping
+S2 '_SelMesh
+SQQ '_SelBlockInstance
+MA _MatchProperties
+PU Purge
+VV _-ViewportProperties _Projection _Toggle _Parallel
+Z1 '_CPlane
+Z2 '_CPlane _3POINT
+MB _MeshBox
+X1 ! _-SetPt XSet=Yes YSet=No ZSet=No Alignment=World
+X2 ! _-SetPt XSet=No YSet=Yes ZSet=No Alignment=World
+X3 ! _-SetPt XSet=No YSet=No ZSet=Yes Alignment=World
+TC _MatchLayer
+S0 _Select _Pause _SelNone _-SelLayer _Pick _SelPrev _Enter _Isolate _SelNone
+CCC CloseCrv
+LA '_lasso
+MWW _MappingWidget
+E3 EnscapeEnableOrDisableCameraSyncCommand
+E1 EnscapeOpenMaterialEditorCommand
+E2 EnscapeOpenAssetLibraryBrowserCommand
+E4 Sun
+VVV _-ViewportProperties _Projection _TwoPointPerspective
+VVA _PerspectiveAngle
+GG _Slide
+exx _Silhouette
+MJ Area
+S4 '_SelDim
+NN '_SetDisplayMode _Shaded2
+S3 '_SelLight
+V1 '_SetDisplayMode _Viewport=_Active _Mode=_Arctic
+CD Length
+B1 block
+B2 blockmanager
+STT SelText
+V2 '_SetDisplayMode _Viewport=_Active _Mode=_Diagram
+V3 '_SetDisplayMode _Viewport=_Active _Mode=_Ghosted
+P0 _DisableClippingPlane
+P9 _EnableClippingPlane
+CTC ChangeToCurrentLayer
+SC SelClippingPlane
+S5 '_SelLayer
+Q1 '_SetView _Wrold _Top
+Q2 '_SetView _Wrold _Left
+Q3 '_SetView _Wrold _Front
+Q11 '_SetView _Wrold _Perspective
+Q22 '_SetView _Wrold _Right
+Q33 '_SetView _Wrold _Back
+V5 '_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive
+V11 '_SetDisplayMode _Viewport=_Active _Mode=_ArcticLines
+V4 '_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines
+VRI '_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive
+VR _vrayRender
+RV !_vrayRender Interactive
+N '_SetDisplayMode _Viewport=_Active _Mode=_Shaded
+ESS ! _ExtractLineTypeSegments
+ESOP EnscapeOpenGeneralSettingsCommand
+EOP EnscapeOpenGeneralSettingsCommand
+MC _MergeCoplanarFace
+MCC _MergeAllCoplanarFaces
+EED _ExtrudeSubD
+A1 _Isometric _NE
+A2 _Isometric _NW
+A3 _Isometric _SE
+A4 _Isometric _SW
+R1 ! _vrayRender Interactive
+NL _Line _Normal _Pause
+C2 Crv2View
+WS worksession
+W1 _selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _save
+W2 _selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _save
+W3 _selall _ExplodeBlock _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _Purge _save
+T1 ! _ToSubD _Pause _D=_Yes _Enter _ExtractControlPolygon
+T2 ! _Explode _UnifyMeshNormals _join
+Y6 ! _Split _Point
+M1 '_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines
+DB ! _Align _Pause _B
+APM ApplyPlanarMapping
