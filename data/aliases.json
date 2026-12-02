@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "categoryScheme": "rhino8-menu-v1",
-  "source": "Cyber-Arc Rhino Aliases 20261026.txt",
+  "source": "Cyber-Arc Rhino Aliases 20261202.txt",
   "entries": [
     {
-      "id": "a0",
+      "id": "remote-0",
       "alias": "YSID",
       "macro": "ToolbarReset",
       "separator": " ",
@@ -14,7 +14,7 @@
       "command": "ToolbarReset"
     },
     {
-      "id": "a1",
+      "id": "remote-1",
       "alias": "YS",
       "macro": "'_4View ZEA",
       "separator": " ",
@@ -24,7 +24,7 @@
       "command": "4View"
     },
     {
-      "id": "a2",
+      "id": "remote-2",
       "alias": "V",
       "macro": "_MaxViewport",
       "separator": " ",
@@ -34,7 +34,7 @@
       "command": "MaxViewport"
     },
     {
-      "id": "a3",
+      "id": "remote-3",
       "alias": "B",
       "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Wireframe",
       "separator": " ",
@@ -44,7 +44,7 @@
       "command": "SetDisplayMode"
     },
     {
-      "id": "a4",
+      "id": "remote-4",
       "alias": "N1",
       "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Shaded1",
       "separator": " ",
@@ -54,7 +54,7 @@
       "command": "SetDisplayMode"
     },
     {
-      "id": "a5",
+      "id": "remote-5",
       "alias": "M",
       "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Rendered",
       "separator": " ",
@@ -64,7 +64,7 @@
       "command": "SetDisplayMode"
     },
     {
-      "id": "a6",
+      "id": "remote-6",
       "alias": "GU",
       "macro": "! _Gumball _Toggle",
       "separator": " ",
@@ -74,7 +74,7 @@
       "command": "Gumball"
     },
     {
-      "id": "a7",
+      "id": "remote-7",
       "alias": "HI",
       "macro": "! _History _Record _Enter",
       "separator": " ",
@@ -84,7 +84,7 @@
       "command": "History"
     },
     {
-      "id": "a8",
+      "id": "remote-8",
       "alias": "EX",
       "macro": "! _ExtractSrf",
       "separator": " ",
@@ -94,7 +94,7 @@
       "command": "ExtractSrf"
     },
     {
-      "id": "a9",
+      "id": "remote-9",
       "alias": "K",
       "macro": "'_Zoom",
       "separator": " ",
@@ -104,7 +104,7 @@
       "command": "Zoom"
     },
     {
-      "id": "a10",
+      "id": "remote-10",
       "alias": "KK",
       "macro": "'_Zoom _Selected",
       "separator": " ",
@@ -114,7 +114,7 @@
       "command": "Zoom"
     },
     {
-      "id": "a11",
+      "id": "remote-11",
       "alias": "SE",
       "macro": "'_SelCrv",
       "separator": " ",
@@ -124,7 +124,7 @@
       "command": "SelCrv"
     },
     {
-      "id": "a12",
+      "id": "remote-12",
       "alias": "SW",
       "macro": "'_SelPt",
       "separator": " ",
@@ -134,7 +134,7 @@
       "command": "SelPt"
     },
     {
-      "id": "a13",
+      "id": "remote-13",
       "alias": "SR",
       "macro": "'_SelSrf",
       "separator": " ",
@@ -144,7 +144,7 @@
       "command": "SelSrf"
     },
     {
-      "id": "a14",
+      "id": "remote-14",
       "alias": "SQ",
       "macro": "! _SelDup",
       "separator": " ",
@@ -154,7 +154,7 @@
       "command": "SelDup"
     },
     {
-      "id": "a15",
+      "id": "remote-15",
       "alias": "H",
       "macro": "! _Hide",
       "separator": " ",
@@ -164,7 +164,7 @@
       "command": "Hide"
     },
     {
-      "id": "a16",
+      "id": "remote-16",
       "alias": "HH",
       "macro": "! _Show",
       "separator": " ",
@@ -174,7 +174,7 @@
       "command": "Show"
     },
     {
-      "id": "a17",
+      "id": "remote-17",
       "alias": "HJ",
       "macro": "'_Invert",
       "separator": " ",
@@ -184,7 +184,7 @@
       "command": "Invert"
     },
     {
-      "id": "a18",
+      "id": "remote-18",
       "alias": "HHH",
       "macro": "! _ShowSelected",
       "separator": " ",
@@ -194,7 +194,7 @@
       "command": "ShowSelected"
     },
     {
-      "id": "a19",
+      "id": "remote-19",
       "alias": "PO",
       "macro": "! _Points",
       "separator": " ",
@@ -204,7 +204,7 @@
       "command": "Points"
     },
     {
-      "id": "a20",
+      "id": "remote-20",
       "alias": "CV",
       "macro": "! _Curve",
       "separator": " ",
@@ -214,7 +214,7 @@
       "command": "Curve"
     },
     {
-      "id": "a21",
+      "id": "remote-21",
       "alias": "XC",
       "macro": "! _Polyline",
       "separator": " ",
@@ -224,7 +224,7 @@
       "command": "Polyline"
     },
     {
-      "id": "a22",
+      "id": "remote-22",
       "alias": "CC",
       "macro": "! _Line _BothSides",
       "separator": " ",
@@ -234,7 +234,7 @@
       "command": "Line"
     },
     {
-      "id": "a23",
+      "id": "remote-23",
       "alias": "CVV",
       "macro": "! _InterpCrv",
       "separator": " ",
@@ -244,7 +244,7 @@
       "command": "InterpCrv"
     },
     {
-      "id": "a24",
+      "id": "remote-24",
       "alias": "CVVV",
       "macro": "! _InterpcrvOnSrf",
       "separator": " ",
@@ -254,7 +254,7 @@
       "command": "InterpcrvOnSrf"
     },
     {
-      "id": "a25",
+      "id": "remote-25",
       "alias": "FU",
       "macro": "fullscreen",
       "separator": " ",
@@ -264,7 +264,7 @@
       "command": "fullscreen"
     },
     {
-      "id": "a26",
+      "id": "remote-26",
       "alias": "OP",
       "macro": "! _Options",
       "separator": " ",
@@ -274,7 +274,7 @@
       "command": "Options"
     },
     {
-      "id": "a27",
+      "id": "remote-27",
       "alias": "CF",
       "macro": "! _Divide _Pause _Length",
       "separator": " ",
@@ -284,7 +284,7 @@
       "command": "Divide"
     },
     {
-      "id": "a28",
+      "id": "remote-28",
       "alias": "CG",
       "macro": "! _Divide",
       "separator": " ",
@@ -294,7 +294,7 @@
       "command": "Divide"
     },
     {
-      "id": "a29",
+      "id": "remote-29",
       "alias": "VF",
       "macro": "! _Helix",
       "separator": " ",
@@ -304,7 +304,7 @@
       "command": "Helix"
     },
     {
-      "id": "a30",
+      "id": "remote-30",
       "alias": "VG",
       "macro": "! _Spiral",
       "separator": " ",
@@ -314,7 +314,7 @@
       "command": "Spiral"
     },
     {
-      "id": "a31",
+      "id": "remote-31",
       "alias": "SD",
       "macro": "! _Lock",
       "separator": " ",
@@ -324,7 +324,7 @@
       "command": "Lock"
     },
     {
-      "id": "a32",
+      "id": "remote-32",
       "alias": "DS",
       "macro": "! _Unlock",
       "separator": " ",
@@ -334,7 +334,7 @@
       "command": "Unlock"
     },
     {
-      "id": "a33",
+      "id": "remote-33",
       "alias": "CU",
       "macro": "! _Circle",
       "separator": " ",
@@ -344,7 +344,7 @@
       "command": "Circle"
     },
     {
-      "id": "a34",
+      "id": "remote-34",
       "alias": "VC",
       "macro": "! _Pipe _Pause _Cap=_No _Thick=_No",
       "separator": " ",
@@ -354,7 +354,7 @@
       "command": "Pipe"
     },
     {
-      "id": "a35",
+      "id": "remote-35",
       "alias": "CVB",
       "macro": "! _TweenCurves",
       "separator": " ",
@@ -364,7 +364,7 @@
       "command": "TweenCurves"
     },
     {
-      "id": "a36",
+      "id": "remote-36",
       "alias": "CI",
       "macro": "! _Ellipse",
       "separator": " ",
@@ -374,7 +374,7 @@
       "command": "Ellipse"
     },
     {
-      "id": "a37",
+      "id": "remote-37",
       "alias": "CO",
       "macro": "! _Sphere",
       "separator": " ",
@@ -384,7 +384,7 @@
       "command": "Sphere"
     },
     {
-      "id": "a38",
+      "id": "remote-38",
       "alias": "CP",
       "macro": "! _Ellipsoid",
       "separator": " ",
@@ -394,7 +394,7 @@
       "command": "Ellipsoid"
     },
     {
-      "id": "a39",
+      "id": "remote-39",
       "alias": "CJ",
       "macro": "! _Rectangle",
       "separator": " ",
@@ -404,7 +404,7 @@
       "command": "Rectangle"
     },
     {
-      "id": "a40",
+      "id": "remote-40",
       "alias": "CK",
       "macro": "! _Polygon _Mode=_Inscribed",
       "separator": " ",
@@ -414,7 +414,7 @@
       "command": "Polygon"
     },
     {
-      "id": "a41",
+      "id": "remote-41",
       "alias": "CL",
       "macro": "! _Box",
       "separator": " ",
@@ -424,7 +424,7 @@
       "command": "Box"
     },
     {
-      "id": "a42",
+      "id": "remote-42",
       "alias": "D",
       "macro": "! _Scale1D",
       "separator": " ",
@@ -434,7 +434,7 @@
       "command": "Scale1D"
     },
     {
-      "id": "a43",
+      "id": "remote-43",
       "alias": "DD",
       "macro": "! _Scale2D",
       "separator": " ",
@@ -444,7 +444,7 @@
       "command": "Scale2D"
     },
     {
-      "id": "a44",
+      "id": "remote-44",
       "alias": "DDD",
       "macro": "! _Scale",
       "separator": " ",
@@ -454,7 +454,7 @@
       "command": "Scale"
     },
     {
-      "id": "a45",
+      "id": "remote-45",
       "alias": "S",
       "macro": "! _Sweep1",
       "separator": " ",
@@ -464,7 +464,7 @@
       "command": "Sweep1"
     },
     {
-      "id": "a46",
+      "id": "remote-46",
       "alias": "SS",
       "macro": "! _Sweep2",
       "separator": " ",
@@ -474,7 +474,7 @@
       "command": "Sweep2"
     },
     {
-      "id": "a47",
+      "id": "remote-47",
       "alias": "W",
       "macro": "! _Revolve _Pause _Pause _Pause  _Output=_Surface",
       "separator": " ",
@@ -484,7 +484,7 @@
       "command": "Revolve"
     },
     {
-      "id": "a48",
+      "id": "remote-48",
       "alias": "L",
       "macro": "! _Loft",
       "separator": " ",
@@ -494,7 +494,7 @@
       "command": "Loft"
     },
     {
-      "id": "a49",
+      "id": "remote-49",
       "alias": "ZZ",
       "macro": "! _Move",
       "separator": " ",
@@ -504,7 +504,7 @@
       "command": "Move"
     },
     {
-      "id": "a50",
+      "id": "remote-50",
       "alias": "O",
       "macro": "! _BooleanSplit",
       "separator": " ",
@@ -514,7 +514,7 @@
       "command": "BooleanSplit"
     },
     {
-      "id": "a51",
+      "id": "remote-51",
       "alias": "P",
       "macro": "! _Patch",
       "separator": " ",
@@ -524,7 +524,7 @@
       "command": "Patch"
     },
     {
-      "id": "a52",
+      "id": "remote-52",
       "alias": "U",
       "macro": "! _Blend",
       "separator": " ",
@@ -534,7 +534,7 @@
       "command": "Blend"
     },
     {
-      "id": "a53",
+      "id": "remote-53",
       "alias": "I",
       "macro": "! _PlanarSrf",
       "separator": " ",
@@ -544,7 +544,7 @@
       "command": "PlanarSrf"
     },
     {
-      "id": "a54",
+      "id": "remote-54",
       "alias": "J",
       "macro": "! _Join",
       "separator": " ",
@@ -554,7 +554,7 @@
       "command": "Join"
     },
     {
-      "id": "a55",
+      "id": "remote-55",
       "alias": "E",
       "macro": "! _Explode",
       "separator": " ",
@@ -564,7 +564,7 @@
       "command": "Explode"
     },
     {
-      "id": "a56",
+      "id": "remote-56",
       "alias": "Y",
       "macro": "! _Split",
       "separator": " ",
@@ -574,7 +574,7 @@
       "command": "Split"
     },
     {
-      "id": "a57",
+      "id": "remote-57",
       "alias": "T",
       "macro": "! _Trim",
       "separator": " ",
@@ -584,7 +584,7 @@
       "command": "Trim"
     },
     {
-      "id": "a58",
+      "id": "remote-58",
       "alias": "F",
       "macro": "! _FilletEdge _Pause _P=_Yes",
       "separator": " ",
@@ -594,7 +594,7 @@
       "command": "FilletEdge"
     },
     {
-      "id": "a59",
+      "id": "remote-59",
       "alias": "G",
       "macro": "! _Mirror _Copy=_Yes",
       "separator": " ",
@@ -604,7 +604,7 @@
       "command": "Mirror"
     },
     {
-      "id": "a60",
+      "id": "remote-60",
       "alias": "R",
       "macro": "! _Rebuild",
       "separator": " ",
@@ -614,7 +614,7 @@
       "command": "Rebuild"
     },
     {
-      "id": "a61",
+      "id": "remote-61",
       "alias": "XX",
       "macro": "! _Rotate",
       "separator": " ",
@@ -624,7 +624,7 @@
       "command": "Rotate"
     },
     {
-      "id": "a62",
+      "id": "remote-62",
       "alias": "BL",
       "macro": "! _BlendSrf",
       "separator": " ",
@@ -634,7 +634,7 @@
       "command": "BlendSrf"
     },
     {
-      "id": "a63",
+      "id": "remote-63",
       "alias": "FG",
       "macro": "_ExtrudeCrv",
       "separator": " ",
@@ -644,7 +644,7 @@
       "command": "ExtrudeCrv"
     },
     {
-      "id": "a64",
+      "id": "remote-64",
       "alias": "X",
       "macro": "! _SetPt",
       "separator": " ",
@@ -654,7 +654,7 @@
       "command": "SetPt"
     },
     {
-      "id": "a65",
+      "id": "remote-65",
       "alias": "WW",
       "macro": "! _RailRevolve _S",
       "separator": " ",
@@ -664,7 +664,7 @@
       "command": "RailRevolve"
     },
     {
-      "id": "a66",
+      "id": "remote-66",
       "alias": "VB",
       "macro": "! _Flip",
       "separator": " ",
@@ -674,7 +674,7 @@
       "command": "Flip"
     },
     {
-      "id": "a67",
+      "id": "remote-67",
       "alias": "FF",
       "macro": "! _BlendEdge _Pause _P=_Yes",
       "separator": " ",
@@ -684,7 +684,7 @@
       "command": "BlendEdge"
     },
     {
-      "id": "a68",
+      "id": "remote-68",
       "alias": "A",
       "macro": "! _Project",
       "separator": " ",
@@ -694,7 +694,7 @@
       "command": "Project"
     },
     {
-      "id": "a69",
+      "id": "remote-69",
       "alias": "FFF",
       "macro": "! _FilletSrf",
       "separator": " ",
@@ -704,7 +704,7 @@
       "command": "FilletSrf"
     },
     {
-      "id": "a70",
+      "id": "remote-70",
       "alias": "Q",
       "macro": "! _Offset _",
       "separator": " ",
@@ -714,7 +714,7 @@
       "command": "Offset"
     },
     {
-      "id": "a71",
+      "id": "remote-71",
       "alias": "QQ",
       "macro": "! _OffsetSrf",
       "separator": " ",
@@ -724,7 +724,7 @@
       "command": "OffsetSrf"
     },
     {
-      "id": "a72",
+      "id": "remote-72",
       "alias": "UU",
       "macro": "! _BlendCrv",
       "separator": " ",
@@ -734,7 +734,7 @@
       "command": "BlendCrv"
     },
     {
-      "id": "a73",
+      "id": "remote-73",
       "alias": "JJ",
       "macro": "! _Group",
       "separator": " ",
@@ -744,7 +744,7 @@
       "command": "Group"
     },
     {
-      "id": "a74",
+      "id": "remote-74",
       "alias": "EE",
       "macro": "! _Ungroup",
       "separator": " ",
@@ -754,7 +754,7 @@
       "command": "Ungroup"
     },
     {
-      "id": "a75",
+      "id": "remote-75",
       "alias": "YY",
       "macro": "! _SplitEdge",
       "separator": " ",
@@ -764,7 +764,7 @@
       "command": "SplitEdge"
     },
     {
-      "id": "a76",
+      "id": "remote-76",
       "alias": "TT",
       "macro": "! _MergeEdge",
       "separator": " ",
@@ -774,7 +774,7 @@
       "command": "MergeEdge"
     },
     {
-      "id": "a77",
+      "id": "remote-77",
       "alias": "BM",
       "macro": "! _DraftAngleAnalysis",
       "separator": " ",
@@ -784,7 +784,7 @@
       "command": "DraftAngleAnalysis"
     },
     {
-      "id": "a78",
+      "id": "remote-78",
       "alias": "BN",
       "macro": "! _Zebra",
       "separator": " ",
@@ -794,7 +794,7 @@
       "command": "Zebra"
     },
     {
-      "id": "a79",
+      "id": "remote-79",
       "alias": "YU",
       "macro": "! _ExtendSrf",
       "separator": " ",
@@ -804,7 +804,7 @@
       "command": "ExtendSrf"
     },
     {
-      "id": "a80",
+      "id": "remote-80",
       "alias": "YK",
       "macro": "! _SrfSeam",
       "separator": " ",
@@ -814,7 +814,7 @@
       "command": "SrfSeam"
     },
     {
-      "id": "a81",
+      "id": "remote-81",
       "alias": "SH",
       "macro": "! _ShrinkTrimmedSrfToEdge",
       "separator": " ",
@@ -824,7 +824,7 @@
       "command": "ShrinkTrimmedSrfToEdge"
     },
     {
-      "id": "a82",
+      "id": "remote-82",
       "alias": "BK",
       "macro": "! _MatchSrf",
       "separator": " ",
@@ -834,7 +834,7 @@
       "command": "MatchSrf"
     },
     {
-      "id": "a83",
+      "id": "remote-83",
       "alias": "BJ",
       "macro": "! _MergeSrf",
       "separator": " ",
@@ -844,7 +844,7 @@
       "command": "MergeSrf"
     },
     {
-      "id": "a84",
+      "id": "remote-84",
       "alias": "DF",
       "macro": "! _Fillet _Dynamic=_Yes",
       "separator": " ",
@@ -854,7 +854,7 @@
       "command": "Fillet"
     },
     {
-      "id": "a85",
+      "id": "remote-85",
       "alias": "BZ",
       "macro": "! _Dim",
       "separator": " ",
@@ -864,7 +864,7 @@
       "command": "Dim"
     },
     {
-      "id": "a86",
+      "id": "remote-86",
       "alias": "FGG",
       "macro": "_ExtrudeSrf",
       "separator": " ",
@@ -874,7 +874,7 @@
       "command": "ExtrudeSrf"
     },
     {
-      "id": "a87",
+      "id": "remote-87",
       "alias": "AS",
       "macro": "! _InsertKnot",
       "separator": " ",
@@ -884,7 +884,7 @@
       "command": "InsertKnot"
     },
     {
-      "id": "a88",
+      "id": "remote-88",
       "alias": "SA",
       "macro": "! _RemoveKnot",
       "separator": " ",
@@ -894,7 +894,7 @@
       "command": "RemoveKnot"
     },
     {
-      "id": "a89",
+      "id": "remote-89",
       "alias": "ZX",
       "macro": "! _DupEdge",
       "separator": " ",
@@ -904,7 +904,7 @@
       "command": "DupEdge"
     },
     {
-      "id": "a90",
+      "id": "remote-90",
       "alias": "NM",
       "macro": "! _Intersect",
       "separator": " ",
@@ -914,7 +914,7 @@
       "command": "Intersect"
     },
     {
-      "id": "a91",
+      "id": "remote-91",
       "alias": "AR",
       "macro": "! _ArrayPolar",
       "separator": " ",
@@ -924,7 +924,7 @@
       "command": "ArrayPolar"
     },
     {
-      "id": "a92",
+      "id": "remote-92",
       "alias": "AT",
       "macro": "! _Array",
       "separator": " ",
@@ -934,7 +934,7 @@
       "command": "Array"
     },
     {
-      "id": "a93",
+      "id": "remote-93",
       "alias": "PL",
       "macro": "! _Plane",
       "separator": " ",
@@ -944,7 +944,7 @@
       "command": "Plane"
     },
     {
-      "id": "a94",
+      "id": "remote-94",
       "alias": "TU",
       "macro": "! _TurnTable",
       "separator": " ",
@@ -954,7 +954,7 @@
       "command": "TurnTable"
     },
     {
-      "id": "a95",
+      "id": "remote-95",
       "alias": "UV",
       "macro": "'_SelU",
       "separator": " ",
@@ -964,7 +964,7 @@
       "command": "SelU"
     },
     {
-      "id": "a96",
+      "id": "remote-96",
       "alias": "VU",
       "macro": "'_SelV",
       "separator": " ",
@@ -974,7 +974,7 @@
       "command": "SelV"
     },
     {
-      "id": "a97",
+      "id": "remote-97",
       "alias": "YI",
       "macro": "! _ExtendDynamic _Type=_Natural",
       "separator": " ",
@@ -984,7 +984,7 @@
       "command": "ExtendDynamic"
     },
     {
-      "id": "a98",
+      "id": "remote-98",
       "alias": "RR",
       "macro": "! _FitCrv",
       "separator": " ",
@@ -994,7 +994,7 @@
       "command": "FitCrv"
     },
     {
-      "id": "a99",
+      "id": "remote-99",
       "alias": "RRR",
       "macro": "! _FitSrf",
       "separator": " ",
@@ -1004,7 +1004,7 @@
       "command": "FitSrf"
     },
     {
-      "id": "a100",
+      "id": "remote-100",
       "alias": "JK",
       "macro": "! _Cap",
       "separator": " ",
@@ -1014,7 +1014,7 @@
       "command": "Cap"
     },
     {
-      "id": "a101",
+      "id": "remote-101",
       "alias": "BKK",
       "macro": "! _Match",
       "separator": " ",
@@ -1024,7 +1024,7 @@
       "command": "Match"
     },
     {
-      "id": "a102",
+      "id": "remote-102",
       "alias": "OO",
       "macro": "! _BooleanUnion",
       "separator": " ",
@@ -1034,7 +1034,7 @@
       "command": "BooleanUnion"
     },
     {
-      "id": "a103",
+      "id": "remote-103",
       "alias": "BNM",
       "macro": "_ShowEdges",
       "separator": " ",
@@ -1044,7 +1044,7 @@
       "command": "ShowEdges"
     },
     {
-      "id": "a104",
+      "id": "remote-104",
       "alias": "BO",
       "macro": "! _CageEdit",
       "separator": " ",
@@ -1054,7 +1054,7 @@
       "command": "CageEdit"
     },
     {
-      "id": "a105",
+      "id": "remote-105",
       "alias": "ZD",
       "macro": "! _Make2D",
       "separator": " ",
@@ -1064,7 +1064,7 @@
       "command": "Make2D"
     },
     {
-      "id": "a106",
+      "id": "remote-106",
       "alias": "GH",
       "macro": "! _Mirror _Pause _Y",
       "separator": " ",
@@ -1074,7 +1074,7 @@
       "command": "Mirror"
     },
     {
-      "id": "a107",
+      "id": "remote-107",
       "alias": "HG",
       "macro": "! _Mirror _Pause _X",
       "separator": " ",
@@ -1084,7 +1084,7 @@
       "command": "Mirror"
     },
     {
-      "id": "a108",
+      "id": "remote-108",
       "alias": "AQ",
       "macro": "! _Picture",
       "separator": " ",
@@ -1094,7 +1094,7 @@
       "command": "Picture"
     },
     {
-      "id": "a109",
+      "id": "remote-109",
       "alias": "YII",
       "macro": "! _Extend _Enter _Type=_Arc _Pause _ToPoint",
       "separator": " ",
@@ -1104,7 +1104,7 @@
       "command": "Extend"
     },
     {
-      "id": "a110",
+      "id": "remote-110",
       "alias": "DFF",
       "macro": "! _FilletCorners",
       "separator": " ",
@@ -1114,7 +1114,7 @@
       "command": "FilletCorners"
     },
     {
-      "id": "a111",
+      "id": "remote-111",
       "alias": "AA",
       "macro": "! _Pull",
       "separator": " ",
@@ -1124,7 +1124,7 @@
       "command": "Pull"
     },
     {
-      "id": "a112",
+      "id": "remote-112",
       "alias": "ZXX",
       "macro": "! _ExtractIsoCurve",
       "separator": " ",
@@ -1134,7 +1134,7 @@
       "command": "ExtractIsoCurve"
     },
     {
-      "id": "a113",
+      "id": "remote-113",
       "alias": "KL",
       "macro": "! _CreateUVCrv",
       "separator": " ",
@@ -1144,7 +1144,7 @@
       "command": "CreateUVCrv"
     },
     {
-      "id": "a114",
+      "id": "remote-114",
       "alias": "LK",
       "macro": "! _FlowAlongSrf",
       "separator": " ",
@@ -1154,7 +1154,7 @@
       "command": "FlowAlongSrf"
     },
     {
-      "id": "a115",
+      "id": "remote-115",
       "alias": "TY",
       "macro": "! _Untrim _KeepTrimObjects=_No",
       "separator": " ",
@@ -1164,7 +1164,7 @@
       "command": "Untrim"
     },
     {
-      "id": "a116",
+      "id": "remote-116",
       "alias": "WZ",
       "macro": "! _TextObject",
       "separator": " ",
@@ -1174,7 +1174,7 @@
       "command": "TextObject"
     },
     {
-      "id": "a117",
+      "id": "remote-117",
       "alias": "XXX",
       "macro": "! _Rotate3D",
       "separator": " ",
@@ -1184,7 +1184,7 @@
       "command": "Rotate3D"
     },
     {
-      "id": "a118",
+      "id": "remote-118",
       "alias": "BB",
       "macro": "! _Copy",
       "separator": " ",
@@ -1194,7 +1194,7 @@
       "command": "Copy"
     },
     {
-      "id": "a119",
+      "id": "remote-119",
       "alias": "DW",
       "macro": "! _Orient _Pause _S _A _Copy=_Yes",
       "separator": " ",
@@ -1204,7 +1204,7 @@
       "command": "Orient"
     },
     {
-      "id": "a120",
+      "id": "remote-120",
       "alias": "DWW",
       "macro": "! _Orient3Pt _Copy=_Yes _S=_Yes",
       "separator": " ",
@@ -1214,7 +1214,7 @@
       "command": "Orient3Pt"
     },
     {
-      "id": "a121",
+      "id": "remote-121",
       "alias": "LKK",
       "macro": "! _Flow",
       "separator": " ",
@@ -1224,7 +1224,7 @@
       "command": "Flow"
     },
     {
-      "id": "a122",
+      "id": "remote-122",
       "alias": "LJF",
       "macro": "! _Twist",
       "separator": " ",
@@ -1234,7 +1234,7 @@
       "command": "Twist"
     },
     {
-      "id": "a123",
+      "id": "remote-123",
       "alias": "AE",
       "macro": "! _ArrayCrv",
       "separator": " ",
@@ -1244,7 +1244,7 @@
       "command": "ArrayCrv"
     },
     {
-      "id": "a124",
+      "id": "remote-124",
       "alias": "UVN",
       "macro": "! _MoveUVN",
       "separator": " ",
@@ -1254,7 +1254,7 @@
       "command": "MoveUVN"
     },
     {
-      "id": "a125",
+      "id": "remote-125",
       "alias": "BX",
       "macro": "! _DimAligned",
       "separator": " ",
@@ -1264,7 +1264,7 @@
       "command": "DimAligned"
     },
     {
-      "id": "a126",
+      "id": "remote-126",
       "alias": "BC",
       "macro": "! _DimAngle",
       "separator": " ",
@@ -1274,7 +1274,7 @@
       "command": "DimAngle"
     },
     {
-      "id": "a127",
+      "id": "remote-127",
       "alias": "WQ",
       "macro": "! _Bend",
       "separator": " ",
@@ -1284,7 +1284,7 @@
       "command": "Bend"
     },
     {
-      "id": "a128",
+      "id": "remote-128",
       "alias": "GR",
       "macro": "! _Radiate",
       "separator": " ",
@@ -1294,7 +1294,7 @@
       "command": "Radiate"
     },
     {
-      "id": "a129",
+      "id": "remote-129",
       "alias": "DOT",
       "macro": "! _Dot",
       "separator": " ",
@@ -1304,7 +1304,7 @@
       "command": "Dot"
     },
     {
-      "id": "a130",
+      "id": "remote-130",
       "alias": "YD",
       "macro": "! _RoundHole",
       "separator": " ",
@@ -1314,7 +1314,7 @@
       "command": "RoundHole"
     },
     {
-      "id": "a131",
+      "id": "remote-131",
       "alias": "BOO",
       "macro": "! _BoundingBox",
       "separator": " ",
@@ -1324,7 +1324,7 @@
       "command": "BoundingBox"
     },
     {
-      "id": "a132",
+      "id": "remote-132",
       "alias": "YP",
       "macro": "! _Smash",
       "separator": " ",
@@ -1334,7 +1334,7 @@
       "command": "Smash"
     },
     {
-      "id": "a133",
+      "id": "remote-133",
       "alias": "JE",
       "macro": "! _JoinEdge",
       "separator": " ",
@@ -1344,7 +1344,7 @@
       "command": "JoinEdge"
     },
     {
-      "id": "a134",
+      "id": "remote-134",
       "alias": "ZXXX",
       "macro": "! _ExtractWireframe",
       "separator": " ",
@@ -1354,7 +1354,7 @@
       "command": "ExtractWireframe"
     },
     {
-      "id": "a135",
+      "id": "remote-135",
       "alias": "BV",
       "macro": "! _DimRadius",
       "separator": " ",
@@ -1364,7 +1364,7 @@
       "command": "DimRadius"
     },
     {
-      "id": "a136",
+      "id": "remote-136",
       "alias": "BVV",
       "macro": "! _Leader",
       "separator": " ",
@@ -1374,7 +1374,7 @@
       "command": "Leader"
     },
     {
-      "id": "a137",
+      "id": "remote-137",
       "alias": "UI",
       "macro": "! _EdgeSrf",
       "separator": " ",
@@ -1384,7 +1384,7 @@
       "command": "EdgeSrf"
     },
     {
-      "id": "a138",
+      "id": "remote-138",
       "alias": "JY",
       "macro": "! _MakeUniform",
       "separator": " ",
@@ -1394,7 +1394,7 @@
       "command": "MakeUniform"
     },
     {
-      "id": "a139",
+      "id": "remote-139",
       "alias": "AQQ",
       "macro": "_SetObjectDisplayMode",
       "separator": " ",
@@ -1404,7 +1404,7 @@
       "command": "SetObjectDisplayMode"
     },
     {
-      "id": "a140",
+      "id": "remote-140",
       "alias": "DE",
       "macro": "! _ChangeDegree _Pause _Deformable=_Yes",
       "separator": " ",
@@ -1414,7 +1414,7 @@
       "command": "ChangeDegree"
     },
     {
-      "id": "a141",
+      "id": "remote-141",
       "alias": "WE",
       "macro": "! _AreaCentroid",
       "separator": " ",
@@ -1424,7 +1424,7 @@
       "command": "AreaCentroid"
     },
     {
-      "id": "a142",
+      "id": "remote-142",
       "alias": "WEE",
       "macro": "! _VolumeCentroid",
       "separator": " ",
@@ -1434,7 +1434,7 @@
       "command": "VolumeCentroid"
     },
     {
-      "id": "a143",
+      "id": "remote-143",
       "alias": "QQQ",
       "macro": "! _VariableOffsetSrf",
       "separator": " ",
@@ -1444,7 +1444,7 @@
       "command": "VariableOffsetSrf"
     },
     {
-      "id": "a144",
+      "id": "remote-144",
       "alias": "YDD",
       "macro": "! _PlaceHole",
       "separator": " ",
@@ -1454,7 +1454,7 @@
       "command": "PlaceHole"
     },
     {
-      "id": "a145",
+      "id": "remote-145",
       "alias": "QW",
       "macro": "! _OffsetCrvOnSrf",
       "separator": " ",
@@ -1464,7 +1464,7 @@
       "command": "OffsetCrvOnSrf"
     },
     {
-      "id": "a146",
+      "id": "remote-146",
       "alias": "QWW",
       "macro": "! _Fin",
       "separator": " ",
@@ -1474,7 +1474,7 @@
       "command": "Fin"
     },
     {
-      "id": "a147",
+      "id": "remote-147",
       "alias": "YKK",
       "macro": "! _CrvSeam",
       "separator": " ",
@@ -1484,7 +1484,7 @@
       "command": "CrvSeam"
     },
     {
-      "id": "a148",
+      "id": "remote-148",
       "alias": "PLL",
       "macro": "! _SrfPt",
       "separator": " ",
@@ -1494,7 +1494,7 @@
       "command": "SrfPt"
     },
     {
-      "id": "a149",
+      "id": "remote-149",
       "alias": "DEL",
       "macro": "! _RemoveMultiKnot",
       "separator": " ",
@@ -1504,7 +1504,7 @@
       "command": "RemoveMultiKnot"
     },
     {
-      "id": "a150",
+      "id": "remote-150",
       "alias": "VBN",
       "macro": "! _CurvatureGraph",
       "separator": " ",
@@ -1514,7 +1514,7 @@
       "command": "CurvatureGraph"
     },
     {
-      "id": "a151",
+      "id": "remote-151",
       "alias": "AW",
       "macro": "! _ArrayLinear",
       "separator": " ",
@@ -1524,7 +1524,7 @@
       "command": "ArrayLinear"
     },
     {
-      "id": "a152",
+      "id": "remote-152",
       "alias": "GRA",
       "macro": "grasshopper",
       "separator": " ",
@@ -1534,7 +1534,7 @@
       "command": "grasshopper"
     },
     {
-      "id": "a153",
+      "id": "remote-153",
       "alias": "RX",
       "macro": "! _SoftMove",
       "separator": " ",
@@ -1544,7 +1544,7 @@
       "command": "SoftMove"
     },
     {
-      "id": "a154",
+      "id": "remote-154",
       "alias": "QX",
       "macro": "! _Shear",
       "separator": " ",
@@ -1554,7 +1554,7 @@
       "command": "Shear"
     },
     {
-      "id": "a155",
+      "id": "remote-155",
       "alias": "VBB",
       "macro": "! _Dir",
       "separator": " ",
@@ -1564,7 +1564,7 @@
       "command": "Dir"
     },
     {
-      "id": "a156",
+      "id": "remote-156",
       "alias": "PH",
       "macro": "! _Smooth",
       "separator": " ",
@@ -1574,7 +1574,7 @@
       "command": "Smooth"
     },
     {
-      "id": "a157",
+      "id": "remote-157",
       "alias": "DJ",
       "macro": "! _Contour",
       "separator": " ",
@@ -1584,7 +1584,7 @@
       "command": "Contour"
     },
     {
-      "id": "a158",
+      "id": "remote-158",
       "alias": "RT",
       "macro": "! _RebuildEdges",
       "separator": " ",
@@ -1594,7 +1594,7 @@
       "command": "RebuildEdges"
     },
     {
-      "id": "a159",
+      "id": "remote-159",
       "alias": "DFFF",
       "macro": "! _Chamfer",
       "separator": " ",
@@ -1604,7 +1604,7 @@
       "command": "Chamfer"
     },
     {
-      "id": "a160",
+      "id": "remote-160",
       "alias": "XV",
       "macro": "_Between",
       "separator": " ",
@@ -1614,7 +1614,7 @@
       "command": "Between"
     },
     {
-      "id": "a161",
+      "id": "remote-161",
       "alias": "CCV",
       "macro": "! _CurveThroughPt",
       "separator": " ",
@@ -1624,7 +1624,7 @@
       "command": "CurveThroughPt"
     },
     {
-      "id": "a162",
+      "id": "remote-162",
       "alias": "ERT",
       "macro": "! _ConvertToSingleSpans _I _B",
       "separator": " ",
@@ -1634,7 +1634,7 @@
       "command": "ConvertToSingleSpans"
     },
     {
-      "id": "a163",
+      "id": "remote-163",
       "alias": "OOO",
       "macro": "! _BooleanDifference",
       "separator": " ",
@@ -1644,7 +1644,7 @@
       "command": "BooleanDifference"
     },
     {
-      "id": "a164",
+      "id": "remote-164",
       "alias": "KKK",
       "macro": "_DollyZoom",
       "separator": " ",
@@ -1654,7 +1654,7 @@
       "command": "DollyZoom"
     },
     {
-      "id": "a165",
+      "id": "remote-165",
       "alias": "FFFF",
       "macro": "! _ChamferEdge _Pause _P=_Yes",
       "separator": " ",
@@ -1664,7 +1664,7 @@
       "command": "ChamferEdge"
     },
     {
-      "id": "a166",
+      "id": "remote-166",
       "alias": "HO",
       "macro": "! _HidePt",
       "separator": " ",
@@ -1674,7 +1674,7 @@
       "command": "HidePt"
     },
     {
-      "id": "a167",
+      "id": "remote-167",
       "alias": "HOO",
       "macro": "! ShowPt",
       "separator": " ",
@@ -1684,7 +1684,7 @@
       "command": "ShowPt"
     },
     {
-      "id": "a168",
+      "id": "remote-168",
       "alias": "HOP",
       "macro": "! _InvertPt",
       "separator": " ",
@@ -1694,7 +1694,7 @@
       "command": "InvertPt"
     },
     {
-      "id": "a169",
+      "id": "remote-169",
       "alias": "QQQQ",
       "macro": "! _Shell",
       "separator": " ",
@@ -1704,7 +1704,7 @@
       "command": "Shell"
     },
     {
-      "id": "a170",
+      "id": "remote-170",
       "alias": "CZ",
       "macro": "! _Line _Normal",
       "separator": " ",
@@ -1714,7 +1714,7 @@
       "command": "Line"
     },
     {
-      "id": "a171",
+      "id": "remote-171",
       "alias": "CUU",
       "macro": "! _Circle _P _V",
       "separator": " ",
@@ -1724,7 +1724,7 @@
       "command": "Circle"
     },
     {
-      "id": "a172",
+      "id": "remote-172",
       "alias": "POO",
       "macro": "! _CrvStart",
       "separator": " ",
@@ -1734,7 +1734,7 @@
       "command": "CrvStart"
     },
     {
-      "id": "a173",
+      "id": "remote-173",
       "alias": "LKKK",
       "macro": "! _Splop",
       "separator": " ",
@@ -1744,7 +1744,7 @@
       "command": "Splop"
     },
     {
-      "id": "a174",
+      "id": "remote-174",
       "alias": "II",
       "macro": "! _NetworkSrf",
       "separator": " ",
@@ -1754,7 +1754,7 @@
       "command": "NetworkSrf"
     },
     {
-      "id": "a175",
+      "id": "remote-175",
       "alias": "ZXC",
       "macro": "! _CrvDeviation",
       "separator": " ",
@@ -1764,7 +1764,7 @@
       "command": "CrvDeviation"
     },
     {
-      "id": "a176",
+      "id": "remote-176",
       "alias": "PM",
       "macro": "'_CPlane _3Point",
       "separator": " ",
@@ -1774,7 +1774,7 @@
       "command": "CPlane"
     },
     {
-      "id": "a177",
+      "id": "remote-177",
       "alias": "GUU",
       "macro": "_GumballReset",
       "separator": " ",
@@ -1784,7 +1784,7 @@
       "command": "GumballReset"
     },
     {
-      "id": "a178",
+      "id": "remote-178",
       "alias": "NO",
       "macro": "Notes",
       "separator": " ",
@@ -1794,7 +1794,7 @@
       "command": "Notes"
     },
     {
-      "id": "a179",
+      "id": "remote-179",
       "alias": "QA",
       "macro": "-ViewportProperties _W _R !",
       "separator": " ",
@@ -1804,7 +1804,7 @@
       "command": "ViewportProperties"
     },
     {
-      "id": "a180",
+      "id": "remote-180",
       "alias": "FE",
       "macro": "! _FilletEdge _Edit",
       "separator": " ",
@@ -1814,7 +1814,7 @@
       "command": "FilletEdge"
     },
     {
-      "id": "a181",
+      "id": "remote-181",
       "alias": "DELL",
       "macro": "! _RemoveAllNakedMicroEdges",
       "separator": " ",
@@ -1824,7 +1824,7 @@
       "command": "RemoveAllNakedMicroEdges"
     },
     {
-      "id": "a182",
+      "id": "remote-182",
       "alias": "OV",
       "macro": "! _OneView _Enter",
       "separator": " ",
@@ -1834,7 +1834,7 @@
       "command": "OneView"
     },
     {
-      "id": "a183",
+      "id": "remote-183",
       "alias": "OVV",
       "macro": "! _OneView _E _Enter",
       "separator": " ",
@@ -1844,7 +1844,7 @@
       "command": "OneView"
     },
     {
-      "id": "a184",
+      "id": "remote-184",
       "alias": "VI",
       "macro": "-ViewCaptureToFile",
       "separator": " ",
@@ -1854,7 +1854,7 @@
       "command": "ViewCaptureToFile"
     },
     {
-      "id": "a185",
+      "id": "remote-185",
       "alias": "ML",
       "macro": "! _MeshFromLines _Pause _Pause '_SelLast _ToSubD _D=_Yes _Enter",
       "separator": " ",
@@ -1864,7 +1864,7 @@
       "command": "MeshFromLines"
     },
     {
-      "id": "a186",
+      "id": "remote-186",
       "alias": "MN",
       "macro": "! _UnifyMeshNormals",
       "separator": " ",
@@ -1874,7 +1874,7 @@
       "command": "UnifyMeshNormals"
     },
     {
-      "id": "a187",
+      "id": "remote-187",
       "alias": "MF",
       "macro": "! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No",
       "separator": " ",
@@ -1884,7 +1884,7 @@
       "command": "3DFace"
     },
     {
-      "id": "a188",
+      "id": "remote-188",
       "alias": "TM",
       "macro": "! _ExtractControlPolygon",
       "separator": " ",
@@ -1894,7 +1894,7 @@
       "command": "ExtractControlPolygon"
     },
     {
-      "id": "a189",
+      "id": "remote-189",
       "alias": "TNN",
       "macro": "! _ToNurbs _Pause _D=_Yes _Enter _Undo _SetRedrawOff -Layer _O TN-SubD _Enter -ChangeLayer _N TN-SubD _Copy _Pause _InPlace  _ChangeToCurrentLayer -Layer _F TN-SubD _Enter _ToNurbs _Pause _D=_Yes _Enter _SetRedrawOn",
       "separator": " ",
@@ -1904,7 +1904,7 @@
       "command": "ToNurbs"
     },
     {
-      "id": "a190",
+      "id": "remote-190",
       "alias": "MDD",
       "macro": "! _Subdivide _Pause _NoEcho _Undo _SetRedrawOff -Layer _O MD-SudD _Enter -ChangeLayer _N MD-SudD _Copy _Pause _InPlace _Subdivide _Pause Enter _ChangeToCurrentLayer -Layer _F MD-SudD _Enter _SetRedrawOn",
       "separator": " ",
@@ -1914,7 +1914,7 @@
       "command": "Subdivide"
     },
     {
-      "id": "a191",
+      "id": "remote-191",
       "alias": "TNM",
       "macro": "! _ToSubD _Pause _D=_Yes _Enter",
       "separator": " ",
@@ -1924,7 +1924,7 @@
       "command": "ToSubD"
     },
     {
-      "id": "a192",
+      "id": "remote-192",
       "alias": "MQ",
       "macro": "! _MeshPlane",
       "separator": " ",
@@ -1934,7 +1934,7 @@
       "command": "MeshPlane"
     },
     {
-      "id": "a193",
+      "id": "remote-193",
       "alias": "MW",
       "macro": "! _MeshBox",
       "separator": " ",
@@ -1944,7 +1944,7 @@
       "command": "MeshBox"
     },
     {
-      "id": "a194",
+      "id": "remote-194",
       "alias": "ME",
       "macro": "! _MeshCylinder _Solid=_No",
       "separator": " ",
@@ -1954,7 +1954,7 @@
       "command": "MeshCylinder"
     },
     {
-      "id": "a195",
+      "id": "remote-195",
       "alias": "MR",
       "macro": "! _MeshSphere",
       "separator": " ",
@@ -1964,7 +1964,7 @@
       "command": "MeshSphere"
     },
     {
-      "id": "a196",
+      "id": "remote-196",
       "alias": "MT",
       "macro": "! _MeshTorus",
       "separator": " ",
@@ -1974,7 +1974,7 @@
       "command": "MeshTorus"
     },
     {
-      "id": "a197",
+      "id": "remote-197",
       "alias": "FZ",
       "macro": "! _BackgroundBitmap _Place _Pause _Pause _Grayscale=_No !",
       "separator": " ",
@@ -1984,7 +1984,7 @@
       "command": "BackgroundBitmap"
     },
     {
-      "id": "a198",
+      "id": "remote-198",
       "alias": "FX",
       "macro": "! _BackgroundBitmap _Remove !",
       "separator": " ",
@@ -1994,7 +1994,7 @@
       "command": "BackgroundBitmap"
     },
     {
-      "id": "a199",
+      "id": "remote-199",
       "alias": "FC",
       "macro": "! _BackgroundBitmap _Move _Pause _Pause !",
       "separator": " ",
@@ -2004,7 +2004,7 @@
       "command": "BackgroundBitmap"
     },
     {
-      "id": "a200",
+      "id": "remote-200",
       "alias": "FV",
       "macro": "! _BackgroundBitmap _Scale _Pause _Pause _Pause !",
       "separator": " ",
@@ -2014,7 +2014,7 @@
       "command": "BackgroundBitmap"
     },
     {
-      "id": "a201",
+      "id": "remote-201",
       "alias": "MP",
       "macro": "'_CPlane _World _Top",
       "separator": " ",
@@ -2024,7 +2024,7 @@
       "command": "CPlane"
     },
     {
-      "id": "a202",
+      "id": "remote-202",
       "alias": "ZQ",
       "macro": "! _MakePeriodic",
       "separator": " ",
@@ -2034,7 +2034,7 @@
       "command": "MakePeriodic"
     },
     {
-      "id": "a203",
+      "id": "remote-203",
       "alias": "GHH",
       "macro": "! _Mirror _Pause _Z",
       "separator": " ",
@@ -2044,7 +2044,7 @@
       "command": "Mirror"
     },
     {
-      "id": "a204",
+      "id": "remote-204",
       "alias": "XQ",
       "macro": "! _SubDPlane",
       "separator": " ",
@@ -2054,7 +2054,7 @@
       "command": "SubDPlane"
     },
     {
-      "id": "a205",
+      "id": "remote-205",
       "alias": "XW",
       "macro": "! _SubDBox",
       "separator": " ",
@@ -2064,7 +2064,7 @@
       "command": "SubDBox"
     },
     {
-      "id": "a206",
+      "id": "remote-206",
       "alias": "XE",
       "macro": "! _SubDCylinder _Solid=_No",
       "separator": " ",
@@ -2074,7 +2074,7 @@
       "command": "SubDCylinder"
     },
     {
-      "id": "a207",
+      "id": "remote-207",
       "alias": "XR",
       "macro": "! _SubDSphere",
       "separator": " ",
@@ -2084,7 +2084,7 @@
       "command": "SubDSphere"
     },
     {
-      "id": "a208",
+      "id": "remote-208",
       "alias": "XT",
       "macro": "! _SubDTorus",
       "separator": " ",
@@ -2094,7 +2094,7 @@
       "command": "SubDTorus"
     },
     {
-      "id": "a209",
+      "id": "remote-209",
       "alias": "XY",
       "macro": "! _MultiPipe",
       "separator": " ",
@@ -2104,7 +2104,7 @@
       "command": "MultiPipe"
     },
     {
-      "id": "a210",
+      "id": "remote-210",
       "alias": "ASD",
       "macro": "! _InsertPoint",
       "separator": " ",
@@ -2114,7 +2114,7 @@
       "command": "InsertPoint"
     },
     {
-      "id": "a211",
+      "id": "remote-211",
       "alias": "AD",
       "macro": "! _InsertEdge _Type=_Loop",
       "separator": " ",
@@ -2124,7 +2124,7 @@
       "command": "InsertEdge"
     },
     {
-      "id": "a212",
+      "id": "remote-212",
       "alias": "AC",
       "macro": "! _Crease",
       "separator": " ",
@@ -2134,7 +2134,7 @@
       "command": "Crease"
     },
     {
-      "id": "a213",
+      "id": "remote-213",
       "alias": "RC",
       "macro": "! _RemoveCrease",
       "separator": " ",
@@ -2144,7 +2144,7 @@
       "command": "RemoveCrease"
     },
     {
-      "id": "a214",
+      "id": "remote-214",
       "alias": "SL",
       "macro": "! _Slide",
       "separator": " ",
@@ -2154,7 +2154,7 @@
       "command": "Slide"
     },
     {
-      "id": "a215",
+      "id": "remote-215",
       "alias": "BF",
       "macro": "! _Bevel",
       "separator": " ",
@@ -2164,7 +2164,7 @@
       "command": "Bevel"
     },
     {
-      "id": "a216",
+      "id": "remote-216",
       "alias": "BR",
       "macro": "! _Bridge",
       "separator": " ",
@@ -2174,7 +2174,7 @@
       "command": "Bridge"
     },
     {
-      "id": "a217",
+      "id": "remote-217",
       "alias": "GT",
       "macro": "! _Reflect",
       "separator": " ",
@@ -2184,7 +2184,7 @@
       "command": "Reflect"
     },
     {
-      "id": "a218",
+      "id": "remote-218",
       "alias": "OFF",
       "macro": "! _OffsetSubD _Solid=_Yes _Deletelput=_Yes",
       "separator": " ",
@@ -2194,7 +2194,7 @@
       "command": "OffsetSubD"
     },
     {
-      "id": "a219",
+      "id": "remote-219",
       "alias": "JS",
       "macro": "! _Stitch",
       "separator": " ",
@@ -2204,7 +2204,7 @@
       "command": "Stitch"
     },
     {
-      "id": "a220",
+      "id": "remote-220",
       "alias": "QU",
       "macro": "! _QuadRemesh",
       "separator": " ",
@@ -2214,7 +2214,7 @@
       "command": "QuadRemesh"
     },
     {
-      "id": "a221",
+      "id": "remote-221",
       "alias": "XA",
       "macro": "_SelectionFilterVertices",
       "separator": " ",
@@ -2224,7 +2224,7 @@
       "command": "SelectionFilterVertices"
     },
     {
-      "id": "a222",
+      "id": "remote-222",
       "alias": "XS",
       "macro": "_SelectionFilterEdges",
       "separator": " ",
@@ -2234,7 +2234,7 @@
       "command": "SelectionFilterEdges"
     },
     {
-      "id": "a223",
+      "id": "remote-223",
       "alias": "XD",
       "macro": "_SelectionFilterFaces",
       "separator": " ",
@@ -2244,7 +2244,7 @@
       "command": "SelectionFilterFaces"
     },
     {
-      "id": "a224",
+      "id": "remote-224",
       "alias": "XF",
       "macro": "_SelectionFilterNone",
       "separator": " ",
@@ -2254,7 +2254,7 @@
       "command": "SelectionFilterNone"
     },
     {
-      "id": "a225",
+      "id": "remote-225",
       "alias": "TG",
       "macro": "'_SubDFaceEdgeVertexToggle",
       "separator": " ",
@@ -2264,7 +2264,7 @@
       "command": "SubDFaceEdgeVertexToggle"
     },
     {
-      "id": "a226",
+      "id": "remote-226",
       "alias": "FH",
       "macro": "! _BackgroundBitmap _Visible=_No !",
       "separator": " ",
@@ -2274,7 +2274,7 @@
       "command": "BackgroundBitmap"
     },
     {
-      "id": "a227",
+      "id": "remote-227",
       "alias": "FHH",
       "macro": "! _BackgroundBitmap _Visible=_Yes !",
       "separator": " ",
@@ -2284,7 +2284,7 @@
       "command": "BackgroundBitmap"
     },
     {
-      "id": "a228",
+      "id": "remote-228",
       "alias": "WB",
       "macro": "! _PackageManager",
       "separator": " ",
@@ -2294,7 +2294,7 @@
       "command": "PackageManager"
     },
     {
-      "id": "a229",
+      "id": "remote-229",
       "alias": "YH",
       "macro": "! _-NamedView Save _Pause _Enter",
       "separator": " ",
@@ -2304,7 +2304,7 @@
       "command": "NamedView"
     },
     {
-      "id": "a230",
+      "id": "remote-230",
       "alias": "HY",
       "macro": "! _-NamedView _Restore _Pause _Enter",
       "separator": " ",
@@ -2314,7 +2314,7 @@
       "command": "NamedView"
     },
     {
-      "id": "a231",
+      "id": "remote-231",
       "alias": "XCV",
       "macro": "! _ContinueCurve",
       "separator": " ",
@@ -2324,7 +2324,7 @@
       "command": "ContinueCurve"
     },
     {
-      "id": "a232",
+      "id": "remote-232",
       "alias": "DDDD",
       "macro": "! _ScalePositions",
       "separator": " ",
@@ -2334,7 +2334,7 @@
       "command": "ScalePositions"
     },
     {
-      "id": "a233",
+      "id": "remote-233",
       "alias": "3DM",
       "macro": "! _Rescue3dmFile",
       "separator": " ",
@@ -2344,7 +2344,7 @@
       "command": "Rescue3dmFile"
     },
     {
-      "id": "a234",
+      "id": "remote-234",
       "alias": "SDD",
       "macro": "! _LockViewport",
       "separator": " ",
@@ -2354,7 +2354,7 @@
       "command": "LockViewport"
     },
     {
-      "id": "a235",
+      "id": "remote-235",
       "alias": "ET",
       "macro": "SoftTransform _Enable=_No _Enter",
       "separator": " ",
@@ -2364,7 +2364,7 @@
       "command": "SoftTransform"
     },
     {
-      "id": "a236",
+      "id": "remote-236",
       "alias": "ER",
       "macro": "SoftTransform",
       "separator": " ",
@@ -2374,7 +2374,7 @@
       "command": "SoftTransform"
     },
     {
-      "id": "a237",
+      "id": "remote-237",
       "alias": "Name",
       "macro": "! _NamedSelections",
       "separator": " ",
@@ -2384,7 +2384,7 @@
       "command": "NamedSelections"
     },
     {
-      "id": "a238",
+      "id": "remote-238",
       "alias": "MFF",
       "macro": "! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No _A",
       "separator": " ",
@@ -2394,7 +2394,7 @@
       "command": "3DFace"
     },
     {
-      "id": "a239",
+      "id": "remote-239",
       "alias": "DZ",
       "macro": "! _Align _Pause _ToCurve",
       "separator": " ",
@@ -2404,7 +2404,7 @@
       "command": "Align"
     },
     {
-      "id": "a240",
+      "id": "remote-240",
       "alias": "DX",
       "macro": "! _Align _Pause _ToLine",
       "separator": " ",
@@ -2414,7 +2414,7 @@
       "command": "Align"
     },
     {
-      "id": "a241",
+      "id": "remote-241",
       "alias": "DC",
       "macro": "! _Align _Pause _ToFitPlane",
       "separator": " ",
@@ -2424,7 +2424,7 @@
       "command": "Align"
     },
     {
-      "id": "a242",
+      "id": "remote-242",
       "alias": "DV",
       "macro": "! _Align _Pause _ToPlane",
       "separator": " ",
@@ -2434,7 +2434,7 @@
       "command": "Align"
     },
     {
-      "id": "a243",
+      "id": "remote-243",
       "alias": "DVV",
       "macro": "! _Align _Pause _ToPlane _3Point",
       "separator": " ",
@@ -2444,7 +2444,7 @@
       "command": "Align"
     },
     {
-      "id": "a244",
+      "id": "remote-244",
       "alias": "IO",
       "macro": "NoEcho -Options _C _S _C=_No _Enterend",
       "separator": " ",
@@ -2454,7 +2454,7 @@
       "command": "NoEcho"
     },
     {
-      "id": "a245",
+      "id": "remote-245",
       "alias": "OI",
       "macro": "NoEcho -Options _C _S _C=_Yes _Enterend",
       "separator": " ",
@@ -2464,7 +2464,7 @@
       "command": "NoEcho"
     },
     {
-      "id": "a246",
+      "id": "remote-246",
       "alias": "BMN",
       "macro": "! _ShowEnds",
       "separator": " ",
@@ -2474,7 +2474,7 @@
       "command": "ShowEnds"
     },
     {
-      "id": "a247",
+      "id": "remote-247",
       "alias": "OL",
       "macro": "import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\One Line-2.0.gh\"",
       "separator": " ",
@@ -2484,7 +2484,7 @@
       "command": "import"
     },
     {
-      "id": "a248",
+      "id": "remote-248",
       "alias": "EEE",
       "macro": "! _ExplodeBlock",
       "separator": " ",
@@ -2494,7 +2494,7 @@
       "command": "ExplodeBlock"
     },
     {
-      "id": "a249",
+      "id": "remote-249",
       "alias": "KS",
       "macro": "KeyShotRender",
       "separator": " ",
@@ -2504,7 +2504,7 @@
       "command": "KeyShotRender"
     },
     {
-      "id": "a250",
+      "id": "remote-250",
       "alias": "KU",
       "macro": "KeyShotUpdate",
       "separator": " ",
@@ -2514,7 +2514,7 @@
       "command": "KeyShotUpdate"
     },
     {
-      "id": "a251",
+      "id": "remote-251",
       "alias": "SSX",
       "macro": "! _SubDSweep2",
       "separator": " ",
@@ -2524,7 +2524,7 @@
       "command": "SubDSweep2"
     },
     {
-      "id": "a252",
+      "id": "remote-252",
       "alias": "SX",
       "macro": "! _SubDSweep1",
       "separator": " ",
@@ -2534,7 +2534,7 @@
       "command": "SubDSweep1"
     },
     {
-      "id": "a253",
+      "id": "remote-253",
       "alias": "LX",
       "macro": "! _SubDLoft",
       "separator": " ",
@@ -2544,7 +2544,7 @@
       "command": "SubDLoft"
     },
     {
-      "id": "a254",
+      "id": "remote-254",
       "alias": "MM",
       "macro": "! _MakeSubDFriendly",
       "separator": " ",
@@ -2554,7 +2554,7 @@
       "command": "MakeSubDFriendly"
     },
     {
-      "id": "a255",
+      "id": "remote-255",
       "alias": "AV",
       "macro": "! _AlignVertices",
       "separator": " ",
@@ -2564,7 +2564,7 @@
       "command": "AlignVertices"
     },
     {
-      "id": "a256",
+      "id": "remote-256",
       "alias": "JJJ",
       "macro": "! _Block",
       "separator": " ",
@@ -2574,7 +2574,7 @@
       "command": "Block"
     },
     {
-      "id": "a257",
+      "id": "remote-257",
       "alias": "FUU",
       "macro": "CommandPrompt _S _T _Enter",
       "separator": " ",
@@ -2584,7 +2584,7 @@
       "command": "CommandPrompt"
     },
     {
-      "id": "a258",
+      "id": "remote-258",
       "alias": "IX",
       "macro": "! _Fill",
       "separator": " ",
@@ -2594,7 +2594,7 @@
       "command": "Fill"
     },
     {
-      "id": "a259",
+      "id": "remote-259",
       "alias": "FB",
       "macro": "! _BackgroundBitmap _Align _Pause _Pause _Pause _Pause !",
       "separator": " ",
@@ -2604,7 +2604,7 @@
       "command": "BackgroundBitmap"
     },
     {
-      "id": "a260",
+      "id": "remote-260",
       "alias": "MG",
       "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Ghosted",
       "separator": " ",
@@ -2614,7 +2614,7 @@
       "command": "SetDisplayMode"
     },
     {
-      "id": "a261",
+      "id": "remote-261",
       "alias": "BCV",
       "macro": "! _DimCurveLength",
       "separator": " ",
@@ -2624,7 +2624,7 @@
       "command": "DimCurveLength"
     },
     {
-      "id": "a262",
+      "id": "remote-262",
       "alias": "TE",
       "macro": "! _Text",
       "separator": " ",
@@ -2634,7 +2634,7 @@
       "command": "Text"
     },
     {
-      "id": "a263",
+      "id": "remote-263",
       "alias": "JB",
       "macro": "NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.2 _Enterend",
       "separator": " ",
@@ -2644,7 +2644,7 @@
       "command": "NoEcho"
     },
     {
-      "id": "a264",
+      "id": "remote-264",
       "alias": "JM",
       "macro": "NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=1 _Enterend",
       "separator": " ",
@@ -2654,7 +2654,7 @@
       "command": "NoEcho"
     },
     {
-      "id": "a265",
+      "id": "remote-265",
       "alias": "JN",
       "macro": "NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.6 _Enterend",
       "separator": " ",
@@ -2664,7 +2664,7 @@
       "command": "NoEcho"
     },
     {
-      "id": "a266",
+      "id": "remote-266",
       "alias": "KLL",
       "macro": "! _ApplyCrv",
       "separator": " ",
@@ -2674,7 +2674,7 @@
       "command": "ApplyCrv"
     },
     {
-      "id": "a267",
+      "id": "remote-267",
       "alias": "WH",
       "macro": "! _What",
       "separator": " ",
@@ -2684,7 +2684,7 @@
       "command": "What"
     },
     {
-      "id": "a268",
+      "id": "remote-268",
       "alias": "GI",
       "macro": "! _GumballAlignment _CPlane",
       "separator": " ",
@@ -2694,7 +2694,7 @@
       "command": "GumballAlignment"
     },
     {
-      "id": "a269",
+      "id": "remote-269",
       "alias": "GO",
       "macro": "! _GumballAlignment _Object",
       "separator": " ",
@@ -2704,7 +2704,7 @@
       "command": "GumballAlignment"
     },
     {
-      "id": "a270",
+      "id": "remote-270",
       "alias": "GP",
       "macro": "! _GumballAlignment _World",
       "separator": " ",
@@ -2714,7 +2714,7 @@
       "command": "GumballAlignment"
     },
     {
-      "id": "a271",
+      "id": "remote-271",
       "alias": "GY",
       "macro": "! _GumballRelocate _Pause _Pause _Enter",
       "separator": " ",
@@ -2724,7 +2724,7 @@
       "command": "GumballRelocate"
     },
     {
-      "id": "a272",
+      "id": "remote-272",
       "alias": "ST",
       "macro": "'_SelPolySrf",
       "separator": " ",
@@ -2734,7 +2734,7 @@
       "command": "SelPolySrf"
     },
     {
-      "id": "a273",
+      "id": "remote-273",
       "alias": "GF",
       "macro": "! _RadiateFind",
       "separator": " ",
@@ -2744,7 +2744,7 @@
       "command": "RadiateFind"
     },
     {
-      "id": "a274",
+      "id": "remote-274",
       "alias": "GTT",
       "macro": "! _RemoveSymmetry",
       "separator": " ",
@@ -2754,7 +2754,7 @@
       "command": "RemoveSymmetry"
     },
     {
-      "id": "a275",
+      "id": "remote-275",
       "alias": "YYY",
       "macro": "! _Intersect _Pause _SetRedrawOff '_Invert _Split '_SelPt _Enter '_Invert _Delete _SetRedrawOn",
       "separator": " ",
@@ -2764,7 +2764,7 @@
       "command": "Intersect"
     },
     {
-      "id": "a276",
+      "id": "remote-276",
       "alias": "RFG",
       "macro": "! _Circle _FitPoints _Pause '_SelLast -Rebuild _D=3 _D=Yes _P _Pause _Enter _ExtrudeCrv _Pause _Solid=_No _B=_No _L=_Yes _Output=_SubD 2 _Enter",
       "separator": " ",
@@ -2774,7 +2774,7 @@
       "command": "Circle"
     },
     {
-      "id": "a277",
+      "id": "remote-277",
       "alias": "POM",
       "macro": "'_CPlane _Object",
       "separator": " ",
@@ -2784,7 +2784,7 @@
       "command": "CPlane"
     },
     {
-      "id": "a278",
+      "id": "remote-278",
       "alias": "DQ",
       "macro": "! _Distribute",
       "separator": " ",
@@ -2794,7 +2794,7 @@
       "command": "Distribute"
     },
     {
-      "id": "a279",
+      "id": "remote-279",
       "alias": "WX",
       "macro": "! _Revolve _Pause _Pause _Pause _Output=_SubD",
       "separator": " ",
@@ -2804,7 +2804,7 @@
       "command": "Revolve"
     },
     {
-      "id": "a280",
+      "id": "remote-280",
       "alias": "JPM",
       "macro": "! _ClippingPlane",
       "separator": " ",
@@ -2814,7 +2814,7 @@
       "command": "ClippingPlane"
     },
     {
-      "id": "a281",
+      "id": "remote-281",
       "alias": "SZ",
       "macro": "ShowZBuffer",
       "separator": " ",
@@ -2824,7 +2824,7 @@
       "command": "ShowZBuffer"
     },
     {
-      "id": "a282",
+      "id": "remote-282",
       "alias": "HP",
       "macro": "! _HistoryPurge _A",
       "separator": " ",
@@ -2834,7 +2834,7 @@
       "command": "HistoryPurge"
     },
     {
-      "id": "a283",
+      "id": "remote-283",
       "alias": "MD",
       "macro": "! _Subdivide",
       "separator": " ",
@@ -2844,7 +2844,7 @@
       "command": "Subdivide"
     },
     {
-      "id": "a284",
+      "id": "remote-284",
       "alias": "TN",
       "macro": "! _ToNurbs _D=_Yes",
       "separator": " ",
@@ -2854,7 +2854,7 @@
       "command": "ToNurbs"
     },
     {
-      "id": "a285",
+      "id": "remote-285",
       "alias": "SY",
       "macro": "'_SelMesh",
       "separator": " ",
@@ -2864,7 +2864,7 @@
       "command": "SelMesh"
     },
     {
-      "id": "a286",
+      "id": "remote-286",
       "alias": "SU",
       "macro": "'_SelSubD",
       "separator": " ",
@@ -2874,7 +2874,7 @@
       "command": "SelSubD"
     },
     {
-      "id": "a287",
+      "id": "remote-287",
       "alias": "BFF",
       "macro": "!_SubdExpandEdges",
       "separator": " ",
@@ -2884,7 +2884,7 @@
       "command": "SubdExpandEdges"
     },
     {
-      "id": "a288",
+      "id": "remote-288",
       "alias": "DAC",
       "macro": "DivideAlongCreases",
       "separator": " ",
@@ -2894,7 +2894,7 @@
       "command": "DivideAlongCreases"
     },
     {
-      "id": "a289",
+      "id": "remote-289",
       "alias": "HHM",
       "macro": "ShowRenderMesh",
       "separator": " ",
@@ -2904,7 +2904,7 @@
       "command": "ShowRenderMesh"
     },
     {
-      "id": "a290",
+      "id": "remote-290",
       "alias": "HM",
       "macro": "HideRenderMesh",
       "separator": " ",
@@ -2914,7 +2914,7 @@
       "command": "HideRenderMesh"
     },
     {
-      "id": "a291",
+      "id": "remote-291",
       "alias": "EM",
       "macro": "ExtractRenderMesh",
       "separator": " ",
@@ -2924,7 +2924,7 @@
       "command": "ExtractRenderMesh"
     },
     {
-      "id": "a292",
+      "id": "remote-292",
       "alias": "HF",
       "macro": "! _Heightfield",
       "separator": " ",
@@ -2934,7 +2934,7 @@
       "command": "Heightfield"
     },
     {
-      "id": "a293",
+      "id": "remote-293",
       "alias": "XH",
       "macro": "! _SetPerFaceColorByFacePack",
       "separator": " ",
@@ -2944,7 +2944,7 @@
       "command": "SetPerFaceColorByFacePack"
     },
     {
-      "id": "a294",
+      "id": "remote-294",
       "alias": "XHH",
       "macro": "! _RemovePerFaceColors _Pause _Enter",
       "separator": " ",
@@ -2954,7 +2954,7 @@
       "command": "RemovePerFaceColors"
     },
     {
-      "id": "a295",
+      "id": "remote-295",
       "alias": "XN",
       "macro": "! _Xnurbs",
       "separator": " ",
@@ -2964,7 +2964,7 @@
       "command": "Xnurbs"
     },
     {
-      "id": "a296",
+      "id": "remote-296",
       "alias": "ADD",
       "macro": "! _Inset",
       "separator": " ",
@@ -2974,7 +2974,7 @@
       "command": "Inset"
     },
     {
-      "id": "a297",
+      "id": "remote-297",
       "alias": "OK",
       "macro": "import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\Hole array-AT2.0.gh\"",
       "separator": " ",
@@ -2984,7 +2984,7 @@
       "command": "import"
     },
     {
-      "id": "a298",
+      "id": "remote-298",
       "alias": "GH2",
       "macro": "_NoEcho _SetRedrawOff -Squish _Enter _SplitSeams=_No _Enter  _SelLast -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn",
       "separator": " ",
@@ -2994,7 +2994,7 @@
       "command": "NoEcho"
     },
     {
-      "id": "a299",
+      "id": "remote-299",
       "alias": "GH1",
       "macro": "_NoEcho _SetRedrawOff -Mesh _Pause _D _A _Angle=2 _AspectRatio=1 _Enter _Enter _SelLast  -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn",
       "separator": " ",
@@ -3004,7 +3004,7 @@
       "command": "NoEcho"
     },
     {
-      "id": "a300",
+      "id": "remote-300",
       "alias": "GH3",
       "macro": "_NoEcho _SetRedrawOff -_Layer _F Mesh _Enter _SetRedrawOn",
       "separator": " ",
@@ -3014,7 +3014,7 @@
       "command": "NoEcho"
     },
     {
-      "id": "a301",
+      "id": "remote-301",
       "alias": "GH4",
       "macro": "_NoEcho _SetRedrawOff -_Layer _O Mesh _Enter _SetRedrawOn",
       "separator": " ",
@@ -3024,7 +3024,7 @@
       "command": "NoEcho"
     },
     {
-      "id": "a302",
+      "id": "remote-302",
       "alias": "TMM",
       "macro": "! _Mesh",
       "separator": " ",
@@ -3034,7 +3034,7 @@
       "command": "Mesh"
     },
     {
-      "id": "a303",
+      "id": "remote-303",
       "alias": "M2",
       "macro": "-Squish _Enter _SplitSeams=_No _Enter",
       "separator": " ",
@@ -3044,7 +3044,7 @@
       "command": "Squish"
     },
     {
-      "id": "a304",
+      "id": "remote-304",
       "alias": "OKK",
       "macro": "import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\Hole array-AR2.0.gh\"",
       "separator": " ",
@@ -3054,7 +3054,7 @@
       "command": "import"
     },
     {
-      "id": "a305",
+      "id": "remote-305",
       "alias": "LKJ",
       "macro": "import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\FlowAlongSrf-2.0.gh\"",
       "separator": " ",
@@ -3064,7 +3064,7 @@
       "command": "import"
     },
     {
-      "id": "a306",
+      "id": "remote-306",
       "alias": "ZXM",
       "macro": "! _DupMeshEdge",
       "separator": " ",
@@ -3074,7 +3074,7 @@
       "command": "DupMeshEdge"
     },
     {
-      "id": "a307",
+      "id": "remote-307",
       "alias": "YYYY",
       "macro": "! _SplitDisjointMesh",
       "separator": " ",
@@ -3084,7 +3084,7 @@
       "command": "SplitDisjointMesh"
     },
     {
-      "id": "a308",
+      "id": "remote-308",
       "alias": "OPS",
       "macro": "! _Containers",
       "separator": " ",
@@ -3094,7 +3094,7 @@
       "command": "Containers"
     },
     {
-      "id": "a309",
+      "id": "remote-309",
       "alias": "BVC",
       "macro": "! _DimVolume",
       "separator": " ",
@@ -3104,7 +3104,7 @@
       "command": "DimVolume"
     },
     {
-      "id": "a310",
+      "id": "remote-310",
       "alias": "PP",
       "macro": "! _PushPull",
       "separator": " ",
@@ -3114,7 +3114,7 @@
       "command": "PushPull"
     },
     {
-      "id": "a311",
+      "id": "remote-311",
       "alias": "YR",
       "macro": "! _SplitRefitSurface _CreateBeziers=_Yes _Deletelput=_Yes _Pause _Pause _Degree=5",
       "separator": " ",
@@ -3124,7 +3124,7 @@
       "command": "SplitRefitSurface"
     },
     {
-      "id": "a312",
+      "id": "remote-312",
       "alias": "ACC",
       "macro": "! _SubDCrease",
       "separator": " ",
@@ -3134,17 +3134,7 @@
       "command": "SubDCrease"
     },
     {
-      "id": "a313",
-      "alias": "ES",
-      "macro": "EnscapeStartCommand",
-      "separator": " ",
-      "name": "启动 Enscape",
-      "category": "插件",
-      "description": "启动 Enscape（EnscapeStartCommand）",
-      "command": "EnscapeStartCommand"
-    },
-    {
-      "id": "a314",
+      "id": "remote-314",
       "alias": "STL",
       "macro": "ShrinkWrap",
       "separator": " ",
@@ -3154,7 +3144,7 @@
       "command": "ShrinkWrap"
     },
     {
-      "id": "a315",
+      "id": "remote-315",
       "alias": "PMC",
       "macro": "! _Hatch",
       "separator": " ",
@@ -3164,7 +3154,7 @@
       "command": "Hatch"
     },
     {
-      "id": "a316",
+      "id": "remote-316",
       "alias": "AM",
       "macro": "'_AutoAlignCPlane _Enabled _Enter",
       "separator": " ",
@@ -3174,7 +3164,7 @@
       "command": "AutoAlignCPlane"
     },
     {
-      "id": "a317",
+      "id": "remote-317",
       "alias": "YUU",
       "macro": "! _ExtendTrimmedSrf",
       "separator": " ",
@@ -3184,7 +3174,7 @@
       "command": "ExtendTrimmedSrf"
     },
     {
-      "id": "a318",
+      "id": "remote-318",
       "alias": "RH",
       "macro": "RhinoHair",
       "separator": " ",
@@ -3194,7 +3184,7 @@
       "command": "RhinoHair"
     },
     {
-      "id": "a319",
+      "id": "remote-319",
       "alias": "CZZ",
       "macro": "! _Line _Normal",
       "separator": " ",
@@ -3204,7 +3194,7 @@
       "command": "Line"
     },
     {
-      "id": "a320",
+      "id": "remote-320",
       "alias": "MK",
       "macro": "! _ExtractControlPolygon",
       "separator": " ",
@@ -3214,7 +3204,7 @@
       "command": "ExtractControlPolygon"
     },
     {
-      "id": "a321",
+      "id": "remote-321",
       "alias": "PMM",
       "macro": "'_CPlane _World _Top",
       "separator": " ",
@@ -3224,7 +3214,7 @@
       "command": "CPlane"
     },
     {
-      "id": "a322",
+      "id": "remote-322",
       "alias": "SF",
       "macro": "SelectionFilter",
       "separator": " ",
@@ -3234,7 +3224,7 @@
       "command": "SelectionFilter"
     },
     {
-      "id": "a323",
+      "id": "remote-323",
       "alias": "GXY",
       "macro": "! _Reflect",
       "separator": " ",
@@ -3244,7 +3234,7 @@
       "command": "Reflect"
     },
     {
-      "id": "a324",
+      "id": "remote-324",
       "alias": "QUAD",
       "macro": "! _QuadRemesh",
       "separator": " ",
@@ -3254,7 +3244,7 @@
       "command": "QuadRemesh"
     },
     {
-      "id": "a325",
+      "id": "remote-325",
       "alias": "LL",
       "macro": "_Box",
       "separator": " ",
@@ -3264,7 +3254,7 @@
       "command": "Box"
     },
     {
-      "id": "a326",
+      "id": "remote-326",
       "alias": "CH",
       "macro": "! _Cylinder",
       "separator": " ",
@@ -3274,7 +3264,7 @@
       "command": "Cylinder"
     },
     {
-      "id": "a327",
+      "id": "remote-327",
       "alias": "FZZ",
       "macro": "! _BackgroundBitmap _Grayscale=_No !",
       "separator": " ",
@@ -3284,7 +3274,7 @@
       "command": "BackgroundBitmap"
     },
     {
-      "id": "a328",
+      "id": "remote-328",
       "alias": "JPL",
       "macro": "! _ClippingPlane",
       "separator": " ",
@@ -3294,7 +3284,7 @@
       "command": "ClippingPlane"
     },
     {
-      "id": "a329",
+      "id": "remote-329",
       "alias": "DG",
       "macro": "_Line _Normal _Pause _Pause 0.001 _NoEcho _Plane a '_SelLast 0 10 10 SetRedrawOff _SelLast '_CPlane _Object _Move v '_SelLast 0 200 _CPlane _World _Top _SelNone _SelSmall 0.01 Delete Enter SetRedrawOn",
       "separator": " ",
@@ -3304,7 +3294,7 @@
       "command": "Line"
     },
     {
-      "id": "a330",
+      "id": "remote-330",
       "alias": "S1",
       "macro": "'_SelSubD",
       "separator": " ",
@@ -3314,7 +3304,7 @@
       "command": "SelSubD"
     },
     {
-      "id": "a331",
+      "id": "remote-331",
       "alias": "YX",
       "macro": ".X 0",
       "separator": " ",
@@ -3324,7 +3314,7 @@
       "command": "X"
     },
     {
-      "id": "a332",
+      "id": "remote-332",
       "alias": "CB",
       "macro": "circle",
       "separator": " ",
@@ -3334,7 +3324,7 @@
       "command": "circle"
     },
     {
-      "id": "a333",
+      "id": "remote-333",
       "alias": "AB",
       "macro": "_ApplyBoxMapping",
       "separator": " ",
@@ -3344,7 +3334,7 @@
       "command": "ApplyBoxMapping"
     },
     {
-      "id": "a334",
+      "id": "remote-334",
       "alias": "ABB",
       "macro": "_MatchMapping",
       "separator": " ",
@@ -3354,7 +3344,7 @@
       "command": "MatchMapping"
     },
     {
-      "id": "a335",
+      "id": "remote-335",
       "alias": "S2",
       "macro": "'_SelMesh",
       "separator": " ",
@@ -3364,7 +3354,7 @@
       "command": "SelMesh"
     },
     {
-      "id": "a336",
+      "id": "remote-336",
       "alias": "SQQ",
       "macro": "'_SelBlockInstance",
       "separator": " ",
@@ -3374,7 +3364,7 @@
       "command": "SelBlockInstance"
     },
     {
-      "id": "a337",
+      "id": "remote-337",
       "alias": "MA",
       "macro": "_MatchProperties",
       "separator": " ",
@@ -3384,7 +3374,7 @@
       "command": "MatchProperties"
     },
     {
-      "id": "a338",
+      "id": "remote-338",
       "alias": "PU",
       "macro": "Purge",
       "separator": " ",
@@ -3394,7 +3384,7 @@
       "command": "Purge"
     },
     {
-      "id": "a339",
+      "id": "remote-339",
       "alias": "VV",
       "macro": "_-ViewportProperties _Projection _Toggle _Parallel",
       "separator": " ",
@@ -3404,7 +3394,7 @@
       "command": "ViewportProperties"
     },
     {
-      "id": "a340",
+      "id": "remote-340",
       "alias": "Z1",
       "macro": "'_CPlane",
       "separator": " ",
@@ -3414,7 +3404,7 @@
       "command": "CPlane"
     },
     {
-      "id": "a341",
+      "id": "remote-341",
       "alias": "Z2",
       "macro": "'_CPlane _3POINT",
       "separator": " ",
@@ -3424,7 +3414,7 @@
       "command": "CPlane"
     },
     {
-      "id": "a342",
+      "id": "remote-342",
       "alias": "MB",
       "macro": "_MeshBox",
       "separator": " ",
@@ -3434,7 +3424,7 @@
       "command": "MeshBox"
     },
     {
-      "id": "a343",
+      "id": "remote-343",
       "alias": "X1",
       "macro": "! _-SetPt XSet=Yes YSet=No ZSet=No Alignment=World",
       "separator": " ",
@@ -3444,7 +3434,7 @@
       "command": "SetPt"
     },
     {
-      "id": "a344",
+      "id": "remote-344",
       "alias": "X2",
       "macro": "! _-SetPt XSet=No YSet=Yes ZSet=No Alignment=World",
       "separator": " ",
@@ -3454,7 +3444,7 @@
       "command": "SetPt"
     },
     {
-      "id": "a345",
+      "id": "remote-345",
       "alias": "X3",
       "macro": "! _-SetPt XSet=No YSet=No ZSet=Yes Alignment=World",
       "separator": " ",
@@ -3464,7 +3454,7 @@
       "command": "SetPt"
     },
     {
-      "id": "a346",
+      "id": "remote-346",
       "alias": "TC",
       "macro": "_MatchLayer",
       "separator": " ",
@@ -3474,7 +3464,7 @@
       "command": "MatchLayer"
     },
     {
-      "id": "a347",
+      "id": "remote-347",
       "alias": "S0",
       "macro": "_Select _Pause _SelNone _-SelLayer _Pick _SelPrev _Enter _Isolate _SelNone",
       "separator": " ",
@@ -3484,7 +3474,7 @@
       "command": "Select"
     },
     {
-      "id": "a348",
+      "id": "remote-348",
       "alias": "CCC",
       "macro": "CloseCrv",
       "separator": " ",
@@ -3494,7 +3484,7 @@
       "command": "CloseCrv"
     },
     {
-      "id": "a349",
+      "id": "remote-349",
       "alias": "LA",
       "macro": "'_lasso",
       "separator": " ",
@@ -3504,7 +3494,7 @@
       "command": "lasso"
     },
     {
-      "id": "a350",
+      "id": "remote-350",
       "alias": "MWW",
       "macro": "_MappingWidget",
       "separator": " ",
@@ -3514,37 +3504,7 @@
       "command": "MappingWidget"
     },
     {
-      "id": "a351",
-      "alias": "E3",
-      "macro": "EnscapeEnableOrDisableCameraSyncCommand",
-      "separator": " ",
-      "name": "Enscape 相机同步",
-      "category": "插件",
-      "description": "Enscape 相机同步（EnscapeEnableOrDisableCameraSyncCommand）",
-      "command": "EnscapeEnableOrDisableCameraSyncCommand"
-    },
-    {
-      "id": "a352",
-      "alias": "E1",
-      "macro": "EnscapeOpenMaterialEditorCommand",
-      "separator": " ",
-      "name": "Enscape 材质",
-      "category": "插件",
-      "description": "Enscape 材质（EnscapeOpenMaterialEditorCommand）",
-      "command": "EnscapeOpenMaterialEditorCommand"
-    },
-    {
-      "id": "a353",
-      "alias": "E2",
-      "macro": "EnscapeOpenAssetLibraryBrowserCommand",
-      "separator": " ",
-      "name": "Enscape 资源库",
-      "category": "插件",
-      "description": "Enscape 资源库（EnscapeOpenAssetLibraryBrowserCommand）",
-      "command": "EnscapeOpenAssetLibraryBrowserCommand"
-    },
-    {
-      "id": "a354",
+      "id": "remote-354",
       "alias": "E4",
       "macro": "Sun",
       "separator": " ",
@@ -3554,7 +3514,7 @@
       "command": "Sun"
     },
     {
-      "id": "a355",
+      "id": "remote-355",
       "alias": "VVV",
       "macro": "_-ViewportProperties _Projection _TwoPointPerspective",
       "separator": " ",
@@ -3564,7 +3524,7 @@
       "command": "ViewportProperties"
     },
     {
-      "id": "a356",
+      "id": "remote-356",
       "alias": "VVA",
       "macro": "_PerspectiveAngle",
       "separator": " ",
@@ -3574,7 +3534,7 @@
       "command": "PerspectiveAngle"
     },
     {
-      "id": "a357",
+      "id": "remote-357",
       "alias": "GG",
       "macro": "_Slide",
       "separator": " ",
@@ -3584,7 +3544,7 @@
       "command": "Slide"
     },
     {
-      "id": "a358",
+      "id": "remote-358",
       "alias": "exx",
       "macro": "_Silhouette",
       "separator": " ",
@@ -3594,7 +3554,7 @@
       "command": "Silhouette"
     },
     {
-      "id": "a359",
+      "id": "remote-359",
       "alias": "MJ",
       "macro": "Area",
       "separator": " ",
@@ -3604,7 +3564,7 @@
       "command": "Area"
     },
     {
-      "id": "a360",
+      "id": "remote-360",
       "alias": "S4",
       "macro": "'_SelDim",
       "separator": " ",
@@ -3614,7 +3574,7 @@
       "command": "SelDim"
     },
     {
-      "id": "a361",
+      "id": "remote-361",
       "alias": "NN",
       "macro": "'_SetDisplayMode _Shaded2",
       "separator": " ",
@@ -3624,7 +3584,7 @@
       "command": "SetDisplayMode"
     },
     {
-      "id": "a362",
+      "id": "remote-362",
       "alias": "S3",
       "macro": "'_SelLight",
       "separator": " ",
@@ -3634,7 +3594,7 @@
       "command": "SelLight"
     },
     {
-      "id": "a363",
+      "id": "remote-363",
       "alias": "V1",
       "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Arctic",
       "separator": " ",
@@ -3644,7 +3604,7 @@
       "command": "SetDisplayMode"
     },
     {
-      "id": "a364",
+      "id": "remote-364",
       "alias": "CD",
       "macro": "Length",
       "separator": " ",
@@ -3654,7 +3614,7 @@
       "command": "Length"
     },
     {
-      "id": "a365",
+      "id": "remote-365",
       "alias": "B1",
       "macro": "block",
       "separator": " ",
@@ -3664,7 +3624,7 @@
       "command": "block"
     },
     {
-      "id": "a366",
+      "id": "remote-366",
       "alias": "B2",
       "macro": "blockmanager",
       "separator": " ",
@@ -3674,7 +3634,7 @@
       "command": "blockmanager"
     },
     {
-      "id": "a367",
+      "id": "remote-367",
       "alias": "STT",
       "macro": "SelText",
       "separator": " ",
@@ -3684,7 +3644,7 @@
       "command": "SelText"
     },
     {
-      "id": "a368",
+      "id": "remote-368",
       "alias": "V2",
       "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Diagram",
       "separator": " ",
@@ -3694,7 +3654,7 @@
       "command": "SetDisplayMode"
     },
     {
-      "id": "a369",
+      "id": "remote-369",
       "alias": "V3",
       "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Ghosted",
       "separator": " ",
@@ -3704,7 +3664,7 @@
       "command": "SetDisplayMode"
     },
     {
-      "id": "a370",
+      "id": "remote-370",
       "alias": "P0",
       "macro": "_DisableClippingPlane",
       "separator": " ",
@@ -3714,7 +3674,7 @@
       "command": "DisableClippingPlane"
     },
     {
-      "id": "a371",
+      "id": "remote-371",
       "alias": "P9",
       "macro": "_EnableClippingPlane",
       "separator": " ",
@@ -3724,7 +3684,7 @@
       "command": "EnableClippingPlane"
     },
     {
-      "id": "a372",
+      "id": "remote-372",
       "alias": "CTC",
       "macro": "ChangeToCurrentLayer",
       "separator": " ",
@@ -3734,7 +3694,7 @@
       "command": "ChangeToCurrentLayer"
     },
     {
-      "id": "a373",
+      "id": "remote-373",
       "alias": "SC",
       "macro": "SelClippingPlane",
       "separator": " ",
@@ -3744,7 +3704,7 @@
       "command": "SelClippingPlane"
     },
     {
-      "id": "a374",
+      "id": "remote-374",
       "alias": "S5",
       "macro": "'_SelLayer",
       "separator": " ",
@@ -3754,7 +3714,7 @@
       "command": "SelLayer"
     },
     {
-      "id": "a375",
+      "id": "remote-375",
       "alias": "Q1",
       "macro": "'_SetView _Wrold _Top",
       "separator": " ",
@@ -3764,7 +3724,7 @@
       "command": "SetView"
     },
     {
-      "id": "a376",
+      "id": "remote-376",
       "alias": "Q2",
       "macro": "'_SetView _Wrold _Left",
       "separator": " ",
@@ -3774,7 +3734,7 @@
       "command": "SetView"
     },
     {
-      "id": "a377",
+      "id": "remote-377",
       "alias": "Q3",
       "macro": "'_SetView _Wrold _Front",
       "separator": " ",
@@ -3784,7 +3744,7 @@
       "command": "SetView"
     },
     {
-      "id": "a378",
+      "id": "remote-378",
       "alias": "Q11",
       "macro": "'_SetView _Wrold _Perspective",
       "separator": " ",
@@ -3794,7 +3754,7 @@
       "command": "SetView"
     },
     {
-      "id": "a379",
+      "id": "remote-379",
       "alias": "Q22",
       "macro": "'_SetView _Wrold _Right",
       "separator": " ",
@@ -3804,7 +3764,7 @@
       "command": "SetView"
     },
     {
-      "id": "a380",
+      "id": "remote-380",
       "alias": "Q33",
       "macro": "'_SetView _Wrold _Back",
       "separator": " ",
@@ -3814,7 +3774,7 @@
       "command": "SetView"
     },
     {
-      "id": "a381",
+      "id": "remote-381",
       "alias": "V5",
       "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive",
       "separator": " ",
@@ -3824,7 +3784,7 @@
       "command": "SetDisplayMode"
     },
     {
-      "id": "a382",
+      "id": "remote-382",
       "alias": "V11",
       "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_ArcticLines",
       "separator": " ",
@@ -3834,7 +3794,7 @@
       "command": "SetDisplayMode"
     },
     {
-      "id": "a383",
+      "id": "remote-383",
       "alias": "V4",
       "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines",
       "separator": " ",
@@ -3844,7 +3804,7 @@
       "command": "SetDisplayMode"
     },
     {
-      "id": "a384",
+      "id": "remote-384",
       "alias": "VRI",
       "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive",
       "separator": " ",
@@ -3854,27 +3814,7 @@
       "command": "SetDisplayMode"
     },
     {
-      "id": "a385",
-      "alias": "VR",
-      "macro": "_vrayRender",
-      "separator": " ",
-      "name": "V-Ray 渲染",
-      "category": "插件",
-      "description": "V-Ray 渲染（vrayRender）",
-      "command": "vrayRender"
-    },
-    {
-      "id": "a386",
-      "alias": "RV",
-      "macro": "!_vrayRender Interactive",
-      "separator": " ",
-      "name": "V-Ray 渲染",
-      "category": "插件",
-      "description": "V-Ray 渲染（vrayRender）",
-      "command": "vrayRender"
-    },
-    {
-      "id": "a387",
+      "id": "remote-387",
       "alias": "N",
       "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Shaded",
       "separator": " ",
@@ -3884,7 +3824,7 @@
       "command": "SetDisplayMode"
     },
     {
-      "id": "a388",
+      "id": "remote-388",
       "alias": "ESS",
       "macro": "! _ExtractLineTypeSegments",
       "separator": " ",
@@ -3894,27 +3834,7 @@
       "command": "ExtractLineTypeSegments"
     },
     {
-      "id": "a389",
-      "alias": "ESOP",
-      "macro": "EnscapeOpenGeneralSettingsCommand",
-      "separator": " ",
-      "name": "Enscape 设置",
-      "category": "插件",
-      "description": "Enscape 设置（EnscapeOpenGeneralSettingsCommand）",
-      "command": "EnscapeOpenGeneralSettingsCommand"
-    },
-    {
-      "id": "a390",
-      "alias": "EOP",
-      "macro": "EnscapeOpenGeneralSettingsCommand",
-      "separator": " ",
-      "name": "Enscape 设置",
-      "category": "插件",
-      "description": "Enscape 设置（EnscapeOpenGeneralSettingsCommand）",
-      "command": "EnscapeOpenGeneralSettingsCommand"
-    },
-    {
-      "id": "a391",
+      "id": "remote-391",
       "alias": "MC",
       "macro": "_MergeCoplanarFace",
       "separator": " ",
@@ -3924,7 +3844,7 @@
       "command": "MergeCoplanarFace"
     },
     {
-      "id": "a392",
+      "id": "remote-392",
       "alias": "MCC",
       "macro": "_MergeAllCoplanarFaces",
       "separator": " ",
@@ -3934,7 +3854,7 @@
       "command": "MergeAllCoplanarFaces"
     },
     {
-      "id": "a393",
+      "id": "remote-393",
       "alias": "EED",
       "macro": "_ExtrudeSubD",
       "separator": " ",
@@ -3944,7 +3864,7 @@
       "command": "ExtrudeSubD"
     },
     {
-      "id": "a394",
+      "id": "remote-394",
       "alias": "A1",
       "macro": "_Isometric _NE",
       "separator": " ",
@@ -3954,7 +3874,7 @@
       "command": "Isometric"
     },
     {
-      "id": "a395",
+      "id": "remote-395",
       "alias": "A2",
       "macro": "_Isometric _NW",
       "separator": " ",
@@ -3964,7 +3884,7 @@
       "command": "Isometric"
     },
     {
-      "id": "a396",
+      "id": "remote-396",
       "alias": "A3",
       "macro": "_Isometric _SE",
       "separator": " ",
@@ -3974,7 +3894,7 @@
       "command": "Isometric"
     },
     {
-      "id": "a397",
+      "id": "remote-397",
       "alias": "A4",
       "macro": "_Isometric _SW",
       "separator": " ",
@@ -3984,17 +3904,7 @@
       "command": "Isometric"
     },
     {
-      "id": "a398",
-      "alias": "R1",
-      "macro": "! _vrayRender Interactive",
-      "separator": " ",
-      "name": "V-Ray 渲染",
-      "category": "插件",
-      "description": "V-Ray 渲染（vrayRender）",
-      "command": "vrayRender"
-    },
-    {
-      "id": "a399",
+      "id": "remote-399",
       "alias": "NL",
       "macro": "_Line _Normal _Pause",
       "separator": " ",
@@ -4004,7 +3914,7 @@
       "command": "Line"
     },
     {
-      "id": "a400",
+      "id": "remote-400",
       "alias": "C2",
       "macro": "Crv2View",
       "separator": " ",
@@ -4014,7 +3924,7 @@
       "command": "Crv2View"
     },
     {
-      "id": "a401",
+      "id": "remote-401",
       "alias": "WS",
       "macro": "worksession",
       "separator": " ",
@@ -4024,7 +3934,7 @@
       "command": "worksession"
     },
     {
-      "id": "a402",
+      "id": "remote-402",
       "alias": "W1",
       "macro": "_selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _save",
       "separator": " ",
@@ -4034,7 +3944,7 @@
       "command": "selall"
     },
     {
-      "id": "a403",
+      "id": "remote-403",
       "alias": "W2",
       "macro": "_selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _save",
       "separator": " ",
@@ -4044,7 +3954,7 @@
       "command": "selall"
     },
     {
-      "id": "a404",
+      "id": "remote-404",
       "alias": "W3",
       "macro": "_selall _ExplodeBlock _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _Purge _save",
       "separator": " ",
@@ -4054,7 +3964,7 @@
       "command": "selall"
     },
     {
-      "id": "a405",
+      "id": "remote-405",
       "alias": "T1",
       "macro": "! _ToSubD _Pause _D=_Yes _Enter _ExtractControlPolygon",
       "separator": " ",
@@ -4064,7 +3974,7 @@
       "command": "ToSubD"
     },
     {
-      "id": "a406",
+      "id": "remote-406",
       "alias": "T2",
       "macro": "! _Explode _UnifyMeshNormals _join",
       "separator": " ",
@@ -4074,7 +3984,7 @@
       "command": "Explode"
     },
     {
-      "id": "a407",
+      "id": "remote-407",
       "alias": "Y6",
       "macro": "! _Split _Point",
       "separator": " ",
@@ -4084,7 +3994,7 @@
       "command": "Split"
     },
     {
-      "id": "a408",
+      "id": "remote-408",
       "alias": "M1",
       "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines",
       "separator": " ",
@@ -4094,47 +4004,7 @@
       "command": "SetDisplayMode"
     },
     {
-      "id": "a409",
-      "alias": "D3",
-      "macro": "D5LiveSyncViewSyncOn",
-      "separator": " ",
-      "name": "D5 视角同步开启",
-      "category": "插件",
-      "description": "D5 视角同步开启（D5LiveSyncViewSyncOn）",
-      "command": "D5LiveSyncViewSyncOn"
-    },
-    {
-      "id": "a410",
-      "alias": "D33",
-      "macro": "D5LiveSyncViewSyncOff",
-      "separator": " ",
-      "name": "D5 视角同步关闭",
-      "category": "插件",
-      "description": "D5 视角同步关闭（D5LiveSyncViewSyncOff）",
-      "command": "D5LiveSyncViewSyncOff"
-    },
-    {
-      "id": "a411",
-      "alias": "D1",
-      "macro": "D5LiveSyncStart",
-      "separator": " ",
-      "name": "D5 同步",
-      "category": "插件",
-      "description": "D5 同步（D5LiveSyncStart）",
-      "command": "D5LiveSyncStart"
-    },
-    {
-      "id": "a412",
-      "alias": "D11",
-      "macro": "D5LiveSyncStart",
-      "separator": " ",
-      "name": "D5 同步",
-      "category": "插件",
-      "description": "D5 同步（D5LiveSyncStart）",
-      "command": "D5LiveSyncStart"
-    },
-    {
-      "id": "a413",
+      "id": "remote-413",
       "alias": "OC",
       "macro": "OrientCameraToSrf",
       "separator": " ",
@@ -4143,8 +4013,164 @@
       "description": "相机对齐曲面（OrientCameraToSrf）",
       "command": "OrientCameraToSrf",
       "modifiedAt": "2026-10-26T00:00:00+08:00"
+    },
+    {
+      "id": "remote-313",
+      "alias": "ES",
+      "macro": "EnscapeStartCommand",
+      "separator": " ",
+      "name": "启动 Enscape",
+      "category": "插件",
+      "description": "启动 Enscape（EnscapeStartCommand）",
+      "command": "EnscapeStartCommand",
+      "cyberArcCategory": "Enscape",
+      "modifiedAt": ""
+    },
+    {
+      "id": "remote-351",
+      "alias": "E3",
+      "macro": "EnscapeEnableOrDisableCameraSyncCommand",
+      "separator": " ",
+      "name": "Enscape 相机同步",
+      "category": "插件",
+      "description": "Enscape 相机同步（EnscapeEnableOrDisableCameraSyncCommand）",
+      "command": "EnscapeEnableOrDisableCameraSyncCommand",
+      "cyberArcCategory": "Enscape",
+      "modifiedAt": ""
+    },
+    {
+      "id": "remote-353",
+      "alias": "E2",
+      "macro": "EnscapeOpenAssetLibraryBrowserCommand",
+      "separator": " ",
+      "name": "Enscape 资源库",
+      "category": "插件",
+      "description": "Enscape 资源库（EnscapeOpenAssetLibraryBrowserCommand）",
+      "command": "EnscapeOpenAssetLibraryBrowserCommand",
+      "cyberArcCategory": "Enscape",
+      "modifiedAt": ""
+    },
+    {
+      "id": "remote-352",
+      "alias": "E1",
+      "macro": "EnscapeOpenMaterialEditorCommand",
+      "separator": " ",
+      "name": "Enscape 材质",
+      "category": "插件",
+      "description": "Enscape 材质（EnscapeOpenMaterialEditorCommand）",
+      "command": "EnscapeOpenMaterialEditorCommand",
+      "cyberArcCategory": "Enscape",
+      "modifiedAt": ""
+    },
+    {
+      "id": "remote-389",
+      "alias": "ESOP",
+      "macro": "EnscapeOpenGeneralSettingsCommand",
+      "separator": " ",
+      "name": "Enscape 设置",
+      "category": "插件",
+      "description": "Enscape 设置（EnscapeOpenGeneralSettingsCommand）",
+      "command": "EnscapeOpenGeneralSettingsCommand",
+      "cyberArcCategory": "Enscape",
+      "modifiedAt": ""
+    },
+    {
+      "id": "remote-390",
+      "alias": "EOP",
+      "macro": "EnscapeOpenGeneralSettingsCommand",
+      "separator": " ",
+      "name": "Enscape 设置",
+      "category": "插件",
+      "description": "Enscape 设置（EnscapeOpenGeneralSettingsCommand）",
+      "command": "EnscapeOpenGeneralSettingsCommand",
+      "cyberArcCategory": "Enscape",
+      "modifiedAt": ""
+    },
+    {
+      "id": "remote-398",
+      "alias": "R1",
+      "macro": "! _vrayRender Interactive",
+      "separator": " ",
+      "name": "V-Ray 渲染",
+      "category": "插件",
+      "description": "V-Ray 渲染（vrayRender）",
+      "command": "vrayRender",
+      "cyberArcCategory": "V-Ray",
+      "modifiedAt": ""
+    },
+    {
+      "id": "remote-386",
+      "alias": "RV",
+      "macro": "!_vrayRender Interactive",
+      "separator": " ",
+      "name": "V-Ray 渲染",
+      "category": "插件",
+      "description": "V-Ray 渲染（vrayRender）",
+      "command": "vrayRender",
+      "cyberArcCategory": "V-Ray",
+      "modifiedAt": ""
+    },
+    {
+      "id": "remote-385",
+      "alias": "VR",
+      "macro": "_vrayRender",
+      "separator": " ",
+      "name": "V-Ray 渲染",
+      "category": "插件",
+      "description": "V-Ray 渲染（vrayRender）",
+      "command": "vrayRender",
+      "cyberArcCategory": "V-Ray",
+      "modifiedAt": ""
+    },
+    {
+      "id": "remote-409",
+      "alias": "D3",
+      "macro": "D5LiveSyncViewSyncOn",
+      "separator": " ",
+      "name": "D5 视角同步开启",
+      "category": "插件",
+      "description": "D5 视角同步开启（D5LiveSyncViewSyncOn）",
+      "command": "D5LiveSyncViewSyncOn",
+      "cyberArcCategory": "D5",
+      "modifiedAt": ""
+    },
+    {
+      "id": "remote-410",
+      "alias": "D33",
+      "macro": "D5LiveSyncViewSyncOff",
+      "separator": " ",
+      "name": "D5 视角同步关闭",
+      "category": "插件",
+      "description": "D5 视角同步关闭（D5LiveSyncViewSyncOff）",
+      "command": "D5LiveSyncViewSyncOff",
+      "cyberArcCategory": "D5",
+      "modifiedAt": ""
+    },
+    {
+      "id": "remote-411",
+      "alias": "D1",
+      "macro": "D5LiveSyncStart",
+      "separator": " ",
+      "name": "D5 同步",
+      "category": "插件",
+      "description": "D5 同步（D5LiveSyncStart）",
+      "command": "D5LiveSyncStart",
+      "cyberArcCategory": "D5",
+      "modifiedAt": ""
+    },
+    {
+      "id": "remote-412",
+      "alias": "D11",
+      "macro": "D5LiveSyncStart",
+      "separator": " ",
+      "name": "D5 同步",
+      "category": "插件",
+      "description": "D5 同步（D5LiveSyncStart）",
+      "command": "D5LiveSyncStart",
+      "cyberArcCategory": "D5",
+      "modifiedAt": ""
     }
   ],
-  "txt": "YSID ToolbarReset\r\nYS '_4View ZEA\r\nV _MaxViewport\r\nB '_SetDisplayMode _Viewport=_Active _Mode=_Wireframe\r\nN1 '_SetDisplayMode _Viewport=_Active _Mode=_Shaded1\r\nM '_SetDisplayMode _Viewport=_Active _Mode=_Rendered\r\nGU ! _Gumball _Toggle\r\nHI ! _History _Record _Enter\r\nEX ! _ExtractSrf\r\nK '_Zoom\r\nKK '_Zoom _Selected\r\nSE '_SelCrv\r\nSW '_SelPt\r\nSR '_SelSrf\r\nSQ ! _SelDup\r\nH ! _Hide\r\nHH ! _Show\r\nHJ '_Invert\r\nHHH ! _ShowSelected\r\nPO ! _Points\r\nCV ! _Curve\r\nXC ! _Polyline\r\nCC ! _Line _BothSides\r\nCVV ! _InterpCrv\r\nCVVV ! _InterpcrvOnSrf\r\nFU fullscreen\r\nOP ! _Options\r\nCF ! _Divide _Pause _Length\r\nCG ! _Divide\r\nVF ! _Helix\r\nVG ! _Spiral\r\nSD ! _Lock\r\nDS ! _Unlock\r\nCU ! _Circle\r\nVC ! _Pipe _Pause _Cap=_No _Thick=_No\r\nCVB ! _TweenCurves\r\nCI ! _Ellipse\r\nCO ! _Sphere\r\nCP ! _Ellipsoid\r\nCJ ! _Rectangle\r\nCK ! _Polygon _Mode=_Inscribed\r\nCL ! _Box\r\nD ! _Scale1D\r\nDD ! _Scale2D\r\nDDD ! _Scale\r\nS ! _Sweep1\r\nSS ! _Sweep2\r\nW ! _Revolve _Pause _Pause _Pause  _Output=_Surface\r\nL ! _Loft\r\nZZ ! _Move\r\nO ! _BooleanSplit\r\nP ! _Patch\r\nU ! _Blend\r\nI ! _PlanarSrf\r\nJ ! _Join\r\nE ! _Explode\r\nY ! _Split\r\nT ! _Trim\r\nF ! _FilletEdge _Pause _P=_Yes\r\nG ! _Mirror _Copy=_Yes\r\nR ! _Rebuild\r\nXX ! _Rotate\r\nBL ! _BlendSrf\r\nFG _ExtrudeCrv\r\nX ! _SetPt\r\nWW ! _RailRevolve _S\r\nVB ! _Flip\r\nFF ! _BlendEdge _Pause _P=_Yes\r\nA ! _Project\r\nFFF ! _FilletSrf\r\nQ ! _Offset _\r\nQQ ! _OffsetSrf\r\nUU ! _BlendCrv\r\nJJ ! _Group\r\nEE ! _Ungroup\r\nYY ! _SplitEdge\r\nTT ! _MergeEdge\r\nBM ! _DraftAngleAnalysis\r\nBN ! _Zebra\r\nYU ! _ExtendSrf\r\nYK ! _SrfSeam\r\nSH ! _ShrinkTrimmedSrfToEdge\r\nBK ! _MatchSrf\r\nBJ ! _MergeSrf\r\nDF ! _Fillet _Dynamic=_Yes\r\nBZ ! _Dim\r\nFGG _ExtrudeSrf\r\nAS ! _InsertKnot\r\nSA ! _RemoveKnot\r\nZX ! _DupEdge\r\nNM ! _Intersect\r\nAR ! _ArrayPolar\r\nAT ! _Array\r\nPL ! _Plane\r\nTU ! _TurnTable\r\nUV '_SelU\r\nVU '_SelV\r\nYI ! _ExtendDynamic _Type=_Natural\r\nRR ! _FitCrv\r\nRRR ! _FitSrf\r\nJK ! _Cap\r\nBKK ! _Match\r\nOO ! _BooleanUnion\r\nBNM _ShowEdges\r\nBO ! _CageEdit\r\nZD ! _Make2D\r\nGH ! _Mirror _Pause _Y\r\nHG ! _Mirror _Pause _X\r\nAQ ! _Picture\r\nYII ! _Extend _Enter _Type=_Arc _Pause _ToPoint\r\nDFF ! _FilletCorners\r\nAA ! _Pull\r\nZXX ! _ExtractIsoCurve\r\nKL ! _CreateUVCrv\r\nLK ! _FlowAlongSrf\r\nTY ! _Untrim _KeepTrimObjects=_No\r\nWZ ! _TextObject\r\nXXX ! _Rotate3D\r\nBB ! _Copy\r\nDW ! _Orient _Pause _S _A _Copy=_Yes\r\nDWW ! _Orient3Pt _Copy=_Yes _S=_Yes\r\nLKK ! _Flow\r\nLJF ! _Twist\r\nAE ! _ArrayCrv\r\nUVN ! _MoveUVN\r\nBX ! _DimAligned\r\nBC ! _DimAngle\r\nWQ ! _Bend\r\nGR ! _Radiate\r\nDOT ! _Dot\r\nYD ! _RoundHole\r\nBOO ! _BoundingBox\r\nYP ! _Smash\r\nJE ! _JoinEdge\r\nZXXX ! _ExtractWireframe\r\nBV ! _DimRadius\r\nBVV ! _Leader\r\nUI ! _EdgeSrf\r\nJY ! _MakeUniform\r\nAQQ _SetObjectDisplayMode\r\nDE ! _ChangeDegree _Pause _Deformable=_Yes\r\nWE ! _AreaCentroid\r\nWEE ! _VolumeCentroid\r\nQQQ ! _VariableOffsetSrf\r\nYDD ! _PlaceHole\r\nQW ! _OffsetCrvOnSrf\r\nQWW ! _Fin\r\nYKK ! _CrvSeam\r\nPLL ! _SrfPt\r\nDEL ! _RemoveMultiKnot\r\nVBN ! _CurvatureGraph\r\nAW ! _ArrayLinear\r\nGRA grasshopper\r\nRX ! _SoftMove\r\nQX ! _Shear\r\nVBB ! _Dir\r\nPH ! _Smooth\r\nDJ ! _Contour\r\nRT ! _RebuildEdges\r\nDFFF ! _Chamfer\r\nXV _Between\r\nCCV ! _CurveThroughPt\r\nERT ! _ConvertToSingleSpans _I _B\r\nOOO ! _BooleanDifference\r\nKKK _DollyZoom\r\nFFFF ! _ChamferEdge _Pause _P=_Yes\r\nHO ! _HidePt\r\nHOO ! ShowPt\r\nHOP ! _InvertPt\r\nQQQQ ! _Shell\r\nCZ ! _Line _Normal\r\nCUU ! _Circle _P _V\r\nPOO ! _CrvStart\r\nLKKK ! _Splop\r\nII ! _NetworkSrf\r\nZXC ! _CrvDeviation\r\nPM '_CPlane _3Point\r\nGUU _GumballReset\r\nNO Notes\r\nQA -ViewportProperties _W _R !\r\nFE ! _FilletEdge _Edit\r\nDELL ! _RemoveAllNakedMicroEdges\r\nOV ! _OneView _Enter\r\nOVV ! _OneView _E _Enter\r\nVI -ViewCaptureToFile\r\nML ! _MeshFromLines _Pause _Pause '_SelLast _ToSubD _D=_Yes _Enter\r\nMN ! _UnifyMeshNormals\r\nMF ! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No\r\nTM ! _ExtractControlPolygon\r\nTNN ! _ToNurbs _Pause _D=_Yes _Enter _Undo _SetRedrawOff -Layer _O TN-SubD _Enter -ChangeLayer _N TN-SubD _Copy _Pause _InPlace  _ChangeToCurrentLayer -Layer _F TN-SubD _Enter _ToNurbs _Pause _D=_Yes _Enter _SetRedrawOn\r\nMDD ! _Subdivide _Pause _NoEcho _Undo _SetRedrawOff -Layer _O MD-SudD _Enter -ChangeLayer _N MD-SudD _Copy _Pause _InPlace _Subdivide _Pause Enter _ChangeToCurrentLayer -Layer _F MD-SudD _Enter _SetRedrawOn\r\nTNM ! _ToSubD _Pause _D=_Yes _Enter\r\nMQ ! _MeshPlane\r\nMW ! _MeshBox\r\nME ! _MeshCylinder _Solid=_No\r\nMR ! _MeshSphere\r\nMT ! _MeshTorus\r\nFZ ! _BackgroundBitmap _Place _Pause _Pause _Grayscale=_No !\r\nFX ! _BackgroundBitmap _Remove !\r\nFC ! _BackgroundBitmap _Move _Pause _Pause !\r\nFV ! _BackgroundBitmap _Scale _Pause _Pause _Pause !\r\nMP '_CPlane _World _Top\r\nZQ ! _MakePeriodic\r\nGHH ! _Mirror _Pause _Z\r\nXQ ! _SubDPlane\r\nXW ! _SubDBox\r\nXE ! _SubDCylinder _Solid=_No\r\nXR ! _SubDSphere\r\nXT ! _SubDTorus\r\nXY ! _MultiPipe\r\nASD ! _InsertPoint\r\nAD ! _InsertEdge _Type=_Loop\r\nAC ! _Crease\r\nRC ! _RemoveCrease\r\nSL ! _Slide\r\nBF ! _Bevel\r\nBR ! _Bridge\r\nGT ! _Reflect\r\nOFF ! _OffsetSubD _Solid=_Yes _Deletelput=_Yes\r\nJS ! _Stitch\r\nQU ! _QuadRemesh\r\nXA _SelectionFilterVertices\r\nXS _SelectionFilterEdges\r\nXD _SelectionFilterFaces\r\nXF _SelectionFilterNone\r\nTG '_SubDFaceEdgeVertexToggle\r\nFH ! _BackgroundBitmap _Visible=_No !\r\nFHH ! _BackgroundBitmap _Visible=_Yes !\r\nWB ! _PackageManager\r\nYH ! _-NamedView Save _Pause _Enter\r\nHY ! _-NamedView _Restore _Pause _Enter\r\nXCV ! _ContinueCurve\r\nDDDD ! _ScalePositions\r\n3DM ! _Rescue3dmFile\r\nSDD ! _LockViewport\r\nET SoftTransform _Enable=_No _Enter\r\nER SoftTransform\r\nName ! _NamedSelections\r\nMFF ! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No _A\r\nDZ ! _Align _Pause _ToCurve\r\nDX ! _Align _Pause _ToLine\r\nDC ! _Align _Pause _ToFitPlane\r\nDV ! _Align _Pause _ToPlane\r\nDVV ! _Align _Pause _ToPlane _3Point\r\nIO NoEcho -Options _C _S _C=_No _Enterend\r\nOI NoEcho -Options _C _S _C=_Yes _Enterend\r\nBMN ! _ShowEnds\r\nOL import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\One Line-2.0.gh\"\r\nEEE ! _ExplodeBlock\r\nKS KeyShotRender\r\nKU KeyShotUpdate\r\nSSX ! _SubDSweep2\r\nSX ! _SubDSweep1\r\nLX ! _SubDLoft\r\nMM ! _MakeSubDFriendly\r\nAV ! _AlignVertices\r\nJJJ ! _Block\r\nFUU CommandPrompt _S _T _Enter\r\nIX ! _Fill\r\nFB ! _BackgroundBitmap _Align _Pause _Pause _Pause _Pause !\r\nMG '_SetDisplayMode _Viewport=_Active _Mode=_Ghosted\r\nBCV ! _DimCurveLength\r\nTE ! _Text\r\nJB NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.2 _Enterend\r\nJM NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=1 _Enterend\r\nJN NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.6 _Enterend\r\nKLL ! _ApplyCrv\r\nWH ! _What\r\nGI ! _GumballAlignment _CPlane\r\nGO ! _GumballAlignment _Object\r\nGP ! _GumballAlignment _World\r\nGY ! _GumballRelocate _Pause _Pause _Enter\r\nST '_SelPolySrf\r\nGF ! _RadiateFind\r\nGTT ! _RemoveSymmetry\r\nYYY ! _Intersect _Pause _SetRedrawOff '_Invert _Split '_SelPt _Enter '_Invert _Delete _SetRedrawOn\r\nRFG ! _Circle _FitPoints _Pause '_SelLast -Rebuild _D=3 _D=Yes _P _Pause _Enter _ExtrudeCrv _Pause _Solid=_No _B=_No _L=_Yes _Output=_SubD 2 _Enter\r\nPOM '_CPlane _Object\r\nDQ ! _Distribute\r\nWX ! _Revolve _Pause _Pause _Pause _Output=_SubD\r\nJPM ! _ClippingPlane\r\nSZ ShowZBuffer\r\nHP ! _HistoryPurge _A\r\nMD ! _Subdivide\r\nTN ! _ToNurbs _D=_Yes\r\nSY '_SelMesh\r\nSU '_SelSubD\r\nBFF !_SubdExpandEdges\r\nDAC DivideAlongCreases\r\nHHM ShowRenderMesh\r\nHM HideRenderMesh\r\nEM ExtractRenderMesh\r\nHF ! _Heightfield\r\nXH ! _SetPerFaceColorByFacePack\r\nXHH ! _RemovePerFaceColors _Pause _Enter\r\nXN ! _Xnurbs\r\nADD ! _Inset\r\nOK import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\Hole array-AT2.0.gh\"\r\nGH2 _NoEcho _SetRedrawOff -Squish _Enter _SplitSeams=_No _Enter  _SelLast -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn\r\nGH1 _NoEcho _SetRedrawOff -Mesh _Pause _D _A _Angle=2 _AspectRatio=1 _Enter _Enter _SelLast  -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn\r\nGH3 _NoEcho _SetRedrawOff -_Layer _F Mesh _Enter _SetRedrawOn\r\nGH4 _NoEcho _SetRedrawOff -_Layer _O Mesh _Enter _SetRedrawOn\r\nTMM ! _Mesh\r\nM2 -Squish _Enter _SplitSeams=_No _Enter\r\nOKK import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\Hole array-AR2.0.gh\"\r\nLKJ import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\FlowAlongSrf-2.0.gh\"\r\nZXM ! _DupMeshEdge\r\nYYYY ! _SplitDisjointMesh\r\nOPS ! _Containers\r\nBVC ! _DimVolume\r\nPP ! _PushPull\r\nYR ! _SplitRefitSurface _CreateBeziers=_Yes _Deletelput=_Yes _Pause _Pause _Degree=5\r\nACC ! _SubDCrease\r\nES EnscapeStartCommand\r\nSTL ShrinkWrap\r\nPMC ! _Hatch\r\nAM '_AutoAlignCPlane _Enabled _Enter\r\nYUU ! _ExtendTrimmedSrf\r\nRH RhinoHair\r\nCZZ ! _Line _Normal\r\nMK ! _ExtractControlPolygon\r\nPMM '_CPlane _World _Top\r\nSF SelectionFilter\r\nGXY ! _Reflect\r\nQUAD ! _QuadRemesh\r\nLL _Box\r\nCH ! _Cylinder\r\nFZZ ! _BackgroundBitmap _Grayscale=_No !\r\nJPL ! _ClippingPlane\r\nDG _Line _Normal _Pause _Pause 0.001 _NoEcho _Plane a '_SelLast 0 10 10 SetRedrawOff _SelLast '_CPlane _Object _Move v '_SelLast 0 200 _CPlane _World _Top _SelNone _SelSmall 0.01 Delete Enter SetRedrawOn\r\nS1 '_SelSubD\r\nYX .X 0\r\nCB circle\r\nAB _ApplyBoxMapping\r\nABB _MatchMapping\r\nS2 '_SelMesh\r\nSQQ '_SelBlockInstance\r\nMA _MatchProperties\r\nPU Purge\r\nVV _-ViewportProperties _Projection _Toggle _Parallel\r\nZ1 '_CPlane\r\nZ2 '_CPlane _3POINT\r\nMB _MeshBox\r\nX1 ! _-SetPt XSet=Yes YSet=No ZSet=No Alignment=World\r\nX2 ! _-SetPt XSet=No YSet=Yes ZSet=No Alignment=World\r\nX3 ! _-SetPt XSet=No YSet=No ZSet=Yes Alignment=World\r\nTC _MatchLayer\r\nS0 _Select _Pause _SelNone _-SelLayer _Pick _SelPrev _Enter _Isolate _SelNone\r\nCCC CloseCrv\r\nLA '_lasso\r\nMWW _MappingWidget\r\nE3 EnscapeEnableOrDisableCameraSyncCommand\r\nE1 EnscapeOpenMaterialEditorCommand\r\nE2 EnscapeOpenAssetLibraryBrowserCommand\r\nE4 Sun\r\nVVV _-ViewportProperties _Projection _TwoPointPerspective\r\nVVA _PerspectiveAngle\r\nGG _Slide\r\nexx _Silhouette\r\nMJ Area\r\nS4 '_SelDim\r\nNN '_SetDisplayMode _Shaded2\r\nS3 '_SelLight\r\nV1 '_SetDisplayMode _Viewport=_Active _Mode=_Arctic\r\nCD Length\r\nB1 block\r\nB2 blockmanager\r\nSTT SelText\r\nV2 '_SetDisplayMode _Viewport=_Active _Mode=_Diagram\r\nV3 '_SetDisplayMode _Viewport=_Active _Mode=_Ghosted\r\nP0 _DisableClippingPlane\r\nP9 _EnableClippingPlane\r\nCTC ChangeToCurrentLayer\r\nSC SelClippingPlane\r\nS5 '_SelLayer\r\nQ1 '_SetView _Wrold _Top\r\nQ2 '_SetView _Wrold _Left\r\nQ3 '_SetView _Wrold _Front\r\nQ11 '_SetView _Wrold _Perspective\r\nQ22 '_SetView _Wrold _Right\r\nQ33 '_SetView _Wrold _Back\r\nV5 '_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive\r\nV11 '_SetDisplayMode _Viewport=_Active _Mode=_ArcticLines\r\nV4 '_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines\r\nVRI '_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive\r\nVR _vrayRender\r\nRV !_vrayRender Interactive\r\nN '_SetDisplayMode _Viewport=_Active _Mode=_Shaded\r\nESS ! _ExtractLineTypeSegments\r\nESOP EnscapeOpenGeneralSettingsCommand\r\nEOP EnscapeOpenGeneralSettingsCommand\r\nMC _MergeCoplanarFace\r\nMCC _MergeAllCoplanarFaces\r\nEED _ExtrudeSubD\r\nA1 _Isometric _NE\r\nA2 _Isometric _NW\r\nA3 _Isometric _SE\r\nA4 _Isometric _SW\r\nR1 ! _vrayRender Interactive\r\nNL _Line _Normal _Pause\r\nC2 Crv2View\r\nWS worksession\r\nW1 _selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _save\r\nW2 _selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _save\r\nW3 _selall _ExplodeBlock _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _Purge _save\r\nT1 ! _ToSubD _Pause _D=_Yes _Enter _ExtractControlPolygon\r\nT2 ! _Explode _UnifyMeshNormals _join\r\nY6 ! _Split _Point\r\nM1 '_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines\r\nD3 D5LiveSyncViewSyncOn\r\nD33 D5LiveSyncViewSyncOff\r\nD1 D5LiveSyncStart\r\nD11 D5LiveSyncStart\r\nOC OrientCameraToSrf\r\n",
-  "updatedAt": "2026-12-02T10:26:15.849Z"
+  "txt": "YSID ToolbarReset\r\nYS '_4View ZEA\r\nV _MaxViewport\r\nB '_SetDisplayMode _Viewport=_Active _Mode=_Wireframe\r\nN1 '_SetDisplayMode _Viewport=_Active _Mode=_Shaded1\r\nM '_SetDisplayMode _Viewport=_Active _Mode=_Rendered\r\nGU ! _Gumball _Toggle\r\nHI ! _History _Record _Enter\r\nEX ! _ExtractSrf\r\nK '_Zoom\r\nKK '_Zoom _Selected\r\nSE '_SelCrv\r\nSW '_SelPt\r\nSR '_SelSrf\r\nSQ ! _SelDup\r\nH ! _Hide\r\nHH ! _Show\r\nHJ '_Invert\r\nHHH ! _ShowSelected\r\nPO ! _Points\r\nCV ! _Curve\r\nXC ! _Polyline\r\nCC ! _Line _BothSides\r\nCVV ! _InterpCrv\r\nCVVV ! _InterpcrvOnSrf\r\nFU fullscreen\r\nOP ! _Options\r\nCF ! _Divide _Pause _Length\r\nCG ! _Divide\r\nVF ! _Helix\r\nVG ! _Spiral\r\nSD ! _Lock\r\nDS ! _Unlock\r\nCU ! _Circle\r\nVC ! _Pipe _Pause _Cap=_No _Thick=_No\r\nCVB ! _TweenCurves\r\nCI ! _Ellipse\r\nCO ! _Sphere\r\nCP ! _Ellipsoid\r\nCJ ! _Rectangle\r\nCK ! _Polygon _Mode=_Inscribed\r\nCL ! _Box\r\nD ! _Scale1D\r\nDD ! _Scale2D\r\nDDD ! _Scale\r\nS ! _Sweep1\r\nSS ! _Sweep2\r\nW ! _Revolve _Pause _Pause _Pause  _Output=_Surface\r\nL ! _Loft\r\nZZ ! _Move\r\nO ! _BooleanSplit\r\nP ! _Patch\r\nU ! _Blend\r\nI ! _PlanarSrf\r\nJ ! _Join\r\nE ! _Explode\r\nY ! _Split\r\nT ! _Trim\r\nF ! _FilletEdge _Pause _P=_Yes\r\nG ! _Mirror _Copy=_Yes\r\nR ! _Rebuild\r\nXX ! _Rotate\r\nBL ! _BlendSrf\r\nFG _ExtrudeCrv\r\nX ! _SetPt\r\nWW ! _RailRevolve _S\r\nVB ! _Flip\r\nFF ! _BlendEdge _Pause _P=_Yes\r\nA ! _Project\r\nFFF ! _FilletSrf\r\nQ ! _Offset _\r\nQQ ! _OffsetSrf\r\nUU ! _BlendCrv\r\nJJ ! _Group\r\nEE ! _Ungroup\r\nYY ! _SplitEdge\r\nTT ! _MergeEdge\r\nBM ! _DraftAngleAnalysis\r\nBN ! _Zebra\r\nYU ! _ExtendSrf\r\nYK ! _SrfSeam\r\nSH ! _ShrinkTrimmedSrfToEdge\r\nBK ! _MatchSrf\r\nBJ ! _MergeSrf\r\nDF ! _Fillet _Dynamic=_Yes\r\nBZ ! _Dim\r\nFGG _ExtrudeSrf\r\nAS ! _InsertKnot\r\nSA ! _RemoveKnot\r\nZX ! _DupEdge\r\nNM ! _Intersect\r\nAR ! _ArrayPolar\r\nAT ! _Array\r\nPL ! _Plane\r\nTU ! _TurnTable\r\nUV '_SelU\r\nVU '_SelV\r\nYI ! _ExtendDynamic _Type=_Natural\r\nRR ! _FitCrv\r\nRRR ! _FitSrf\r\nJK ! _Cap\r\nBKK ! _Match\r\nOO ! _BooleanUnion\r\nBNM _ShowEdges\r\nBO ! _CageEdit\r\nZD ! _Make2D\r\nGH ! _Mirror _Pause _Y\r\nHG ! _Mirror _Pause _X\r\nAQ ! _Picture\r\nYII ! _Extend _Enter _Type=_Arc _Pause _ToPoint\r\nDFF ! _FilletCorners\r\nAA ! _Pull\r\nZXX ! _ExtractIsoCurve\r\nKL ! _CreateUVCrv\r\nLK ! _FlowAlongSrf\r\nTY ! _Untrim _KeepTrimObjects=_No\r\nWZ ! _TextObject\r\nXXX ! _Rotate3D\r\nBB ! _Copy\r\nDW ! _Orient _Pause _S _A _Copy=_Yes\r\nDWW ! _Orient3Pt _Copy=_Yes _S=_Yes\r\nLKK ! _Flow\r\nLJF ! _Twist\r\nAE ! _ArrayCrv\r\nUVN ! _MoveUVN\r\nBX ! _DimAligned\r\nBC ! _DimAngle\r\nWQ ! _Bend\r\nGR ! _Radiate\r\nDOT ! _Dot\r\nYD ! _RoundHole\r\nBOO ! _BoundingBox\r\nYP ! _Smash\r\nJE ! _JoinEdge\r\nZXXX ! _ExtractWireframe\r\nBV ! _DimRadius\r\nBVV ! _Leader\r\nUI ! _EdgeSrf\r\nJY ! _MakeUniform\r\nAQQ _SetObjectDisplayMode\r\nDE ! _ChangeDegree _Pause _Deformable=_Yes\r\nWE ! _AreaCentroid\r\nWEE ! _VolumeCentroid\r\nQQQ ! _VariableOffsetSrf\r\nYDD ! _PlaceHole\r\nQW ! _OffsetCrvOnSrf\r\nQWW ! _Fin\r\nYKK ! _CrvSeam\r\nPLL ! _SrfPt\r\nDEL ! _RemoveMultiKnot\r\nVBN ! _CurvatureGraph\r\nAW ! _ArrayLinear\r\nGRA grasshopper\r\nRX ! _SoftMove\r\nQX ! _Shear\r\nVBB ! _Dir\r\nPH ! _Smooth\r\nDJ ! _Contour\r\nRT ! _RebuildEdges\r\nDFFF ! _Chamfer\r\nXV _Between\r\nCCV ! _CurveThroughPt\r\nERT ! _ConvertToSingleSpans _I _B\r\nOOO ! _BooleanDifference\r\nKKK _DollyZoom\r\nFFFF ! _ChamferEdge _Pause _P=_Yes\r\nHO ! _HidePt\r\nHOO ! ShowPt\r\nHOP ! _InvertPt\r\nQQQQ ! _Shell\r\nCZ ! _Line _Normal\r\nCUU ! _Circle _P _V\r\nPOO ! _CrvStart\r\nLKKK ! _Splop\r\nII ! _NetworkSrf\r\nZXC ! _CrvDeviation\r\nPM '_CPlane _3Point\r\nGUU _GumballReset\r\nNO Notes\r\nQA -ViewportProperties _W _R !\r\nFE ! _FilletEdge _Edit\r\nDELL ! _RemoveAllNakedMicroEdges\r\nOV ! _OneView _Enter\r\nOVV ! _OneView _E _Enter\r\nVI -ViewCaptureToFile\r\nML ! _MeshFromLines _Pause _Pause '_SelLast _ToSubD _D=_Yes _Enter\r\nMN ! _UnifyMeshNormals\r\nMF ! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No\r\nTM ! _ExtractControlPolygon\r\nTNN ! _ToNurbs _Pause _D=_Yes _Enter _Undo _SetRedrawOff -Layer _O TN-SubD _Enter -ChangeLayer _N TN-SubD _Copy _Pause _InPlace  _ChangeToCurrentLayer -Layer _F TN-SubD _Enter _ToNurbs _Pause _D=_Yes _Enter _SetRedrawOn\r\nMDD ! _Subdivide _Pause _NoEcho _Undo _SetRedrawOff -Layer _O MD-SudD _Enter -ChangeLayer _N MD-SudD _Copy _Pause _InPlace _Subdivide _Pause Enter _ChangeToCurrentLayer -Layer _F MD-SudD _Enter _SetRedrawOn\r\nTNM ! _ToSubD _Pause _D=_Yes _Enter\r\nMQ ! _MeshPlane\r\nMW ! _MeshBox\r\nME ! _MeshCylinder _Solid=_No\r\nMR ! _MeshSphere\r\nMT ! _MeshTorus\r\nFZ ! _BackgroundBitmap _Place _Pause _Pause _Grayscale=_No !\r\nFX ! _BackgroundBitmap _Remove !\r\nFC ! _BackgroundBitmap _Move _Pause _Pause !\r\nFV ! _BackgroundBitmap _Scale _Pause _Pause _Pause !\r\nMP '_CPlane _World _Top\r\nZQ ! _MakePeriodic\r\nGHH ! _Mirror _Pause _Z\r\nXQ ! _SubDPlane\r\nXW ! _SubDBox\r\nXE ! _SubDCylinder _Solid=_No\r\nXR ! _SubDSphere\r\nXT ! _SubDTorus\r\nXY ! _MultiPipe\r\nASD ! _InsertPoint\r\nAD ! _InsertEdge _Type=_Loop\r\nAC ! _Crease\r\nRC ! _RemoveCrease\r\nSL ! _Slide\r\nBF ! _Bevel\r\nBR ! _Bridge\r\nGT ! _Reflect\r\nOFF ! _OffsetSubD _Solid=_Yes _Deletelput=_Yes\r\nJS ! _Stitch\r\nQU ! _QuadRemesh\r\nXA _SelectionFilterVertices\r\nXS _SelectionFilterEdges\r\nXD _SelectionFilterFaces\r\nXF _SelectionFilterNone\r\nTG '_SubDFaceEdgeVertexToggle\r\nFH ! _BackgroundBitmap _Visible=_No !\r\nFHH ! _BackgroundBitmap _Visible=_Yes !\r\nWB ! _PackageManager\r\nYH ! _-NamedView Save _Pause _Enter\r\nHY ! _-NamedView _Restore _Pause _Enter\r\nXCV ! _ContinueCurve\r\nDDDD ! _ScalePositions\r\n3DM ! _Rescue3dmFile\r\nSDD ! _LockViewport\r\nET SoftTransform _Enable=_No _Enter\r\nER SoftTransform\r\nName ! _NamedSelections\r\nMFF ! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No _A\r\nDZ ! _Align _Pause _ToCurve\r\nDX ! _Align _Pause _ToLine\r\nDC ! _Align _Pause _ToFitPlane\r\nDV ! _Align _Pause _ToPlane\r\nDVV ! _Align _Pause _ToPlane _3Point\r\nIO NoEcho -Options _C _S _C=_No _Enterend\r\nOI NoEcho -Options _C _S _C=_Yes _Enterend\r\nBMN ! _ShowEnds\r\nOL import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\One Line-2.0.gh\"\r\nEEE ! _ExplodeBlock\r\nKS KeyShotRender\r\nKU KeyShotUpdate\r\nSSX ! _SubDSweep2\r\nSX ! _SubDSweep1\r\nLX ! _SubDLoft\r\nMM ! _MakeSubDFriendly\r\nAV ! _AlignVertices\r\nJJJ ! _Block\r\nFUU CommandPrompt _S _T _Enter\r\nIX ! _Fill\r\nFB ! _BackgroundBitmap _Align _Pause _Pause _Pause _Pause !\r\nMG '_SetDisplayMode _Viewport=_Active _Mode=_Ghosted\r\nBCV ! _DimCurveLength\r\nTE ! _Text\r\nJB NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.2 _Enterend\r\nJM NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=1 _Enterend\r\nJN NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.6 _Enterend\r\nKLL ! _ApplyCrv\r\nWH ! _What\r\nGI ! _GumballAlignment _CPlane\r\nGO ! _GumballAlignment _Object\r\nGP ! _GumballAlignment _World\r\nGY ! _GumballRelocate _Pause _Pause _Enter\r\nST '_SelPolySrf\r\nGF ! _RadiateFind\r\nGTT ! _RemoveSymmetry\r\nYYY ! _Intersect _Pause _SetRedrawOff '_Invert _Split '_SelPt _Enter '_Invert _Delete _SetRedrawOn\r\nRFG ! _Circle _FitPoints _Pause '_SelLast -Rebuild _D=3 _D=Yes _P _Pause _Enter _ExtrudeCrv _Pause _Solid=_No _B=_No _L=_Yes _Output=_SubD 2 _Enter\r\nPOM '_CPlane _Object\r\nDQ ! _Distribute\r\nWX ! _Revolve _Pause _Pause _Pause _Output=_SubD\r\nJPM ! _ClippingPlane\r\nSZ ShowZBuffer\r\nHP ! _HistoryPurge _A\r\nMD ! _Subdivide\r\nTN ! _ToNurbs _D=_Yes\r\nSY '_SelMesh\r\nSU '_SelSubD\r\nBFF !_SubdExpandEdges\r\nDAC DivideAlongCreases\r\nHHM ShowRenderMesh\r\nHM HideRenderMesh\r\nEM ExtractRenderMesh\r\nHF ! _Heightfield\r\nXH ! _SetPerFaceColorByFacePack\r\nXHH ! _RemovePerFaceColors _Pause _Enter\r\nXN ! _Xnurbs\r\nADD ! _Inset\r\nOK import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\Hole array-AT2.0.gh\"\r\nGH2 _NoEcho _SetRedrawOff -Squish _Enter _SplitSeams=_No _Enter  _SelLast -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn\r\nGH1 _NoEcho _SetRedrawOff -Mesh _Pause _D _A _Angle=2 _AspectRatio=1 _Enter _Enter _SelLast  -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn\r\nGH3 _NoEcho _SetRedrawOff -_Layer _F Mesh _Enter _SetRedrawOn\r\nGH4 _NoEcho _SetRedrawOff -_Layer _O Mesh _Enter _SetRedrawOn\r\nTMM ! _Mesh\r\nM2 -Squish _Enter _SplitSeams=_No _Enter\r\nOKK import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\Hole array-AR2.0.gh\"\r\nLKJ import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\FlowAlongSrf-2.0.gh\"\r\nZXM ! _DupMeshEdge\r\nYYYY ! _SplitDisjointMesh\r\nOPS ! _Containers\r\nBVC ! _DimVolume\r\nPP ! _PushPull\r\nYR ! _SplitRefitSurface _CreateBeziers=_Yes _Deletelput=_Yes _Pause _Pause _Degree=5\r\nACC ! _SubDCrease\r\nSTL ShrinkWrap\r\nPMC ! _Hatch\r\nAM '_AutoAlignCPlane _Enabled _Enter\r\nYUU ! _ExtendTrimmedSrf\r\nRH RhinoHair\r\nCZZ ! _Line _Normal\r\nMK ! _ExtractControlPolygon\r\nPMM '_CPlane _World _Top\r\nSF SelectionFilter\r\nGXY ! _Reflect\r\nQUAD ! _QuadRemesh\r\nLL _Box\r\nCH ! _Cylinder\r\nFZZ ! _BackgroundBitmap _Grayscale=_No !\r\nJPL ! _ClippingPlane\r\nDG _Line _Normal _Pause _Pause 0.001 _NoEcho _Plane a '_SelLast 0 10 10 SetRedrawOff _SelLast '_CPlane _Object _Move v '_SelLast 0 200 _CPlane _World _Top _SelNone _SelSmall 0.01 Delete Enter SetRedrawOn\r\nS1 '_SelSubD\r\nYX .X 0\r\nCB circle\r\nAB _ApplyBoxMapping\r\nABB _MatchMapping\r\nS2 '_SelMesh\r\nSQQ '_SelBlockInstance\r\nMA _MatchProperties\r\nPU Purge\r\nVV _-ViewportProperties _Projection _Toggle _Parallel\r\nZ1 '_CPlane\r\nZ2 '_CPlane _3POINT\r\nMB _MeshBox\r\nX1 ! _-SetPt XSet=Yes YSet=No ZSet=No Alignment=World\r\nX2 ! _-SetPt XSet=No YSet=Yes ZSet=No Alignment=World\r\nX3 ! _-SetPt XSet=No YSet=No ZSet=Yes Alignment=World\r\nTC _MatchLayer\r\nS0 _Select _Pause _SelNone _-SelLayer _Pick _SelPrev _Enter _Isolate _SelNone\r\nCCC CloseCrv\r\nLA '_lasso\r\nMWW _MappingWidget\r\nE4 Sun\r\nVVV _-ViewportProperties _Projection _TwoPointPerspective\r\nVVA _PerspectiveAngle\r\nGG _Slide\r\nexx _Silhouette\r\nMJ Area\r\nS4 '_SelDim\r\nNN '_SetDisplayMode _Shaded2\r\nS3 '_SelLight\r\nV1 '_SetDisplayMode _Viewport=_Active _Mode=_Arctic\r\nCD Length\r\nB1 block\r\nB2 blockmanager\r\nSTT SelText\r\nV2 '_SetDisplayMode _Viewport=_Active _Mode=_Diagram\r\nV3 '_SetDisplayMode _Viewport=_Active _Mode=_Ghosted\r\nP0 _DisableClippingPlane\r\nP9 _EnableClippingPlane\r\nCTC ChangeToCurrentLayer\r\nSC SelClippingPlane\r\nS5 '_SelLayer\r\nQ1 '_SetView _Wrold _Top\r\nQ2 '_SetView _Wrold _Left\r\nQ3 '_SetView _Wrold _Front\r\nQ11 '_SetView _Wrold _Perspective\r\nQ22 '_SetView _Wrold _Right\r\nQ33 '_SetView _Wrold _Back\r\nV5 '_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive\r\nV11 '_SetDisplayMode _Viewport=_Active _Mode=_ArcticLines\r\nV4 '_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines\r\nVRI '_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive\r\nN '_SetDisplayMode _Viewport=_Active _Mode=_Shaded\r\nESS ! _ExtractLineTypeSegments\r\nMC _MergeCoplanarFace\r\nMCC _MergeAllCoplanarFaces\r\nEED _ExtrudeSubD\r\nA1 _Isometric _NE\r\nA2 _Isometric _NW\r\nA3 _Isometric _SE\r\nA4 _Isometric _SW\r\nNL _Line _Normal _Pause\r\nC2 Crv2View\r\nWS worksession\r\nW1 _selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _save\r\nW2 _selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _save\r\nW3 _selall _ExplodeBlock _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _Purge _save\r\nT1 ! _ToSubD _Pause _D=_Yes _Enter _ExtractControlPolygon\r\nT2 ! _Explode _UnifyMeshNormals _join\r\nY6 ! _Split _Point\r\nM1 '_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines\r\nOC OrientCameraToSrf\r\nES EnscapeStartCommand\r\nE3 EnscapeEnableOrDisableCameraSyncCommand\r\nE2 EnscapeOpenAssetLibraryBrowserCommand\r\nE1 EnscapeOpenMaterialEditorCommand\r\nESOP EnscapeOpenGeneralSettingsCommand\r\nEOP EnscapeOpenGeneralSettingsCommand\r\nR1 ! _vrayRender Interactive\r\nRV !_vrayRender Interactive\r\nVR _vrayRender\r\nD3 D5LiveSyncViewSyncOn\r\nD33 D5LiveSyncViewSyncOff\r\nD1 D5LiveSyncStart\r\nD11 D5LiveSyncStart\r\n",
+  "updatedAt": "2026-12-02T10:36:53.841Z"
 }
