@@ -443,8 +443,8 @@ aside .sidebar-tools{padding-bottom:22px;margin-bottom:0}
 /* Hover highlights the entire parent group while the active child stays green. */
 .category-combo-menu .category-option-group:hover{background:#383838}
 /* Highlight only the editable heading when it is hovered. */
-#rows .category-combo>input:hover,#rows .category-combo:has(>.category-combo-arrow:hover)>input{background:#d8fa3f;color:#181818;caret-color:#181818}
-#rows .category-combo:has(>input:hover)>.category-combo-arrow,#rows .category-combo>.category-combo-arrow:hover{color:#181818}
+#rows .category-combo>input:hover,#rows .category-combo:has(>.category-combo-arrow:hover)>input{background:#232323;color:#e4e4e4;caret-color:#e4e4e4}
+#rows .category-combo:has(>input:hover)>.category-combo-arrow,#rows .category-combo>.category-combo-arrow:hover{color:#e4e4e4}
 /* Keep the dropdown scrollbar track opaque and dark. */
 .category-combo-menu{scrollbar-color:#5c5c5c #191919}
 .category-combo-menu::-webkit-scrollbar{background:#191919}
