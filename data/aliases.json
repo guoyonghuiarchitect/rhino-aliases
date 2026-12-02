@@ -11,8 +11,7 @@
       "name": "重置工具栏",
       "category": "自定义与待补充",
       "description": "重置工具栏（ToolbarReset）",
-      "command": "ToolbarReset",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "ToolbarReset"
     },
     {
       "id": "a1",
@@ -22,8 +21,7 @@
       "name": "四视图",
       "category": "视图",
       "description": "四视图（4View）",
-      "command": "4View",
-      "cyberArcCategory": "ys-02"
+      "command": "4View"
     },
     {
       "id": "a2",
@@ -33,8 +31,7 @@
       "name": "最大化视口",
       "category": "视图",
       "description": "最大化视口（MaxViewport）",
-      "command": "MaxViewport",
-      "cyberArcCategory": "ys-01"
+      "command": "MaxViewport"
     },
     {
       "id": "a3",
@@ -44,8 +41,7 @@
       "name": "视口显示模式",
       "category": "未列入菜单",
       "description": "视口显示模式（SetDisplayMode）",
-      "command": "SetDisplayMode",
-      "cyberArcCategory": "ys-01"
+      "command": "SetDisplayMode"
     },
     {
       "id": "a4",
@@ -55,8 +51,7 @@
       "name": "视口显示模式",
       "category": "未列入菜单",
       "description": "视口显示模式（SetDisplayMode）",
-      "command": "SetDisplayMode",
-      "cyberArcCategory": "ys-01"
+      "command": "SetDisplayMode"
     },
     {
       "id": "a5",
@@ -66,8 +61,7 @@
       "name": "视口显示模式",
       "category": "未列入菜单",
       "description": "视口显示模式（SetDisplayMode）",
-      "command": "SetDisplayMode",
-      "cyberArcCategory": "ys-01"
+      "command": "SetDisplayMode"
     },
     {
       "id": "a6",
@@ -77,8 +71,7 @@
       "name": "操作轴",
       "category": "未列入菜单",
       "description": "操作轴（Gumball）",
-      "command": "Gumball",
-      "cyberArcCategory": "ys-04"
+      "command": "Gumball"
     },
     {
       "id": "a7",
@@ -88,8 +81,7 @@
       "name": "历史记录",
       "category": "未列入菜单",
       "description": "历史记录（History）",
-      "command": "History",
-      "cyberArcCategory": "ys-04"
+      "command": "History"
     },
     {
       "id": "a8",
@@ -99,8 +91,7 @@
       "name": "提取曲面",
       "category": "实体",
       "description": "提取曲面（ExtractSrf）",
-      "command": "ExtractSrf",
-      "cyberArcCategory": "ys-18"
+      "command": "ExtractSrf"
     },
     {
       "id": "a9",
@@ -110,8 +101,7 @@
       "name": "缩放视图",
       "category": "视图",
       "description": "缩放视图（Zoom）",
-      "command": "Zoom",
-      "cyberArcCategory": "ys-01"
+      "command": "Zoom"
     },
     {
       "id": "a10",
@@ -121,8 +111,7 @@
       "name": "缩放视图",
       "category": "视图",
       "description": "缩放视图（Zoom）",
-      "command": "Zoom",
-      "cyberArcCategory": "ys-01"
+      "command": "Zoom"
     },
     {
       "id": "a11",
@@ -132,8 +121,7 @@
       "name": "选择曲线",
       "category": "编辑",
       "description": "选择曲线（SelCrv）",
-      "command": "SelCrv",
-      "cyberArcCategory": "ys-06"
+      "command": "SelCrv"
     },
     {
       "id": "a12",
@@ -143,8 +131,7 @@
       "name": "选择点",
       "category": "编辑",
       "description": "选择点（SelPt）",
-      "command": "SelPt",
-      "cyberArcCategory": "ys-06"
+      "command": "SelPt"
     },
     {
       "id": "a13",
@@ -154,8 +141,7 @@
       "name": "选择曲面",
       "category": "编辑",
       "description": "选择曲面（SelSrf）",
-      "command": "SelSrf",
-      "cyberArcCategory": "ys-06"
+      "command": "SelSrf"
     },
     {
       "id": "a14",
@@ -165,8 +151,7 @@
       "name": "选择重复对象",
       "category": "编辑",
       "description": "选择重复对象（SelDup）",
-      "command": "SelDup",
-      "cyberArcCategory": "ys-06"
+      "command": "SelDup"
     },
     {
       "id": "a15",
@@ -176,8 +161,7 @@
       "name": "隐藏",
       "category": "编辑",
       "description": "隐藏（Hide）",
-      "command": "Hide",
-      "cyberArcCategory": "ys-07"
+      "command": "Hide"
     },
     {
       "id": "a16",
@@ -187,8 +171,7 @@
       "name": "显示",
       "category": "编辑",
       "description": "显示（Show）",
-      "command": "Show",
-      "cyberArcCategory": "ys-07"
+      "command": "Show"
     },
     {
       "id": "a17",
@@ -198,8 +181,7 @@
       "name": "反选",
       "category": "编辑",
       "description": "反选（Invert）",
-      "command": "Invert",
-      "cyberArcCategory": "ys-07"
+      "command": "Invert"
     },
     {
       "id": "a18",
@@ -209,8 +191,7 @@
       "name": "显示选定对象",
       "category": "编辑",
       "description": "显示选定对象（ShowSelected）",
-      "command": "ShowSelected",
-      "cyberArcCategory": "ys-07"
+      "command": "ShowSelected"
     },
     {
       "id": "a19",
@@ -220,8 +201,7 @@
       "name": "控制点",
       "category": "曲线",
       "description": "控制点（Points）",
-      "command": "Points",
-      "cyberArcCategory": "ys-10"
+      "command": "Points"
     },
     {
       "id": "a20",
@@ -231,8 +211,7 @@
       "name": "控制点曲线",
       "category": "曲线",
       "description": "控制点曲线（Curve）",
-      "command": "Curve",
-      "cyberArcCategory": "ys-11"
+      "command": "Curve"
     },
     {
       "id": "a21",
@@ -242,8 +221,7 @@
       "name": "多段线",
       "category": "曲线",
       "description": "多段线（Polyline）",
-      "command": "Polyline",
-      "cyberArcCategory": "ys-11"
+      "command": "Polyline"
     },
     {
       "id": "a22",
@@ -253,8 +231,7 @@
       "name": "直线",
       "category": "曲线",
       "description": "直线（Line）",
-      "command": "Line",
-      "cyberArcCategory": "ys-11"
+      "command": "Line"
     },
     {
       "id": "a23",
@@ -264,8 +241,7 @@
       "name": "插值曲线",
       "category": "曲线",
       "description": "插值曲线（InterpCrv）",
-      "command": "InterpCrv",
-      "cyberArcCategory": "ys-11"
+      "command": "InterpCrv"
     },
     {
       "id": "a24",
@@ -275,8 +251,7 @@
       "name": "曲面插值曲线",
       "category": "曲线",
       "description": "曲面插值曲线（InterpcrvOnSrf）",
-      "command": "InterpcrvOnSrf",
-      "cyberArcCategory": "ys-11"
+      "command": "InterpcrvOnSrf"
     },
     {
       "id": "a25",
@@ -286,8 +261,7 @@
       "name": "全屏",
       "category": "未列入菜单",
       "description": "全屏（Fullscreen）",
-      "command": "fullscreen",
-      "cyberArcCategory": "ys-34"
+      "command": "fullscreen"
     },
     {
       "id": "a26",
@@ -297,8 +271,7 @@
       "name": "选项",
       "category": "工具",
       "description": "选项（Options）",
-      "command": "Options",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Options"
     },
     {
       "id": "a27",
@@ -308,8 +281,7 @@
       "name": "等分曲线",
       "category": "曲线",
       "description": "等分曲线（Divide）",
-      "command": "Divide",
-      "cyberArcCategory": "ys-10"
+      "command": "Divide"
     },
     {
       "id": "a28",
@@ -319,8 +291,7 @@
       "name": "等分曲线",
       "category": "曲线",
       "description": "等分曲线（Divide）",
-      "command": "Divide",
-      "cyberArcCategory": "ys-10"
+      "command": "Divide"
     },
     {
       "id": "a29",
@@ -330,8 +301,7 @@
       "name": "螺旋线",
       "category": "曲线",
       "description": "螺旋线（Helix）",
-      "command": "Helix",
-      "cyberArcCategory": "ys-10"
+      "command": "Helix"
     },
     {
       "id": "a30",
@@ -341,8 +311,7 @@
       "name": "平面螺旋线",
       "category": "曲线",
       "description": "平面螺旋线（Spiral）",
-      "command": "Spiral",
-      "cyberArcCategory": "ys-10"
+      "command": "Spiral"
     },
     {
       "id": "a31",
@@ -352,8 +321,7 @@
       "name": "锁定",
       "category": "编辑",
       "description": "锁定（Lock）",
-      "command": "Lock",
-      "cyberArcCategory": "ys-07"
+      "command": "Lock"
     },
     {
       "id": "a32",
@@ -363,8 +331,7 @@
       "name": "解锁",
       "category": "编辑",
       "description": "解锁（Unlock）",
-      "command": "Unlock",
-      "cyberArcCategory": "ys-07"
+      "command": "Unlock"
     },
     {
       "id": "a33",
@@ -374,8 +341,7 @@
       "name": "圆",
       "category": "曲线",
       "description": "圆（Circle）",
-      "command": "Circle",
-      "cyberArcCategory": "ys-12"
+      "command": "Circle"
     },
     {
       "id": "a34",
@@ -385,8 +351,7 @@
       "name": "圆管",
       "category": "实体",
       "description": "圆管（Pipe）",
-      "command": "Pipe",
-      "cyberArcCategory": "ys-13"
+      "command": "Pipe"
     },
     {
       "id": "a35",
@@ -396,8 +361,7 @@
       "name": "中间曲线",
       "category": "曲线",
       "description": "中间曲线（TweenCurves）",
-      "command": "TweenCurves",
-      "cyberArcCategory": "ys-13"
+      "command": "TweenCurves"
     },
     {
       "id": "a36",
@@ -407,8 +371,7 @@
       "name": "椭圆",
       "category": "曲线",
       "description": "椭圆（Ellipse）",
-      "command": "Ellipse",
-      "cyberArcCategory": "ys-12"
+      "command": "Ellipse"
     },
     {
       "id": "a37",
@@ -418,8 +381,7 @@
       "name": "球体",
       "category": "实体",
       "description": "球体（Sphere）",
-      "command": "Sphere",
-      "cyberArcCategory": "ys-12"
+      "command": "Sphere"
     },
     {
       "id": "a38",
@@ -429,8 +391,7 @@
       "name": "椭球体",
       "category": "实体",
       "description": "椭球体（Ellipsoid）",
-      "command": "Ellipsoid",
-      "cyberArcCategory": "ys-12"
+      "command": "Ellipsoid"
     },
     {
       "id": "a39",
@@ -440,8 +401,7 @@
       "name": "矩形",
       "category": "曲线",
       "description": "矩形（Rectangle）",
-      "command": "Rectangle",
-      "cyberArcCategory": "ys-12"
+      "command": "Rectangle"
     },
     {
       "id": "a40",
@@ -451,8 +411,7 @@
       "name": "多边形",
       "category": "曲线",
       "description": "多边形（Polygon）",
-      "command": "Polygon",
-      "cyberArcCategory": "ys-12"
+      "command": "Polygon"
     },
     {
       "id": "a41",
@@ -462,8 +421,7 @@
       "name": "长方体",
       "category": "实体",
       "description": "长方体（Box）",
-      "command": "Box",
-      "cyberArcCategory": "ys-12"
+      "command": "Box"
     },
     {
       "id": "a42",
@@ -473,8 +431,7 @@
       "name": "单向缩放",
       "category": "变换",
       "description": "单向缩放（Scale1D）",
-      "command": "Scale1D",
-      "cyberArcCategory": "ys-15"
+      "command": "Scale1D"
     },
     {
       "id": "a43",
@@ -484,8 +441,7 @@
       "name": "二维缩放",
       "category": "变换",
       "description": "二维缩放（Scale2D）",
-      "command": "Scale2D",
-      "cyberArcCategory": "ys-15"
+      "command": "Scale2D"
     },
     {
       "id": "a44",
@@ -495,8 +451,7 @@
       "name": "三维缩放",
       "category": "变换",
       "description": "三维缩放（Scale）",
-      "command": "Scale",
-      "cyberArcCategory": "ys-15"
+      "command": "Scale"
     },
     {
       "id": "a45",
@@ -506,8 +461,7 @@
       "name": "单轨扫掠",
       "category": "曲面",
       "description": "单轨扫掠（Sweep1）",
-      "command": "Sweep1",
-      "cyberArcCategory": "ys-21"
+      "command": "Sweep1"
     },
     {
       "id": "a46",
@@ -517,8 +471,7 @@
       "name": "双轨扫掠",
       "category": "曲面",
       "description": "双轨扫掠（Sweep2）",
-      "command": "Sweep2",
-      "cyberArcCategory": "ys-21"
+      "command": "Sweep2"
     },
     {
       "id": "a47",
@@ -528,8 +481,7 @@
       "name": "旋转曲面",
       "category": "曲面",
       "description": "旋转曲面（Revolve）",
-      "command": "Revolve",
-      "cyberArcCategory": "ys-20"
+      "command": "Revolve"
     },
     {
       "id": "a48",
@@ -539,8 +491,7 @@
       "name": "放样",
       "category": "曲面",
       "description": "放样（Loft）",
-      "command": "Loft",
-      "cyberArcCategory": "ys-21"
+      "command": "Loft"
     },
     {
       "id": "a49",
@@ -550,8 +501,7 @@
       "name": "移动",
       "category": "变换",
       "description": "移动（Move）",
-      "command": "Move",
-      "cyberArcCategory": "ys-14"
+      "command": "Move"
     },
     {
       "id": "a50",
@@ -561,8 +511,7 @@
       "name": "布尔分割",
       "category": "实体",
       "description": "布尔分割（BooleanSplit）",
-      "command": "BooleanSplit",
-      "cyberArcCategory": "ys-25"
+      "command": "BooleanSplit"
     },
     {
       "id": "a51",
@@ -572,8 +521,7 @@
       "name": "嵌面",
       "category": "曲面",
       "description": "嵌面（Patch）",
-      "command": "Patch",
-      "cyberArcCategory": "ys-21"
+      "command": "Patch"
     },
     {
       "id": "a52",
@@ -583,8 +531,7 @@
       "name": "混接",
       "category": "未列入菜单",
       "description": "混接（Blend）",
-      "command": "Blend",
-      "cyberArcCategory": "ys-22"
+      "command": "Blend"
     },
     {
       "id": "a53",
@@ -594,8 +541,7 @@
       "name": "平面曲面",
       "category": "曲面",
       "description": "平面曲面（PlanarSrf）",
-      "command": "PlanarSrf",
-      "cyberArcCategory": "ys-21"
+      "command": "PlanarSrf"
     },
     {
       "id": "a54",
@@ -605,8 +551,7 @@
       "name": "组合",
       "category": "编辑",
       "description": "组合（Join）",
-      "command": "Join",
-      "cyberArcCategory": "ys-18"
+      "command": "Join"
     },
     {
       "id": "a55",
@@ -616,8 +561,7 @@
       "name": "炸开",
       "category": "编辑",
       "description": "炸开（Explode）",
-      "command": "Explode",
-      "cyberArcCategory": "ys-18"
+      "command": "Explode"
     },
     {
       "id": "a56",
@@ -627,8 +571,7 @@
       "name": "分割",
       "category": "编辑",
       "description": "分割（Split）",
-      "command": "Split",
-      "cyberArcCategory": "ys-19"
+      "command": "Split"
     },
     {
       "id": "a57",
@@ -638,8 +581,7 @@
       "name": "修剪",
       "category": "编辑",
       "description": "修剪（Trim）",
-      "command": "Trim",
-      "cyberArcCategory": "ys-19"
+      "command": "Trim"
     },
     {
       "id": "a58",
@@ -649,8 +591,7 @@
       "name": "边缘圆角",
       "category": "实体",
       "description": "边缘圆角（FilletEdge）",
-      "command": "FilletEdge",
-      "cyberArcCategory": "ys-23"
+      "command": "FilletEdge"
     },
     {
       "id": "a59",
@@ -660,8 +601,7 @@
       "name": "镜像",
       "category": "变换",
       "description": "镜像（Mirror）",
-      "command": "Mirror",
-      "cyberArcCategory": "ys-14"
+      "command": "Mirror"
     },
     {
       "id": "a60",
@@ -671,8 +611,7 @@
       "name": "重建",
       "category": "编辑",
       "description": "重建（Rebuild）",
-      "command": "Rebuild",
-      "cyberArcCategory": "ys-28"
+      "command": "Rebuild"
     },
     {
       "id": "a61",
@@ -682,8 +621,7 @@
       "name": "旋转",
       "category": "变换",
       "description": "旋转（Rotate）",
-      "command": "Rotate",
-      "cyberArcCategory": "ys-14"
+      "command": "Rotate"
     },
     {
       "id": "a62",
@@ -693,8 +631,7 @@
       "name": "混接曲面",
       "category": "曲面",
       "description": "混接曲面（BlendSrf）",
-      "command": "BlendSrf",
-      "cyberArcCategory": "ys-22"
+      "command": "BlendSrf"
     },
     {
       "id": "a63",
@@ -704,8 +641,7 @@
       "name": "挤出曲线",
       "category": "实体",
       "description": "挤出曲线（ExtrudeCrv）",
-      "command": "ExtrudeCrv",
-      "cyberArcCategory": "ys-20"
+      "command": "ExtrudeCrv"
     },
     {
       "id": "a64",
@@ -715,8 +651,7 @@
       "name": "设置点坐标",
       "category": "变换",
       "description": "设置点坐标（SetPt）",
-      "command": "SetPt",
-      "cyberArcCategory": "ys-30"
+      "command": "SetPt"
     },
     {
       "id": "a65",
@@ -726,8 +661,7 @@
       "name": "沿轨旋转",
       "category": "曲面",
       "description": "沿轨旋转（RailRevolve）",
-      "command": "RailRevolve",
-      "cyberArcCategory": "ys-20"
+      "command": "RailRevolve"
     },
     {
       "id": "a66",
@@ -737,8 +671,7 @@
       "name": "翻转",
       "category": "未列入菜单",
       "description": "翻转（Flip）",
-      "command": "Flip",
-      "cyberArcCategory": "ys-32"
+      "command": "Flip"
     },
     {
       "id": "a67",
@@ -748,8 +681,7 @@
       "name": "混接边缘",
       "category": "实体",
       "description": "混接边缘（BlendEdge）",
-      "command": "BlendEdge",
-      "cyberArcCategory": "ys-23"
+      "command": "BlendEdge"
     },
     {
       "id": "a68",
@@ -759,8 +691,7 @@
       "name": "投影",
       "category": "曲线",
       "description": "投影（Project）",
-      "command": "Project",
-      "cyberArcCategory": "ys-27"
+      "command": "Project"
     },
     {
       "id": "a69",
@@ -770,8 +701,7 @@
       "name": "曲面圆角",
       "category": "曲面",
       "description": "曲面圆角（FilletSrf）",
-      "command": "FilletSrf",
-      "cyberArcCategory": "ys-23"
+      "command": "FilletSrf"
     },
     {
       "id": "a70",
@@ -781,8 +711,7 @@
       "name": "偏移曲线",
       "category": "曲线",
       "description": "偏移曲线（Offset）",
-      "command": "Offset",
-      "cyberArcCategory": "ys-24"
+      "command": "Offset"
     },
     {
       "id": "a71",
@@ -792,8 +721,7 @@
       "name": "偏移曲面",
       "category": "实体",
       "description": "偏移曲面（OffsetSrf）",
-      "command": "OffsetSrf",
-      "cyberArcCategory": "ys-24"
+      "command": "OffsetSrf"
     },
     {
       "id": "a72",
@@ -803,8 +731,7 @@
       "name": "混接曲线",
       "category": "曲线",
       "description": "混接曲线（BlendCrv）",
-      "command": "BlendCrv",
-      "cyberArcCategory": "ys-22"
+      "command": "BlendCrv"
     },
     {
       "id": "a73",
@@ -814,8 +741,7 @@
       "name": "群组",
       "category": "编辑",
       "description": "群组（Group）",
-      "command": "Group",
-      "cyberArcCategory": "ys-18"
+      "command": "Group"
     },
     {
       "id": "a74",
@@ -825,8 +751,7 @@
       "name": "解组",
       "category": "编辑",
       "description": "解组（Ungroup）",
-      "command": "Ungroup",
-      "cyberArcCategory": "ys-18"
+      "command": "Ungroup"
     },
     {
       "id": "a75",
@@ -836,8 +761,7 @@
       "name": "分割边缘",
       "category": "未列入菜单",
       "description": "分割边缘（SplitEdge）",
-      "command": "SplitEdge",
-      "cyberArcCategory": "ys-19"
+      "command": "SplitEdge"
     },
     {
       "id": "a76",
@@ -847,8 +771,7 @@
       "name": "合并边缘",
       "category": "曲面",
       "description": "合并边缘（MergeEdge）",
-      "command": "MergeEdge",
-      "cyberArcCategory": "ys-19"
+      "command": "MergeEdge"
     },
     {
       "id": "a77",
@@ -858,8 +781,7 @@
       "name": "拔模角分析",
       "category": "分析",
       "description": "拔模角分析（DraftAngleAnalysis）",
-      "command": "DraftAngleAnalysis",
-      "cyberArcCategory": "ys-17"
+      "command": "DraftAngleAnalysis"
     },
     {
       "id": "a78",
@@ -869,8 +791,7 @@
       "name": "斑马纹分析",
       "category": "分析",
       "description": "斑马纹分析（Zebra）",
-      "command": "Zebra",
-      "cyberArcCategory": "ys-17"
+      "command": "Zebra"
     },
     {
       "id": "a79",
@@ -880,8 +801,7 @@
       "name": "延伸曲面",
       "category": "曲面",
       "description": "延伸曲面（ExtendSrf）",
-      "command": "ExtendSrf",
-      "cyberArcCategory": "ys-26"
+      "command": "ExtendSrf"
     },
     {
       "id": "a80",
@@ -891,8 +811,7 @@
       "name": "曲面接缝",
       "category": "曲面",
       "description": "曲面接缝（SrfSeam）",
-      "command": "SrfSeam",
-      "cyberArcCategory": "ys-29"
+      "command": "SrfSeam"
     },
     {
       "id": "a81",
@@ -902,8 +821,7 @@
       "name": "收缩修剪曲面",
       "category": "未列入菜单",
       "description": "收缩修剪曲面（ShrinkTrimmedSrfToEdge）",
-      "command": "ShrinkTrimmedSrfToEdge",
-      "cyberArcCategory": "ys-29"
+      "command": "ShrinkTrimmedSrfToEdge"
     },
     {
       "id": "a82",
@@ -913,8 +831,7 @@
       "name": "匹配曲面",
       "category": "曲面",
       "description": "匹配曲面（MatchSrf）",
-      "command": "MatchSrf",
-      "cyberArcCategory": "ys-22"
+      "command": "MatchSrf"
     },
     {
       "id": "a83",
@@ -924,8 +841,7 @@
       "name": "合并曲面",
       "category": "曲面",
       "description": "合并曲面（MergeSrf）",
-      "command": "MergeSrf",
-      "cyberArcCategory": "ys-22"
+      "command": "MergeSrf"
     },
     {
       "id": "a84",
@@ -935,8 +851,7 @@
       "name": "曲线圆角",
       "category": "曲线",
       "description": "曲线圆角（Fillet）",
-      "command": "Fillet",
-      "cyberArcCategory": "ys-23"
+      "command": "Fillet"
     },
     {
       "id": "a85",
@@ -946,8 +861,7 @@
       "name": "线性标注",
       "category": "制图",
       "description": "线性标注（Dim）",
-      "command": "Dim",
-      "cyberArcCategory": "ys-08"
+      "command": "Dim"
     },
     {
       "id": "a86",
@@ -957,8 +871,7 @@
       "name": "挤出曲面",
       "category": "实体",
       "description": "挤出曲面（ExtrudeSrf）",
-      "command": "ExtrudeSrf",
-      "cyberArcCategory": "ys-20"
+      "command": "ExtrudeSrf"
     },
     {
       "id": "a87",
@@ -968,8 +881,7 @@
       "name": "插入节点",
       "category": "编辑",
       "description": "插入节点（InsertKnot）",
-      "command": "InsertKnot",
-      "cyberArcCategory": "ys-29"
+      "command": "InsertKnot"
     },
     {
       "id": "a88",
@@ -979,8 +891,7 @@
       "name": "移除节点",
       "category": "编辑",
       "description": "移除节点（RemoveKnot）",
-      "command": "RemoveKnot",
-      "cyberArcCategory": "ys-29"
+      "command": "RemoveKnot"
     },
     {
       "id": "a89",
@@ -990,8 +901,7 @@
       "name": "复制边缘",
       "category": "曲线",
       "description": "复制边缘（DupEdge）",
-      "command": "DupEdge",
-      "cyberArcCategory": "ys-27"
+      "command": "DupEdge"
     },
     {
       "id": "a90",
@@ -1001,8 +911,7 @@
       "name": "交线",
       "category": "曲线",
       "description": "交线（Intersect）",
-      "command": "Intersect",
-      "cyberArcCategory": "ys-27"
+      "command": "Intersect"
     },
     {
       "id": "a91",
@@ -1012,8 +921,7 @@
       "name": "环形阵列",
       "category": "变换",
       "description": "环形阵列（ArrayPolar）",
-      "command": "ArrayPolar",
-      "cyberArcCategory": "ys-16"
+      "command": "ArrayPolar"
     },
     {
       "id": "a92",
@@ -1023,8 +931,7 @@
       "name": "矩形阵列",
       "category": "变换",
       "description": "矩形阵列（Array）",
-      "command": "Array",
-      "cyberArcCategory": "ys-16"
+      "command": "Array"
     },
     {
       "id": "a93",
@@ -1034,8 +941,7 @@
       "name": "平面",
       "category": "曲面",
       "description": "平面（Plane）",
-      "command": "Plane",
-      "cyberArcCategory": "ys-20"
+      "command": "Plane"
     },
     {
       "id": "a94",
@@ -1045,8 +951,7 @@
       "name": "转台",
       "category": "视图",
       "description": "转台（TurnTable）",
-      "command": "TurnTable",
-      "cyberArcCategory": "ys-34"
+      "command": "TurnTable"
     },
     {
       "id": "a95",
@@ -1056,8 +961,7 @@
       "name": "SelU",
       "category": "编辑",
       "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
-      "command": "SelU",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "SelU"
     },
     {
       "id": "a96",
@@ -1067,8 +971,7 @@
       "name": "SelV",
       "category": "编辑",
       "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
-      "command": "SelV",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "SelV"
     },
     {
       "id": "a97",
@@ -1078,8 +981,7 @@
       "name": "动态延伸",
       "category": "未列入菜单",
       "description": "动态延伸（ExtendDynamic）",
-      "command": "ExtendDynamic",
-      "cyberArcCategory": "ys-26"
+      "command": "ExtendDynamic"
     },
     {
       "id": "a98",
@@ -1089,8 +991,7 @@
       "name": "拟合曲线",
       "category": "曲线",
       "description": "拟合曲线（FitCrv）",
-      "command": "FitCrv",
-      "cyberArcCategory": "ys-28"
+      "command": "FitCrv"
     },
     {
       "id": "a99",
@@ -1100,8 +1001,7 @@
       "name": "拟合曲面",
       "category": "曲面",
       "description": "拟合曲面（FitSrf）",
-      "command": "FitSrf",
-      "cyberArcCategory": "ys-28"
+      "command": "FitSrf"
     },
     {
       "id": "a100",
@@ -1111,8 +1011,7 @@
       "name": "封闭平面洞",
       "category": "实体",
       "description": "封闭平面洞（Cap）",
-      "command": "Cap",
-      "cyberArcCategory": "ys-21"
+      "command": "Cap"
     },
     {
       "id": "a101",
@@ -1122,8 +1021,7 @@
       "name": "匹配曲线",
       "category": "曲线",
       "description": "匹配曲线（Match）",
-      "command": "Match",
-      "cyberArcCategory": "ys-22"
+      "command": "Match"
     },
     {
       "id": "a102",
@@ -1133,8 +1031,7 @@
       "name": "布尔并集",
       "category": "实体",
       "description": "布尔并集（BooleanUnion）",
-      "command": "BooleanUnion",
-      "cyberArcCategory": "ys-25"
+      "command": "BooleanUnion"
     },
     {
       "id": "a103",
@@ -1144,8 +1041,7 @@
       "name": "显示边缘",
       "category": "未列入菜单",
       "description": "显示边缘（ShowEdges）",
-      "command": "ShowEdges",
-      "cyberArcCategory": "ys-17"
+      "command": "ShowEdges"
     },
     {
       "id": "a104",
@@ -1155,8 +1051,7 @@
       "name": "控制体编辑",
       "category": "变换",
       "description": "控制体编辑（CageEdit）",
-      "command": "CageEdit",
-      "cyberArcCategory": "ys-25"
+      "command": "CageEdit"
     },
     {
       "id": "a105",
@@ -1166,8 +1061,7 @@
       "name": "二维投影",
       "category": "制图",
       "description": "二维投影（Make2D）",
-      "command": "Make2D",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Make2D"
     },
     {
       "id": "a106",
@@ -1177,8 +1071,7 @@
       "name": "镜像",
       "category": "变换",
       "description": "镜像（Mirror）",
-      "command": "Mirror",
-      "cyberArcCategory": "ys-14"
+      "command": "Mirror"
     },
     {
       "id": "a107",
@@ -1188,8 +1081,7 @@
       "name": "镜像",
       "category": "变换",
       "description": "镜像（Mirror）",
-      "command": "Mirror",
-      "cyberArcCategory": "ys-14"
+      "command": "Mirror"
     },
     {
       "id": "a108",
@@ -1199,8 +1091,7 @@
       "name": "图片",
       "category": "曲面",
       "description": "图片（Picture）",
-      "command": "Picture",
-      "cyberArcCategory": "ys-03"
+      "command": "Picture"
     },
     {
       "id": "a109",
@@ -1210,8 +1101,7 @@
       "name": "延伸",
       "category": "曲线",
       "description": "延伸（Extend）",
-      "command": "Extend",
-      "cyberArcCategory": "ys-26"
+      "command": "Extend"
     },
     {
       "id": "a110",
@@ -1221,8 +1111,7 @@
       "name": "多重圆角",
       "category": "曲线",
       "description": "多重圆角（FilletCorners）",
-      "command": "FilletCorners",
-      "cyberArcCategory": "ys-23"
+      "command": "FilletCorners"
     },
     {
       "id": "a111",
@@ -1232,8 +1121,7 @@
       "name": "拉回曲线",
       "category": "曲线",
       "description": "拉回曲线（Pull）",
-      "command": "Pull",
-      "cyberArcCategory": "ys-27"
+      "command": "Pull"
     },
     {
       "id": "a112",
@@ -1243,8 +1131,7 @@
       "name": "提取等参线",
       "category": "曲线",
       "description": "提取等参线（ExtractIsoCurve）",
-      "command": "ExtractIsoCurve",
-      "cyberArcCategory": "ys-27"
+      "command": "ExtractIsoCurve"
     },
     {
       "id": "a113",
@@ -1254,8 +1141,7 @@
       "name": "创建 UV 曲线",
       "category": "曲线",
       "description": "创建 UV 曲线（CreateUVCrv）",
-      "command": "CreateUVCrv",
-      "cyberArcCategory": "ys-32"
+      "command": "CreateUVCrv"
     },
     {
       "id": "a114",
@@ -1265,8 +1151,7 @@
       "name": "沿曲面流动",
       "category": "变换",
       "description": "沿曲面流动（FlowAlongSrf）",
-      "command": "FlowAlongSrf",
-      "cyberArcCategory": "ys-32"
+      "command": "FlowAlongSrf"
     },
     {
       "id": "a115",
@@ -1276,8 +1161,7 @@
       "name": "取消修剪",
       "category": "曲面",
       "description": "取消修剪（Untrim）",
-      "command": "Untrim",
-      "cyberArcCategory": "ys-19"
+      "command": "Untrim"
     },
     {
       "id": "a116",
@@ -1287,8 +1171,7 @@
       "name": "文字对象",
       "category": "实体",
       "description": "文字对象（TextObject）",
-      "command": "TextObject",
-      "cyberArcCategory": "ys-34"
+      "command": "TextObject"
     },
     {
       "id": "a117",
@@ -1298,8 +1181,7 @@
       "name": "三维旋转",
       "category": "变换",
       "description": "三维旋转（Rotate3D）",
-      "command": "Rotate3D",
-      "cyberArcCategory": "ys-14"
+      "command": "Rotate3D"
     },
     {
       "id": "a118",
@@ -1309,8 +1191,7 @@
       "name": "复制",
       "category": "变换",
       "description": "复制（Copy）",
-      "command": "Copy",
-      "cyberArcCategory": "ys-14"
+      "command": "Copy"
     },
     {
       "id": "a119",
@@ -1320,8 +1201,7 @@
       "name": "定向",
       "category": "变换",
       "description": "定向（Orient）",
-      "command": "Orient",
-      "cyberArcCategory": "ys-16"
+      "command": "Orient"
     },
     {
       "id": "a120",
@@ -1331,8 +1211,7 @@
       "name": "三点定向",
       "category": "变换",
       "description": "三点定向（Orient3Pt）",
-      "command": "Orient3Pt",
-      "cyberArcCategory": "ys-16"
+      "command": "Orient3Pt"
     },
     {
       "id": "a121",
@@ -1342,8 +1221,7 @@
       "name": "沿曲线流动",
       "category": "变换",
       "description": "沿曲线流动（Flow）",
-      "command": "Flow",
-      "cyberArcCategory": "ys-32"
+      "command": "Flow"
     },
     {
       "id": "a122",
@@ -1353,8 +1231,7 @@
       "name": "扭转",
       "category": "变换",
       "description": "扭转（Twist）",
-      "command": "Twist",
-      "cyberArcCategory": "ys-33"
+      "command": "Twist"
     },
     {
       "id": "a123",
@@ -1364,8 +1241,7 @@
       "name": "沿曲线阵列",
       "category": "变换",
       "description": "沿曲线阵列（ArrayCrv）",
-      "command": "ArrayCrv",
-      "cyberArcCategory": "ys-16"
+      "command": "ArrayCrv"
     },
     {
       "id": "a124",
@@ -1375,8 +1251,7 @@
       "name": "沿 UVN 移动",
       "category": "变换",
       "description": "沿 UVN 移动（MoveUVN）",
-      "command": "MoveUVN",
-      "cyberArcCategory": "ys-28"
+      "command": "MoveUVN"
     },
     {
       "id": "a125",
@@ -1386,8 +1261,7 @@
       "name": "对齐标注",
       "category": "制图",
       "description": "对齐标注（DimAligned）",
-      "command": "DimAligned",
-      "cyberArcCategory": "ys-08"
+      "command": "DimAligned"
     },
     {
       "id": "a126",
@@ -1397,8 +1271,7 @@
       "name": "角度标注",
       "category": "制图",
       "description": "角度标注（DimAngle）",
-      "command": "DimAngle",
-      "cyberArcCategory": "ys-08"
+      "command": "DimAngle"
     },
     {
       "id": "a127",
@@ -1408,8 +1281,7 @@
       "name": "弯曲",
       "category": "变换",
       "description": "弯曲（Bend）",
-      "command": "Bend",
-      "cyberArcCategory": "ys-33"
+      "command": "Bend"
     },
     {
       "id": "a128",
@@ -1419,8 +1291,7 @@
       "name": "Radiate",
       "category": "SubD",
       "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
-      "command": "Radiate",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Radiate"
     },
     {
       "id": "a129",
@@ -1430,8 +1301,7 @@
       "name": "注解点",
       "category": "制图",
       "description": "注解点（Dot）",
-      "command": "Dot",
-      "cyberArcCategory": "ys-34"
+      "command": "Dot"
     },
     {
       "id": "a130",
@@ -1441,8 +1311,7 @@
       "name": "圆孔",
       "category": "实体",
       "description": "圆孔（RoundHole）",
-      "command": "RoundHole",
-      "cyberArcCategory": "ys-26"
+      "command": "RoundHole"
     },
     {
       "id": "a131",
@@ -1452,8 +1321,7 @@
       "name": "包围盒",
       "category": "分析",
       "description": "包围盒（BoundingBox）",
-      "command": "BoundingBox",
-      "cyberArcCategory": "ys-25"
+      "command": "BoundingBox"
     },
     {
       "id": "a132",
@@ -1463,8 +1331,7 @@
       "name": "压平",
       "category": "未列入菜单",
       "description": "压平（Smash）",
-      "command": "Smash",
-      "cyberArcCategory": "ys-33"
+      "command": "Smash"
     },
     {
       "id": "a133",
@@ -1474,8 +1341,7 @@
       "name": "接合边缘",
       "category": "未列入菜单",
       "description": "接合边缘（JoinEdge）",
-      "command": "JoinEdge",
-      "cyberArcCategory": "ys-18"
+      "command": "JoinEdge"
     },
     {
       "id": "a134",
@@ -1485,8 +1351,7 @@
       "name": "提取线框",
       "category": "曲线",
       "description": "提取线框（ExtractWireframe）",
-      "command": "ExtractWireframe",
-      "cyberArcCategory": "ys-27"
+      "command": "ExtractWireframe"
     },
     {
       "id": "a135",
@@ -1496,8 +1361,7 @@
       "name": "半径标注",
       "category": "制图",
       "description": "半径标注（DimRadius）",
-      "command": "DimRadius",
-      "cyberArcCategory": "ys-08"
+      "command": "DimRadius"
     },
     {
       "id": "a136",
@@ -1507,8 +1371,7 @@
       "name": "引线",
       "category": "制图",
       "description": "引线（Leader）",
-      "command": "Leader",
-      "cyberArcCategory": "ys-08"
+      "command": "Leader"
     },
     {
       "id": "a137",
@@ -1518,8 +1381,7 @@
       "name": "边缘曲面",
       "category": "曲面",
       "description": "边缘曲面（EdgeSrf）",
-      "command": "EdgeSrf",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "EdgeSrf"
     },
     {
       "id": "a138",
@@ -1529,8 +1391,7 @@
       "name": "均匀化",
       "category": "未列入菜单",
       "description": "均匀化（MakeUniform）",
-      "command": "MakeUniform",
-      "cyberArcCategory": "ys-29"
+      "command": "MakeUniform"
     },
     {
       "id": "a139",
@@ -1540,8 +1401,7 @@
       "name": "对象显示模式",
       "category": "未列入菜单",
       "description": "对象显示模式（SetObjectDisplayMode）",
-      "command": "SetObjectDisplayMode",
-      "cyberArcCategory": "ys-01"
+      "command": "SetObjectDisplayMode"
     },
     {
       "id": "a140",
@@ -1551,8 +1411,7 @@
       "name": "更改阶数",
       "category": "编辑",
       "description": "更改阶数（ChangeDegree）",
-      "command": "ChangeDegree",
-      "cyberArcCategory": "ys-28"
+      "command": "ChangeDegree"
     },
     {
       "id": "a141",
@@ -1562,8 +1421,7 @@
       "name": "面积重心",
       "category": "分析",
       "description": "面积重心（AreaCentroid）",
-      "command": "AreaCentroid",
-      "cyberArcCategory": "ys-20"
+      "command": "AreaCentroid"
     },
     {
       "id": "a142",
@@ -1573,8 +1431,7 @@
       "name": "体积重心",
       "category": "分析",
       "description": "体积重心（VolumeCentroid）",
-      "command": "VolumeCentroid",
-      "cyberArcCategory": "ys-20"
+      "command": "VolumeCentroid"
     },
     {
       "id": "a143",
@@ -1584,8 +1441,7 @@
       "name": "可变偏移曲面",
       "category": "曲面",
       "description": "可变偏移曲面（VariableOffsetSrf）",
-      "command": "VariableOffsetSrf",
-      "cyberArcCategory": "ys-24"
+      "command": "VariableOffsetSrf"
     },
     {
       "id": "a144",
@@ -1595,8 +1451,7 @@
       "name": "放置孔",
       "category": "实体",
       "description": "放置孔（PlaceHole）",
-      "command": "PlaceHole",
-      "cyberArcCategory": "ys-26"
+      "command": "PlaceHole"
     },
     {
       "id": "a145",
@@ -1606,8 +1461,7 @@
       "name": "曲面上偏移",
       "category": "曲线",
       "description": "曲面上偏移（OffsetCrvOnSrf）",
-      "command": "OffsetCrvOnSrf",
-      "cyberArcCategory": "ys-24"
+      "command": "OffsetCrvOnSrf"
     },
     {
       "id": "a146",
@@ -1617,8 +1471,7 @@
       "name": "鳍状曲面",
       "category": "曲面",
       "description": "鳍状曲面（Fin）",
-      "command": "Fin",
-      "cyberArcCategory": "ys-24"
+      "command": "Fin"
     },
     {
       "id": "a147",
@@ -1628,8 +1481,7 @@
       "name": "曲线接缝",
       "category": "曲线",
       "description": "曲线接缝（CrvSeam）",
-      "command": "CrvSeam",
-      "cyberArcCategory": "ys-29"
+      "command": "CrvSeam"
     },
     {
       "id": "a148",
@@ -1639,8 +1491,7 @@
       "name": "角点曲面",
       "category": "曲面",
       "description": "角点曲面（SrfPt）",
-      "command": "SrfPt",
-      "cyberArcCategory": "ys-20"
+      "command": "SrfPt"
     },
     {
       "id": "a149",
@@ -1650,8 +1501,7 @@
       "name": "移除多重节点",
       "category": "未列入菜单",
       "description": "移除多重节点（RemoveMultiKnot）",
-      "command": "RemoveMultiKnot",
-      "cyberArcCategory": "ys-29"
+      "command": "RemoveMultiKnot"
     },
     {
       "id": "a150",
@@ -1661,8 +1511,7 @@
       "name": "曲率图",
       "category": "分析",
       "description": "曲率图（CurvatureGraph）",
-      "command": "CurvatureGraph",
-      "cyberArcCategory": "ys-17"
+      "command": "CurvatureGraph"
     },
     {
       "id": "a151",
@@ -1672,8 +1521,7 @@
       "name": "线性阵列",
       "category": "变换",
       "description": "线性阵列（ArrayLinear）",
-      "command": "ArrayLinear",
-      "cyberArcCategory": "ys-16"
+      "command": "ArrayLinear"
     },
     {
       "id": "a152",
@@ -1683,8 +1531,7 @@
       "name": "Grasshopper",
       "category": "工具",
       "description": "Grasshopper（Grasshopper）",
-      "command": "grasshopper",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "grasshopper"
     },
     {
       "id": "a153",
@@ -1694,8 +1541,7 @@
       "name": "软移动",
       "category": "变换",
       "description": "软移动（SoftMove）",
-      "command": "SoftMove",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "SoftMove"
     },
     {
       "id": "a154",
@@ -1705,8 +1551,7 @@
       "name": "剪切变形",
       "category": "变换",
       "description": "剪切变形（Shear）",
-      "command": "Shear",
-      "cyberArcCategory": "ys-33"
+      "command": "Shear"
     },
     {
       "id": "a155",
@@ -1716,8 +1561,7 @@
       "name": "方向",
       "category": "分析",
       "description": "方向（Dir）",
-      "command": "Dir",
-      "cyberArcCategory": "ys-32"
+      "command": "Dir"
     },
     {
       "id": "a156",
@@ -1727,8 +1571,7 @@
       "name": "平滑",
       "category": "变换",
       "description": "平滑（Smooth）",
-      "command": "Smooth",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Smooth"
     },
     {
       "id": "a157",
@@ -1738,8 +1581,7 @@
       "name": "等高线",
       "category": "曲线",
       "description": "等高线（Contour）",
-      "command": "Contour",
-      "cyberArcCategory": "ys-33"
+      "command": "Contour"
     },
     {
       "id": "a158",
@@ -1749,8 +1591,7 @@
       "name": "重建边缘",
       "category": "未列入菜单",
       "description": "重建边缘（RebuildEdges）",
-      "command": "RebuildEdges",
-      "cyberArcCategory": "ys-28"
+      "command": "RebuildEdges"
     },
     {
       "id": "a159",
@@ -1760,8 +1601,7 @@
       "name": "曲线倒角",
       "category": "曲线",
       "description": "曲线倒角（Chamfer）",
-      "command": "Chamfer",
-      "cyberArcCategory": "ys-23"
+      "command": "Chamfer"
     },
     {
       "id": "a160",
@@ -1771,8 +1611,7 @@
       "name": "Between",
       "category": "自定义与待补充",
       "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
-      "command": "Between",
-      "cyberArcCategory": "ys-13"
+      "command": "Between"
     },
     {
       "id": "a161",
@@ -1782,8 +1621,7 @@
       "name": "穿点曲线",
       "category": "曲线",
       "description": "穿点曲线（CurveThroughPt）",
-      "command": "CurveThroughPt",
-      "cyberArcCategory": "ys-13"
+      "command": "CurveThroughPt"
     },
     {
       "id": "a162",
@@ -1793,8 +1631,7 @@
       "name": "转换单跨曲线",
       "category": "曲面",
       "description": "转换单跨曲线（ConvertToSingleSpans）",
-      "command": "ConvertToSingleSpans",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "ConvertToSingleSpans"
     },
     {
       "id": "a163",
@@ -1804,8 +1641,7 @@
       "name": "布尔差集",
       "category": "实体",
       "description": "布尔差集（BooleanDifference）",
-      "command": "BooleanDifference",
-      "cyberArcCategory": "ys-25"
+      "command": "BooleanDifference"
     },
     {
       "id": "a164",
@@ -1815,8 +1651,7 @@
       "name": "推拉变焦",
       "category": "视图",
       "description": "推拉变焦（DollyZoom）",
-      "command": "DollyZoom",
-      "cyberArcCategory": "ys-01"
+      "command": "DollyZoom"
     },
     {
       "id": "a165",
@@ -1826,8 +1661,7 @@
       "name": "边缘倒角",
       "category": "实体",
       "description": "边缘倒角（ChamferEdge）",
-      "command": "ChamferEdge",
-      "cyberArcCategory": "ys-23"
+      "command": "ChamferEdge"
     },
     {
       "id": "a166",
@@ -1837,8 +1671,7 @@
       "name": "隐藏点",
       "category": "编辑",
       "description": "隐藏点（HidePt）",
-      "command": "HidePt",
-      "cyberArcCategory": "ys-07"
+      "command": "HidePt"
     },
     {
       "id": "a167",
@@ -1848,8 +1681,7 @@
       "name": "显示点",
       "category": "编辑",
       "description": "显示点（ShowPt）",
-      "command": "ShowPt",
-      "cyberArcCategory": "ys-07"
+      "command": "ShowPt"
     },
     {
       "id": "a168",
@@ -1859,8 +1691,7 @@
       "name": "反选点",
       "category": "编辑",
       "description": "反选点（InvertPt）",
-      "command": "InvertPt",
-      "cyberArcCategory": "ys-07"
+      "command": "InvertPt"
     },
     {
       "id": "a169",
@@ -1870,8 +1701,7 @@
       "name": "抽壳",
       "category": "实体",
       "description": "抽壳（Shell）",
-      "command": "Shell",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Shell"
     },
     {
       "id": "a170",
@@ -1881,8 +1711,7 @@
       "name": "直线",
       "category": "曲线",
       "description": "直线（Line）",
-      "command": "Line",
-      "cyberArcCategory": "ys-11"
+      "command": "Line"
     },
     {
       "id": "a171",
@@ -1892,8 +1721,7 @@
       "name": "圆",
       "category": "曲线",
       "description": "圆（Circle）",
-      "command": "Circle",
-      "cyberArcCategory": "ys-12"
+      "command": "Circle"
     },
     {
       "id": "a172",
@@ -1903,8 +1731,7 @@
       "name": "曲线起点",
       "category": "曲线",
       "description": "曲线起点（CrvStart）",
-      "command": "CrvStart",
-      "cyberArcCategory": "ys-10"
+      "command": "CrvStart"
     },
     {
       "id": "a173",
@@ -1914,8 +1741,7 @@
       "name": "贴附",
       "category": "未列入菜单",
       "description": "贴附（Splop）",
-      "command": "Splop",
-      "cyberArcCategory": "ys-32"
+      "command": "Splop"
     },
     {
       "id": "a174",
@@ -1925,8 +1751,7 @@
       "name": "网格线曲面",
       "category": "曲面",
       "description": "网格线曲面（NetworkSrf）",
-      "command": "NetworkSrf",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "NetworkSrf"
     },
     {
       "id": "a175",
@@ -1936,8 +1761,7 @@
       "name": "曲线偏差",
       "category": "分析",
       "description": "曲线偏差（CrvDeviation）",
-      "command": "CrvDeviation",
-      "cyberArcCategory": "ys-17"
+      "command": "CrvDeviation"
     },
     {
       "id": "a176",
@@ -1947,8 +1771,7 @@
       "name": "工作平面",
       "category": "视图",
       "description": "工作平面（CPlane）",
-      "command": "CPlane",
-      "cyberArcCategory": "ys-31"
+      "command": "CPlane"
     },
     {
       "id": "a177",
@@ -1958,8 +1781,7 @@
       "name": "重置操作轴",
       "category": "未列入菜单",
       "description": "重置操作轴（GumballReset）",
-      "command": "GumballReset",
-      "cyberArcCategory": "ys-04"
+      "command": "GumballReset"
     },
     {
       "id": "a178",
@@ -1969,8 +1791,7 @@
       "name": "备注",
       "category": "文件",
       "description": "备注（Notes）",
-      "command": "Notes",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Notes"
     },
     {
       "id": "a179",
@@ -1980,8 +1801,7 @@
       "name": "视口属性",
       "category": "视图",
       "description": "视口属性（ViewportProperties）",
-      "command": "ViewportProperties",
-      "cyberArcCategory": "ys-02"
+      "command": "ViewportProperties"
     },
     {
       "id": "a180",
@@ -1991,8 +1811,7 @@
       "name": "边缘圆角",
       "category": "实体",
       "description": "边缘圆角（FilletEdge）",
-      "command": "FilletEdge",
-      "cyberArcCategory": "ys-23"
+      "command": "FilletEdge"
     },
     {
       "id": "a181",
@@ -2002,8 +1821,7 @@
       "name": "移除微小裸边",
       "category": "未列入菜单",
       "description": "移除微小裸边（RemoveAllNakedMicroEdges）",
-      "command": "RemoveAllNakedMicroEdges",
-      "cyberArcCategory": "ys-29"
+      "command": "RemoveAllNakedMicroEdges"
     },
     {
       "id": "a182",
@@ -2013,8 +1831,7 @@
       "name": "单视图",
       "category": "未列入菜单",
       "description": "单视图（OneView）",
-      "command": "OneView",
-      "cyberArcCategory": "ys-31"
+      "command": "OneView"
     },
     {
       "id": "a183",
@@ -2024,8 +1841,7 @@
       "name": "单视图",
       "category": "未列入菜单",
       "description": "单视图（OneView）",
-      "command": "OneView",
-      "cyberArcCategory": "ys-31"
+      "command": "OneView"
     },
     {
       "id": "a184",
@@ -2035,8 +1851,7 @@
       "name": "视图截图",
       "category": "视图",
       "description": "视图截图（ViewCaptureToFile）",
-      "command": "ViewCaptureToFile",
-      "cyberArcCategory": "ys-34"
+      "command": "ViewCaptureToFile"
     },
     {
       "id": "a185",
@@ -2046,8 +1861,7 @@
       "name": "从线创建网格",
       "category": "未列入菜单",
       "description": "从线创建网格（MeshFromLines）",
-      "command": "MeshFromLines",
-      "cyberArcCategory": "ys-35"
+      "command": "MeshFromLines"
     },
     {
       "id": "a186",
@@ -2057,8 +1871,7 @@
       "name": "统一网格法线",
       "category": "网格",
       "description": "统一网格法线（UnifyMeshNormals）",
-      "command": "UnifyMeshNormals",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "UnifyMeshNormals"
     },
     {
       "id": "a187",
@@ -2068,8 +1881,7 @@
       "name": "三维面",
       "category": "网格",
       "description": "三维面（3DFace）",
-      "command": "3DFace",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "3DFace"
     },
     {
       "id": "a188",
@@ -2079,8 +1891,7 @@
       "name": "提取控制多边形",
       "category": "网格",
       "description": "提取控制多边形（ExtractControlPolygon）",
-      "command": "ExtractControlPolygon",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "ExtractControlPolygon"
     },
     {
       "id": "a189",
@@ -2090,8 +1901,7 @@
       "name": "转换为 NURBS",
       "category": "未列入菜单",
       "description": "转换为 NURBS（ToNurbs）",
-      "command": "ToNurbs",
-      "cyberArcCategory": "ys-35"
+      "command": "ToNurbs"
     },
     {
       "id": "a190",
@@ -2101,8 +1911,7 @@
       "name": "细分",
       "category": "自定义与待补充",
       "description": "细分（Subdivide）",
-      "command": "Subdivide",
-      "cyberArcCategory": "ys-38"
+      "command": "Subdivide"
     },
     {
       "id": "a191",
@@ -2112,8 +1921,7 @@
       "name": "转换为 SubD",
       "category": "SubD",
       "description": "转换为 SubD（ToSubD）",
-      "command": "ToSubD",
-      "cyberArcCategory": "ys-35"
+      "command": "ToSubD"
     },
     {
       "id": "a192",
@@ -2123,8 +1931,7 @@
       "name": "网格平面",
       "category": "网格",
       "description": "网格平面（MeshPlane）",
-      "command": "MeshPlane",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "MeshPlane"
     },
     {
       "id": "a193",
@@ -2134,8 +1941,7 @@
       "name": "网格方体",
       "category": "网格",
       "description": "网格方体（MeshBox）",
-      "command": "MeshBox",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "MeshBox"
     },
     {
       "id": "a194",
@@ -2145,8 +1951,7 @@
       "name": "网格圆柱",
       "category": "网格",
       "description": "网格圆柱（MeshCylinder）",
-      "command": "MeshCylinder",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "MeshCylinder"
     },
     {
       "id": "a195",
@@ -2156,8 +1961,7 @@
       "name": "网格球体",
       "category": "网格",
       "description": "网格球体（MeshSphere）",
-      "command": "MeshSphere",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "MeshSphere"
     },
     {
       "id": "a196",
@@ -2167,8 +1971,7 @@
       "name": "网格圆环",
       "category": "网格",
       "description": "网格圆环（MeshTorus）",
-      "command": "MeshTorus",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "MeshTorus"
     },
     {
       "id": "a197",
@@ -2178,8 +1981,7 @@
       "name": "背景位图",
       "category": "视图",
       "description": "背景位图（BackgroundBitmap）",
-      "command": "BackgroundBitmap",
-      "cyberArcCategory": "ys-03"
+      "command": "BackgroundBitmap"
     },
     {
       "id": "a198",
@@ -2189,8 +1991,7 @@
       "name": "背景位图",
       "category": "视图",
       "description": "背景位图（BackgroundBitmap）",
-      "command": "BackgroundBitmap",
-      "cyberArcCategory": "ys-03"
+      "command": "BackgroundBitmap"
     },
     {
       "id": "a199",
@@ -2200,8 +2001,7 @@
       "name": "背景位图",
       "category": "视图",
       "description": "背景位图（BackgroundBitmap）",
-      "command": "BackgroundBitmap",
-      "cyberArcCategory": "ys-03"
+      "command": "BackgroundBitmap"
     },
     {
       "id": "a200",
@@ -2211,8 +2011,7 @@
       "name": "背景位图",
       "category": "视图",
       "description": "背景位图（BackgroundBitmap）",
-      "command": "BackgroundBitmap",
-      "cyberArcCategory": "ys-03"
+      "command": "BackgroundBitmap"
     },
     {
       "id": "a201",
@@ -2222,8 +2021,7 @@
       "name": "工作平面",
       "category": "视图",
       "description": "工作平面（CPlane）",
-      "command": "CPlane",
-      "cyberArcCategory": "ys-31"
+      "command": "CPlane"
     },
     {
       "id": "a202",
@@ -2233,8 +2031,7 @@
       "name": "周期化",
       "category": "编辑",
       "description": "周期化（MakePeriodic）",
-      "command": "MakePeriodic",
-      "cyberArcCategory": "ys-29"
+      "command": "MakePeriodic"
     },
     {
       "id": "a203",
@@ -2244,8 +2041,7 @@
       "name": "镜像",
       "category": "变换",
       "description": "镜像（Mirror）",
-      "command": "Mirror",
-      "cyberArcCategory": "ys-14"
+      "command": "Mirror"
     },
     {
       "id": "a204",
@@ -2255,8 +2051,7 @@
       "name": "SubD 平面",
       "category": "SubD",
       "description": "SubD 平面（SubDPlane）",
-      "command": "SubDPlane",
-      "cyberArcCategory": "ys-37"
+      "command": "SubDPlane"
     },
     {
       "id": "a205",
@@ -2266,8 +2061,7 @@
       "name": "SubD 方体",
       "category": "SubD",
       "description": "SubD 方体（SubDBox）",
-      "command": "SubDBox",
-      "cyberArcCategory": "ys-37"
+      "command": "SubDBox"
     },
     {
       "id": "a206",
@@ -2277,8 +2071,7 @@
       "name": "SubD 圆柱",
       "category": "SubD",
       "description": "SubD 圆柱（SubDCylinder）",
-      "command": "SubDCylinder",
-      "cyberArcCategory": "ys-37"
+      "command": "SubDCylinder"
     },
     {
       "id": "a207",
@@ -2288,8 +2081,7 @@
       "name": "SubD 球体",
       "category": "SubD",
       "description": "SubD 球体（SubDSphere）",
-      "command": "SubDSphere",
-      "cyberArcCategory": "ys-37"
+      "command": "SubDSphere"
     },
     {
       "id": "a208",
@@ -2299,8 +2091,7 @@
       "name": "SubD 圆环",
       "category": "SubD",
       "description": "SubD 圆环（SubDTorus）",
-      "command": "SubDTorus",
-      "cyberArcCategory": "ys-37"
+      "command": "SubDTorus"
     },
     {
       "id": "a209",
@@ -2310,8 +2101,7 @@
       "name": "多管连接",
       "category": "SubD",
       "description": "多管连接（MultiPipe）",
-      "command": "MultiPipe",
-      "cyberArcCategory": "ys-37"
+      "command": "MultiPipe"
     },
     {
       "id": "a210",
@@ -2321,8 +2111,7 @@
       "name": "插入点",
       "category": "SubD",
       "description": "插入点（InsertPoint）",
-      "command": "InsertPoint",
-      "cyberArcCategory": "ys-41"
+      "command": "InsertPoint"
     },
     {
       "id": "a211",
@@ -2332,8 +2121,7 @@
       "name": "插入边",
       "category": "SubD",
       "description": "插入边（InsertEdge）",
-      "command": "InsertEdge",
-      "cyberArcCategory": "ys-41"
+      "command": "InsertEdge"
     },
     {
       "id": "a212",
@@ -2343,8 +2131,7 @@
       "name": "锐边",
       "category": "SubD",
       "description": "锐边（Crease）",
-      "command": "Crease",
-      "cyberArcCategory": "ys-41"
+      "command": "Crease"
     },
     {
       "id": "a213",
@@ -2354,8 +2141,7 @@
       "name": "移除锐边",
       "category": "SubD",
       "description": "移除锐边（RemoveCrease）",
-      "command": "RemoveCrease",
-      "cyberArcCategory": "ys-41"
+      "command": "RemoveCrease"
     },
     {
       "id": "a214",
@@ -2365,8 +2151,7 @@
       "name": "滑动",
       "category": "SubD",
       "description": "滑动（Slide）",
-      "command": "Slide",
-      "cyberArcCategory": "ys-41"
+      "command": "Slide"
     },
     {
       "id": "a215",
@@ -2376,8 +2161,7 @@
       "name": "倒角",
       "category": "网格",
       "description": "倒角（Bevel）",
-      "command": "Bevel",
-      "cyberArcCategory": "ys-41"
+      "command": "Bevel"
     },
     {
       "id": "a216",
@@ -2387,8 +2171,7 @@
       "name": "桥接",
       "category": "未列入菜单",
       "description": "桥接（Bridge）",
-      "command": "Bridge",
-      "cyberArcCategory": "ys-41"
+      "command": "Bridge"
     },
     {
       "id": "a217",
@@ -2398,8 +2181,7 @@
       "name": "镜像对称",
       "category": "SubD",
       "description": "镜像对称（Reflect）",
-      "command": "Reflect",
-      "cyberArcCategory": "ys-39"
+      "command": "Reflect"
     },
     {
       "id": "a218",
@@ -2409,8 +2191,7 @@
       "name": "偏移 SubD",
       "category": "SubD",
       "description": "偏移 SubD（OffsetSubD）",
-      "command": "OffsetSubD",
-      "cyberArcCategory": "ys-41"
+      "command": "OffsetSubD"
     },
     {
       "id": "a219",
@@ -2420,8 +2201,7 @@
       "name": "缝合",
       "category": "网格",
       "description": "缝合（Stitch）",
-      "command": "Stitch",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Stitch"
     },
     {
       "id": "a220",
@@ -2431,8 +2211,7 @@
       "name": "四边形重构",
       "category": "SubD",
       "description": "四边形重构（QuadRemesh）",
-      "command": "QuadRemesh",
-      "cyberArcCategory": "ys-38"
+      "command": "QuadRemesh"
     },
     {
       "id": "a221",
@@ -2442,8 +2221,7 @@
       "name": "顶点过滤",
       "category": "未列入菜单",
       "description": "顶点过滤（SelectionFilterVertices）",
-      "command": "SelectionFilterVertices",
-      "cyberArcCategory": "ys-36"
+      "command": "SelectionFilterVertices"
     },
     {
       "id": "a222",
@@ -2453,8 +2231,7 @@
       "name": "边缘过滤",
       "category": "未列入菜单",
       "description": "边缘过滤（SelectionFilterEdges）",
-      "command": "SelectionFilterEdges",
-      "cyberArcCategory": "ys-36"
+      "command": "SelectionFilterEdges"
     },
     {
       "id": "a223",
@@ -2464,8 +2241,7 @@
       "name": "面过滤",
       "category": "未列入菜单",
       "description": "面过滤（SelectionFilterFaces）",
-      "command": "SelectionFilterFaces",
-      "cyberArcCategory": "ys-36"
+      "command": "SelectionFilterFaces"
     },
     {
       "id": "a224",
@@ -2475,8 +2251,7 @@
       "name": "关闭过滤",
       "category": "未列入菜单",
       "description": "关闭过滤（SelectionFilterNone）",
-      "command": "SelectionFilterNone",
-      "cyberArcCategory": "ys-36"
+      "command": "SelectionFilterNone"
     },
     {
       "id": "a225",
@@ -2486,8 +2261,7 @@
       "name": "切换 SubD 子对象",
       "category": "未列入菜单",
       "description": "切换 SubD 子对象（SubDFaceEdgeVertexToggle）",
-      "command": "SubDFaceEdgeVertexToggle",
-      "cyberArcCategory": "ys-36"
+      "command": "SubDFaceEdgeVertexToggle"
     },
     {
       "id": "a226",
@@ -2497,8 +2271,7 @@
       "name": "背景位图",
       "category": "视图",
       "description": "背景位图（BackgroundBitmap）",
-      "command": "BackgroundBitmap",
-      "cyberArcCategory": "ys-03"
+      "command": "BackgroundBitmap"
     },
     {
       "id": "a227",
@@ -2508,8 +2281,7 @@
       "name": "背景位图",
       "category": "视图",
       "description": "背景位图（BackgroundBitmap）",
-      "command": "BackgroundBitmap",
-      "cyberArcCategory": "ys-03"
+      "command": "BackgroundBitmap"
     },
     {
       "id": "a228",
@@ -2519,8 +2291,7 @@
       "name": "插件管理器",
       "category": "工具",
       "description": "插件管理器（PackageManager）",
-      "command": "PackageManager",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "PackageManager"
     },
     {
       "id": "a229",
@@ -2530,8 +2301,7 @@
       "name": "命名视图",
       "category": "视图",
       "description": "命名视图（NamedView）",
-      "command": "NamedView",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "NamedView"
     },
     {
       "id": "a230",
@@ -2541,8 +2311,7 @@
       "name": "命名视图",
       "category": "视图",
       "description": "命名视图（NamedView）",
-      "command": "NamedView",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "NamedView"
     },
     {
       "id": "a231",
@@ -2552,8 +2321,7 @@
       "name": "延续曲线",
       "category": "曲线",
       "description": "延续曲线（ContinueCurve）",
-      "command": "ContinueCurve",
-      "cyberArcCategory": "ys-13"
+      "command": "ContinueCurve"
     },
     {
       "id": "a232",
@@ -2563,8 +2331,7 @@
       "name": "缩放位置",
       "category": "未列入菜单",
       "description": "缩放位置（ScalePositions）",
-      "command": "ScalePositions",
-      "cyberArcCategory": "ys-15"
+      "command": "ScalePositions"
     },
     {
       "id": "a233",
@@ -2574,8 +2341,7 @@
       "name": "修复文件",
       "category": "工具",
       "description": "修复文件（Rescue3dmFile）",
-      "command": "Rescue3dmFile",
-      "cyberArcCategory": "ys-34"
+      "command": "Rescue3dmFile"
     },
     {
       "id": "a234",
@@ -2585,8 +2351,7 @@
       "name": "锁定视口",
       "category": "视图",
       "description": "锁定视口（LockViewport）",
-      "command": "LockViewport",
-      "cyberArcCategory": "ys-07"
+      "command": "LockViewport"
     },
     {
       "id": "a235",
@@ -2596,8 +2361,7 @@
       "name": "软变换",
       "category": "未列入菜单",
       "description": "软变换（SoftTransform）",
-      "command": "SoftTransform",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "SoftTransform"
     },
     {
       "id": "a236",
@@ -2607,8 +2371,7 @@
       "name": "软变换",
       "category": "未列入菜单",
       "description": "软变换（SoftTransform）",
-      "command": "SoftTransform",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "SoftTransform"
     },
     {
       "id": "a237",
@@ -2618,8 +2381,7 @@
       "name": "命名选择",
       "category": "未列入菜单",
       "description": "命名选择（NamedSelections）",
-      "command": "NamedSelections",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "NamedSelections"
     },
     {
       "id": "a238",
@@ -2629,8 +2391,7 @@
       "name": "三维面",
       "category": "网格",
       "description": "三维面（3DFace）",
-      "command": "3DFace",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "3DFace"
     },
     {
       "id": "a239",
@@ -2640,8 +2401,7 @@
       "name": "对齐",
       "category": "变换",
       "description": "对齐（Align）",
-      "command": "Align",
-      "cyberArcCategory": "ys-30"
+      "command": "Align"
     },
     {
       "id": "a240",
@@ -2651,8 +2411,7 @@
       "name": "对齐",
       "category": "变换",
       "description": "对齐（Align）",
-      "command": "Align",
-      "cyberArcCategory": "ys-30"
+      "command": "Align"
     },
     {
       "id": "a241",
@@ -2662,8 +2421,7 @@
       "name": "对齐",
       "category": "变换",
       "description": "对齐（Align）",
-      "command": "Align",
-      "cyberArcCategory": "ys-30"
+      "command": "Align"
     },
     {
       "id": "a242",
@@ -2673,8 +2431,7 @@
       "name": "对齐",
       "category": "变换",
       "description": "对齐（Align）",
-      "command": "Align",
-      "cyberArcCategory": "ys-30"
+      "command": "Align"
     },
     {
       "id": "a243",
@@ -2684,8 +2441,7 @@
       "name": "对齐",
       "category": "变换",
       "description": "对齐（Align）",
-      "command": "Align",
-      "cyberArcCategory": "ys-30"
+      "command": "Align"
     },
     {
       "id": "a244",
@@ -2695,8 +2451,7 @@
       "name": "NoEcho",
       "category": "未列入菜单",
       "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
-      "command": "NoEcho",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "NoEcho"
     },
     {
       "id": "a245",
@@ -2706,8 +2461,7 @@
       "name": "NoEcho",
       "category": "未列入菜单",
       "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
-      "command": "NoEcho",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "NoEcho"
     },
     {
       "id": "a246",
@@ -2717,8 +2471,7 @@
       "name": "显示端点",
       "category": "分析",
       "description": "显示端点（ShowEnds）",
-      "command": "ShowEnds",
-      "cyberArcCategory": "ys-17"
+      "command": "ShowEnds"
     },
     {
       "id": "a247",
@@ -2728,8 +2481,7 @@
       "name": "导入文件",
       "category": "文件",
       "description": "导入文件（Import）",
-      "command": "import",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "import"
     },
     {
       "id": "a248",
@@ -2739,8 +2491,7 @@
       "name": "炸开块",
       "category": "编辑",
       "description": "炸开块（ExplodeBlock）",
-      "command": "ExplodeBlock",
-      "cyberArcCategory": "ys-18"
+      "command": "ExplodeBlock"
     },
     {
       "id": "a249",
@@ -2750,8 +2501,7 @@
       "name": "KeyShot 渲染",
       "category": "插件",
       "description": "KeyShot 渲染（KeyShotRender）",
-      "command": "KeyShotRender",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "KeyShotRender"
     },
     {
       "id": "a250",
@@ -2761,8 +2511,7 @@
       "name": "KeyShot 更新",
       "category": "插件",
       "description": "KeyShot 更新（KeyShotUpdate）",
-      "command": "KeyShotUpdate",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "KeyShotUpdate"
     },
     {
       "id": "a251",
@@ -2772,8 +2521,7 @@
       "name": "SubD 双轨扫掠",
       "category": "SubD",
       "description": "SubD 双轨扫掠（SubDSweep2）",
-      "command": "SubDSweep2",
-      "cyberArcCategory": "ys-38"
+      "command": "SubDSweep2"
     },
     {
       "id": "a252",
@@ -2783,8 +2531,7 @@
       "name": "SubD 单轨扫掠",
       "category": "SubD",
       "description": "SubD 单轨扫掠（SubDSweep1）",
-      "command": "SubDSweep1",
-      "cyberArcCategory": "ys-38"
+      "command": "SubDSweep1"
     },
     {
       "id": "a253",
@@ -2794,8 +2541,7 @@
       "name": "SubD 放样",
       "category": "SubD",
       "description": "SubD 放样（SubDLoft）",
-      "command": "SubDLoft",
-      "cyberArcCategory": "ys-38"
+      "command": "SubDLoft"
     },
     {
       "id": "a254",
@@ -2805,8 +2551,7 @@
       "name": "SubD 友好曲线",
       "category": "曲线",
       "description": "SubD 友好曲线（MakeSubDFriendly）",
-      "command": "MakeSubDFriendly",
-      "cyberArcCategory": "ys-38"
+      "command": "MakeSubDFriendly"
     },
     {
       "id": "a255",
@@ -2816,8 +2561,7 @@
       "name": "对齐顶点",
       "category": "网格",
       "description": "对齐顶点（AlignVertices）",
-      "command": "AlignVertices",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "AlignVertices"
     },
     {
       "id": "a256",
@@ -2827,8 +2571,7 @@
       "name": "定义块",
       "category": "编辑",
       "description": "定义块（Block）",
-      "command": "Block",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Block"
     },
     {
       "id": "a257",
@@ -2838,8 +2581,7 @@
       "name": "命令提示",
       "category": "未列入菜单",
       "description": "命令提示（CommandPrompt）",
-      "command": "CommandPrompt",
-      "cyberArcCategory": "ys-34"
+      "command": "CommandPrompt"
     },
     {
       "id": "a258",
@@ -2849,8 +2591,7 @@
       "name": "填充",
       "category": "SubD",
       "description": "填充（Fill）",
-      "command": "Fill",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Fill"
     },
     {
       "id": "a259",
@@ -2860,8 +2601,7 @@
       "name": "背景位图",
       "category": "视图",
       "description": "背景位图（BackgroundBitmap）",
-      "command": "BackgroundBitmap",
-      "cyberArcCategory": "ys-03"
+      "command": "BackgroundBitmap"
     },
     {
       "id": "a260",
@@ -2871,8 +2611,7 @@
       "name": "视口显示模式",
       "category": "未列入菜单",
       "description": "视口显示模式（SetDisplayMode）",
-      "command": "SetDisplayMode",
-      "cyberArcCategory": "ys-01"
+      "command": "SetDisplayMode"
     },
     {
       "id": "a261",
@@ -2882,8 +2621,7 @@
       "name": "曲线长度标注",
       "category": "制图",
       "description": "曲线长度标注（DimCurveLength）",
-      "command": "DimCurveLength",
-      "cyberArcCategory": "ys-08"
+      "command": "DimCurveLength"
     },
     {
       "id": "a262",
@@ -2893,8 +2631,7 @@
       "name": "文字",
       "category": "制图",
       "description": "文字（Text）",
-      "command": "Text",
-      "cyberArcCategory": "ys-34"
+      "command": "Text"
     },
     {
       "id": "a263",
@@ -2904,8 +2641,7 @@
       "name": "NoEcho",
       "category": "未列入菜单",
       "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
-      "command": "NoEcho",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "NoEcho"
     },
     {
       "id": "a264",
@@ -2915,8 +2651,7 @@
       "name": "NoEcho",
       "category": "未列入菜单",
       "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
-      "command": "NoEcho",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "NoEcho"
     },
     {
       "id": "a265",
@@ -2926,8 +2661,7 @@
       "name": "NoEcho",
       "category": "未列入菜单",
       "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
-      "command": "NoEcho",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "NoEcho"
     },
     {
       "id": "a266",
@@ -2937,8 +2671,7 @@
       "name": "应用曲线",
       "category": "曲线",
       "description": "应用曲线（ApplyCrv）",
-      "command": "ApplyCrv",
-      "cyberArcCategory": "ys-32"
+      "command": "ApplyCrv"
     },
     {
       "id": "a267",
@@ -2948,8 +2681,7 @@
       "name": "对象信息",
       "category": "未列入菜单",
       "description": "对象信息（What）",
-      "command": "What",
-      "cyberArcCategory": "ys-17"
+      "command": "What"
     },
     {
       "id": "a268",
@@ -2959,8 +2691,7 @@
       "name": "操作轴对齐",
       "category": "未列入菜单",
       "description": "操作轴对齐（GumballAlignment）",
-      "command": "GumballAlignment",
-      "cyberArcCategory": "ys-04"
+      "command": "GumballAlignment"
     },
     {
       "id": "a269",
@@ -2970,8 +2701,7 @@
       "name": "操作轴对齐",
       "category": "未列入菜单",
       "description": "操作轴对齐（GumballAlignment）",
-      "command": "GumballAlignment",
-      "cyberArcCategory": "ys-04"
+      "command": "GumballAlignment"
     },
     {
       "id": "a270",
@@ -2981,8 +2711,7 @@
       "name": "操作轴对齐",
       "category": "未列入菜单",
       "description": "操作轴对齐（GumballAlignment）",
-      "command": "GumballAlignment",
-      "cyberArcCategory": "ys-04"
+      "command": "GumballAlignment"
     },
     {
       "id": "a271",
@@ -2992,8 +2721,7 @@
       "name": "重定位操作轴",
       "category": "未列入菜单",
       "description": "重定位操作轴（GumballRelocate）",
-      "command": "GumballRelocate",
-      "cyberArcCategory": "ys-04"
+      "command": "GumballRelocate"
     },
     {
       "id": "a272",
@@ -3003,8 +2731,7 @@
       "name": "选择多重曲面",
       "category": "编辑",
       "description": "选择多重曲面（SelPolySrf）",
-      "command": "SelPolySrf",
-      "cyberArcCategory": "ys-06"
+      "command": "SelPolySrf"
     },
     {
       "id": "a273",
@@ -3014,8 +2741,7 @@
       "name": "RadiateFind",
       "category": "SubD",
       "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
-      "command": "RadiateFind",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "RadiateFind"
     },
     {
       "id": "a274",
@@ -3025,8 +2751,7 @@
       "name": "移除对称",
       "category": "SubD",
       "description": "移除对称（RemoveSymmetry）",
-      "command": "RemoveSymmetry",
-      "cyberArcCategory": "ys-39"
+      "command": "RemoveSymmetry"
     },
     {
       "id": "a275",
@@ -3036,8 +2761,7 @@
       "name": "交线",
       "category": "曲线",
       "description": "交线（Intersect）",
-      "command": "Intersect",
-      "cyberArcCategory": "ys-27"
+      "command": "Intersect"
     },
     {
       "id": "a276",
@@ -3047,8 +2771,7 @@
       "name": "圆",
       "category": "曲线",
       "description": "圆（Circle）",
-      "command": "Circle",
-      "cyberArcCategory": "ys-12"
+      "command": "Circle"
     },
     {
       "id": "a277",
@@ -3058,8 +2781,7 @@
       "name": "工作平面",
       "category": "视图",
       "description": "工作平面（CPlane）",
-      "command": "CPlane",
-      "cyberArcCategory": "ys-31"
+      "command": "CPlane"
     },
     {
       "id": "a278",
@@ -3069,8 +2791,7 @@
       "name": "分布",
       "category": "未列入菜单",
       "description": "分布（Distribute）",
-      "command": "Distribute",
-      "cyberArcCategory": "ys-30"
+      "command": "Distribute"
     },
     {
       "id": "a279",
@@ -3080,8 +2801,7 @@
       "name": "旋转曲面",
       "category": "曲面",
       "description": "旋转曲面（Revolve）",
-      "command": "Revolve",
-      "cyberArcCategory": "ys-20"
+      "command": "Revolve"
     },
     {
       "id": "a280",
@@ -3091,8 +2811,7 @@
       "name": "剪切平面",
       "category": "视图",
       "description": "剪切平面（ClippingPlane）",
-      "command": "ClippingPlane",
-      "cyberArcCategory": "ys-34"
+      "command": "ClippingPlane"
     },
     {
       "id": "a281",
@@ -3102,8 +2821,7 @@
       "name": "深度显示",
       "category": "未列入菜单",
       "description": "深度显示（ShowZBuffer）",
-      "command": "ShowZBuffer",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "ShowZBuffer"
     },
     {
       "id": "a282",
@@ -3113,8 +2831,7 @@
       "name": "清理历史",
       "category": "未列入菜单",
       "description": "清理历史（HistoryPurge）",
-      "command": "HistoryPurge",
-      "cyberArcCategory": "ys-04"
+      "command": "HistoryPurge"
     },
     {
       "id": "a283",
@@ -3124,8 +2841,7 @@
       "name": "细分",
       "category": "自定义与待补充",
       "description": "细分（Subdivide）",
-      "command": "Subdivide",
-      "cyberArcCategory": "ys-38"
+      "command": "Subdivide"
     },
     {
       "id": "a284",
@@ -3135,8 +2851,7 @@
       "name": "转换为 NURBS",
       "category": "未列入菜单",
       "description": "转换为 NURBS（ToNurbs）",
-      "command": "ToNurbs",
-      "cyberArcCategory": "ys-35"
+      "command": "ToNurbs"
     },
     {
       "id": "a285",
@@ -3146,8 +2861,7 @@
       "name": "选择网格",
       "category": "编辑",
       "description": "选择网格（SelMesh）",
-      "command": "SelMesh",
-      "cyberArcCategory": "ys-06"
+      "command": "SelMesh"
     },
     {
       "id": "a286",
@@ -3157,8 +2871,7 @@
       "name": "选择 SubD",
       "category": "编辑",
       "description": "选择 SubD（SelSubD）",
-      "command": "SelSubD",
-      "cyberArcCategory": "ys-06"
+      "command": "SelSubD"
     },
     {
       "id": "a287",
@@ -3168,8 +2881,7 @@
       "name": "扩展 SubD 边缘",
       "category": "SubD",
       "description": "扩展 SubD 边缘（SubdExpandEdges）",
-      "command": "SubdExpandEdges",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "SubdExpandEdges"
     },
     {
       "id": "a288",
@@ -3179,8 +2891,7 @@
       "name": "沿锐边分割",
       "category": "曲面",
       "description": "沿锐边分割（DivideAlongCreases）",
-      "command": "DivideAlongCreases",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "DivideAlongCreases"
     },
     {
       "id": "a289",
@@ -3190,8 +2901,7 @@
       "name": "显示渲染网格",
       "category": "未列入菜单",
       "description": "显示渲染网格（ShowRenderMesh）",
-      "command": "ShowRenderMesh",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "ShowRenderMesh"
     },
     {
       "id": "a290",
@@ -3201,8 +2911,7 @@
       "name": "隐藏渲染网格",
       "category": "未列入菜单",
       "description": "隐藏渲染网格（HideRenderMesh）",
-      "command": "HideRenderMesh",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "HideRenderMesh"
     },
     {
       "id": "a291",
@@ -3212,8 +2921,7 @@
       "name": "提取渲染网格",
       "category": "未列入菜单",
       "description": "提取渲染网格（ExtractRenderMesh）",
-      "command": "ExtractRenderMesh",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "ExtractRenderMesh"
     },
     {
       "id": "a292",
@@ -3223,8 +2931,7 @@
       "name": "高度场",
       "category": "曲面",
       "description": "高度场（Heightfield）",
-      "command": "Heightfield",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Heightfield"
     },
     {
       "id": "a293",
@@ -3234,8 +2941,7 @@
       "name": "按面组着色",
       "category": "SubD",
       "description": "按面组着色（SetPerFaceColorByFacePack）",
-      "command": "SetPerFaceColorByFacePack",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "SetPerFaceColorByFacePack"
     },
     {
       "id": "a294",
@@ -3245,8 +2951,7 @@
       "name": "移除面颜色",
       "category": "编辑",
       "description": "移除面颜色（RemovePerFaceColors）",
-      "command": "RemovePerFaceColors",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "RemovePerFaceColors"
     },
     {
       "id": "a295",
@@ -3256,8 +2961,7 @@
       "name": "XNurbs 曲面",
       "category": "插件",
       "description": "XNurbs 曲面（Xnurbs）",
-      "command": "Xnurbs",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Xnurbs"
     },
     {
       "id": "a296",
@@ -3267,8 +2971,7 @@
       "name": "内嵌",
       "category": "未列入菜单",
       "description": "内嵌（Inset）",
-      "command": "Inset",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Inset"
     },
     {
       "id": "a297",
@@ -3278,8 +2981,7 @@
       "name": "导入文件",
       "category": "文件",
       "description": "导入文件（Import）",
-      "command": "import",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "import"
     },
     {
       "id": "a298",
@@ -3289,8 +2991,7 @@
       "name": "NoEcho",
       "category": "未列入菜单",
       "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
-      "command": "NoEcho",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "NoEcho"
     },
     {
       "id": "a299",
@@ -3300,8 +3001,7 @@
       "name": "NoEcho",
       "category": "未列入菜单",
       "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
-      "command": "NoEcho",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "NoEcho"
     },
     {
       "id": "a300",
@@ -3311,8 +3011,7 @@
       "name": "NoEcho",
       "category": "未列入菜单",
       "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
-      "command": "NoEcho",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "NoEcho"
     },
     {
       "id": "a301",
@@ -3322,8 +3021,7 @@
       "name": "NoEcho",
       "category": "未列入菜单",
       "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
-      "command": "NoEcho",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "NoEcho"
     },
     {
       "id": "a302",
@@ -3333,8 +3031,7 @@
       "name": "网格化",
       "category": "网格",
       "description": "网格化（Mesh）",
-      "command": "Mesh",
-      "cyberArcCategory": "ys-17"
+      "command": "Mesh"
     },
     {
       "id": "a303",
@@ -3344,8 +3041,7 @@
       "name": "展开",
       "category": "未列入菜单",
       "description": "展开（Squish）",
-      "command": "Squish",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Squish"
     },
     {
       "id": "a304",
@@ -3355,8 +3051,7 @@
       "name": "导入文件",
       "category": "文件",
       "description": "导入文件（Import）",
-      "command": "import",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "import"
     },
     {
       "id": "a305",
@@ -3366,8 +3061,7 @@
       "name": "导入文件",
       "category": "文件",
       "description": "导入文件（Import）",
-      "command": "import",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "import"
     },
     {
       "id": "a306",
@@ -3377,8 +3071,7 @@
       "name": "复制网格边缘",
       "category": "曲线",
       "description": "复制网格边缘（DupMeshEdge）",
-      "command": "DupMeshEdge",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "DupMeshEdge"
     },
     {
       "id": "a307",
@@ -3388,8 +3081,7 @@
       "name": "分离不相连网格",
       "category": "网格",
       "description": "分离不相连网格（SplitDisjointMesh）",
-      "command": "SplitDisjointMesh",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "SplitDisjointMesh"
     },
     {
       "id": "a308",
@@ -3399,8 +3091,7 @@
       "name": "容器",
       "category": "未列入菜单",
       "description": "容器（Containers）",
-      "command": "Containers",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Containers"
     },
     {
       "id": "a309",
@@ -3410,8 +3101,7 @@
       "name": "体积标注",
       "category": "制图",
       "description": "体积标注（DimVolume）",
-      "command": "DimVolume",
-      "cyberArcCategory": "ys-08"
+      "command": "DimVolume"
     },
     {
       "id": "a310",
@@ -3421,8 +3111,7 @@
       "name": "推拉",
       "category": "自定义与待补充",
       "description": "推拉（PushPull）",
-      "command": "PushPull",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "PushPull"
     },
     {
       "id": "a311",
@@ -3432,8 +3121,7 @@
       "name": "分割并重拟合曲面",
       "category": "未列入菜单",
       "description": "分割并重拟合曲面（SplitRefitSurface）",
-      "command": "SplitRefitSurface",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "SplitRefitSurface"
     },
     {
       "id": "a312",
@@ -3443,19 +3131,7 @@
       "name": "SubD 锐边",
       "category": "SubD",
       "description": "SubD 锐边（SubDCrease）",
-      "command": "SubDCrease",
-      "cyberArcCategory": "ys-41"
-    },
-    {
-      "id": "a313",
-      "alias": "ES",
-      "macro": "EnscapeStartCommand",
-      "separator": " ",
-      "name": "启动 Enscape",
-      "category": "插件",
-      "description": "启动 Enscape（EnscapeStartCommand）",
-      "command": "EnscapeStartCommand",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "SubDCrease"
     },
     {
       "id": "a314",
@@ -3465,8 +3141,7 @@
       "name": "包裹网格",
       "category": "网格",
       "description": "包裹网格（ShrinkWrap）",
-      "command": "ShrinkWrap",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "ShrinkWrap"
     },
     {
       "id": "a315",
@@ -3476,8 +3151,7 @@
       "name": "填充图案",
       "category": "制图",
       "description": "填充图案（Hatch）",
-      "command": "Hatch",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Hatch"
     },
     {
       "id": "a316",
@@ -3487,8 +3161,7 @@
       "name": "自动对齐工作平面",
       "category": "未列入菜单",
       "description": "自动对齐工作平面（AutoAlignCPlane）",
-      "command": "AutoAlignCPlane",
-      "cyberArcCategory": "ys-04"
+      "command": "AutoAlignCPlane"
     },
     {
       "id": "a317",
@@ -3498,8 +3171,7 @@
       "name": "延伸修剪曲面",
       "category": "自定义与待补充",
       "description": "延伸修剪曲面（ExtendTrimmedSrf）",
-      "command": "ExtendTrimmedSrf",
-      "cyberArcCategory": "ys-26"
+      "command": "ExtendTrimmedSrf"
     },
     {
       "id": "a318",
@@ -3509,8 +3181,7 @@
       "name": "RhinoHair",
       "category": "插件",
       "description": "RhinoHair（RhinoHair）",
-      "command": "RhinoHair",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "RhinoHair"
     },
     {
       "id": "a319",
@@ -3520,8 +3191,7 @@
       "name": "直线",
       "category": "曲线",
       "description": "直线（Line）",
-      "command": "Line",
-      "cyberArcCategory": "ys-11"
+      "command": "Line"
     },
     {
       "id": "a320",
@@ -3531,8 +3201,7 @@
       "name": "提取控制多边形",
       "category": "网格",
       "description": "提取控制多边形（ExtractControlPolygon）",
-      "command": "ExtractControlPolygon",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "ExtractControlPolygon"
     },
     {
       "id": "a321",
@@ -3542,8 +3211,7 @@
       "name": "工作平面",
       "category": "视图",
       "description": "工作平面（CPlane）",
-      "command": "CPlane",
-      "cyberArcCategory": "ys-31"
+      "command": "CPlane"
     },
     {
       "id": "a322",
@@ -3553,8 +3221,7 @@
       "name": "选择过滤器",
       "category": "编辑",
       "description": "选择过滤器（SelectionFilter）",
-      "command": "SelectionFilter",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "SelectionFilter"
     },
     {
       "id": "a323",
@@ -3564,8 +3231,7 @@
       "name": "镜像对称",
       "category": "SubD",
       "description": "镜像对称（Reflect）",
-      "command": "Reflect",
-      "cyberArcCategory": "ys-39"
+      "command": "Reflect"
     },
     {
       "id": "a324",
@@ -3575,8 +3241,7 @@
       "name": "四边形重构",
       "category": "SubD",
       "description": "四边形重构（QuadRemesh）",
-      "command": "QuadRemesh",
-      "cyberArcCategory": "ys-38"
+      "command": "QuadRemesh"
     },
     {
       "id": "a325",
@@ -3586,8 +3251,7 @@
       "name": "长方体",
       "category": "实体",
       "description": "长方体（Box）",
-      "command": "Box",
-      "cyberArcCategory": "ys-12"
+      "command": "Box"
     },
     {
       "id": "a326",
@@ -3597,8 +3261,7 @@
       "name": "圆柱",
       "category": "实体",
       "description": "圆柱（Cylinder）",
-      "command": "Cylinder",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Cylinder"
     },
     {
       "id": "a327",
@@ -3608,8 +3271,7 @@
       "name": "背景位图",
       "category": "视图",
       "description": "背景位图（BackgroundBitmap）",
-      "command": "BackgroundBitmap",
-      "cyberArcCategory": "ys-03"
+      "command": "BackgroundBitmap"
     },
     {
       "id": "a328",
@@ -3619,8 +3281,7 @@
       "name": "剪切平面",
       "category": "视图",
       "description": "剪切平面（ClippingPlane）",
-      "command": "ClippingPlane",
-      "cyberArcCategory": "ys-34"
+      "command": "ClippingPlane"
     },
     {
       "id": "a329",
@@ -3630,8 +3291,7 @@
       "name": "直线",
       "category": "曲线",
       "description": "直线（Line）",
-      "command": "Line",
-      "cyberArcCategory": "ys-11"
+      "command": "Line"
     },
     {
       "id": "a330",
@@ -3641,8 +3301,7 @@
       "name": "选择 SubD",
       "category": "编辑",
       "description": "选择 SubD（SelSubD）",
-      "command": "SelSubD",
-      "cyberArcCategory": "ys-06"
+      "command": "SelSubD"
     },
     {
       "id": "a331",
@@ -3652,8 +3311,7 @@
       "name": "X",
       "category": "自定义与待补充",
       "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
-      "command": "X",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "X"
     },
     {
       "id": "a332",
@@ -3663,8 +3321,7 @@
       "name": "圆",
       "category": "曲线",
       "description": "圆（Circle）",
-      "command": "circle",
-      "cyberArcCategory": "ys-12"
+      "command": "circle"
     },
     {
       "id": "a333",
@@ -3674,8 +3331,7 @@
       "name": "盒状贴图",
       "category": "未列入菜单",
       "description": "盒状贴图（ApplyBoxMapping）",
-      "command": "ApplyBoxMapping",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "ApplyBoxMapping"
     },
     {
       "id": "a334",
@@ -3685,8 +3341,7 @@
       "name": "匹配贴图",
       "category": "未列入菜单",
       "description": "匹配贴图（MatchMapping）",
-      "command": "MatchMapping",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "MatchMapping"
     },
     {
       "id": "a335",
@@ -3696,8 +3351,7 @@
       "name": "选择网格",
       "category": "编辑",
       "description": "选择网格（SelMesh）",
-      "command": "SelMesh",
-      "cyberArcCategory": "ys-06"
+      "command": "SelMesh"
     },
     {
       "id": "a336",
@@ -3707,8 +3361,7 @@
       "name": "选择块实例",
       "category": "编辑",
       "description": "选择块实例（SelBlockInstance）",
-      "command": "SelBlockInstance",
-      "cyberArcCategory": "ys-06"
+      "command": "SelBlockInstance"
     },
     {
       "id": "a337",
@@ -3718,8 +3371,7 @@
       "name": "匹配属性",
       "category": "未列入菜单",
       "description": "匹配属性（MatchProperties）",
-      "command": "MatchProperties",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "MatchProperties"
     },
     {
       "id": "a338",
@@ -3729,8 +3381,7 @@
       "name": "清理",
       "category": "工具",
       "description": "清理（Purge）",
-      "command": "Purge",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Purge"
     },
     {
       "id": "a339",
@@ -3740,8 +3391,7 @@
       "name": "视口属性",
       "category": "视图",
       "description": "视口属性（ViewportProperties）",
-      "command": "ViewportProperties",
-      "cyberArcCategory": "ys-02"
+      "command": "ViewportProperties"
     },
     {
       "id": "a340",
@@ -3751,8 +3401,7 @@
       "name": "工作平面",
       "category": "视图",
       "description": "工作平面（CPlane）",
-      "command": "CPlane",
-      "cyberArcCategory": "ys-31"
+      "command": "CPlane"
     },
     {
       "id": "a341",
@@ -3762,8 +3411,7 @@
       "name": "工作平面",
       "category": "视图",
       "description": "工作平面（CPlane）",
-      "command": "CPlane",
-      "cyberArcCategory": "ys-31"
+      "command": "CPlane"
     },
     {
       "id": "a342",
@@ -3773,8 +3421,7 @@
       "name": "网格方体",
       "category": "网格",
       "description": "网格方体（MeshBox）",
-      "command": "MeshBox",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "MeshBox"
     },
     {
       "id": "a343",
@@ -3784,8 +3431,7 @@
       "name": "设置点坐标",
       "category": "变换",
       "description": "设置点坐标（SetPt）",
-      "command": "SetPt",
-      "cyberArcCategory": "ys-30"
+      "command": "SetPt"
     },
     {
       "id": "a344",
@@ -3795,8 +3441,7 @@
       "name": "设置点坐标",
       "category": "变换",
       "description": "设置点坐标（SetPt）",
-      "command": "SetPt",
-      "cyberArcCategory": "ys-30"
+      "command": "SetPt"
     },
     {
       "id": "a345",
@@ -3806,8 +3451,7 @@
       "name": "设置点坐标",
       "category": "变换",
       "description": "设置点坐标（SetPt）",
-      "command": "SetPt",
-      "cyberArcCategory": "ys-30"
+      "command": "SetPt"
     },
     {
       "id": "a346",
@@ -3817,8 +3461,7 @@
       "name": "匹配图层",
       "category": "编辑",
       "description": "匹配图层（MatchLayer）",
-      "command": "MatchLayer",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "MatchLayer"
     },
     {
       "id": "a347",
@@ -3828,8 +3471,7 @@
       "name": "选择",
       "category": "未列入菜单",
       "description": "选择（Select）",
-      "command": "Select",
-      "cyberArcCategory": "ys-06"
+      "command": "Select"
     },
     {
       "id": "a348",
@@ -3839,8 +3481,7 @@
       "name": "闭合曲线",
       "category": "曲线",
       "description": "闭合曲线（CloseCrv）",
-      "command": "CloseCrv",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "CloseCrv"
     },
     {
       "id": "a349",
@@ -3850,8 +3491,7 @@
       "name": "套索选择",
       "category": "编辑",
       "description": "套索选择（Lasso）",
-      "command": "lasso",
-      "cyberArcCategory": "ys-06"
+      "command": "lasso"
     },
     {
       "id": "a350",
@@ -3861,41 +3501,7 @@
       "name": "贴图控件",
       "category": "未列入菜单",
       "description": "贴图控件（MappingWidget）",
-      "command": "MappingWidget",
-      "cyberArcCategory": "ys-unmatched"
-    },
-    {
-      "id": "a351",
-      "alias": "E3",
-      "macro": "EnscapeEnableOrDisableCameraSyncCommand",
-      "separator": " ",
-      "name": "Enscape 相机同步",
-      "category": "插件",
-      "description": "Enscape 相机同步（EnscapeEnableOrDisableCameraSyncCommand）",
-      "command": "EnscapeEnableOrDisableCameraSyncCommand",
-      "cyberArcCategory": "ys-unmatched"
-    },
-    {
-      "id": "a352",
-      "alias": "E1",
-      "macro": "EnscapeOpenMaterialEditorCommand",
-      "separator": " ",
-      "name": "Enscape 材质",
-      "category": "插件",
-      "description": "Enscape 材质（EnscapeOpenMaterialEditorCommand）",
-      "command": "EnscapeOpenMaterialEditorCommand",
-      "cyberArcCategory": "ys-unmatched"
-    },
-    {
-      "id": "a353",
-      "alias": "E2",
-      "macro": "EnscapeOpenAssetLibraryBrowserCommand",
-      "separator": " ",
-      "name": "Enscape 资源库",
-      "category": "插件",
-      "description": "Enscape 资源库（EnscapeOpenAssetLibraryBrowserCommand）",
-      "command": "EnscapeOpenAssetLibraryBrowserCommand",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "MappingWidget"
     },
     {
       "id": "a354",
@@ -3905,8 +3511,7 @@
       "name": "太阳",
       "category": "渲染",
       "description": "太阳（Sun）",
-      "command": "Sun",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Sun"
     },
     {
       "id": "a355",
@@ -3916,8 +3521,7 @@
       "name": "视口属性",
       "category": "视图",
       "description": "视口属性（ViewportProperties）",
-      "command": "ViewportProperties",
-      "cyberArcCategory": "ys-02"
+      "command": "ViewportProperties"
     },
     {
       "id": "a356",
@@ -3927,8 +3531,7 @@
       "name": "透视角度",
       "category": "未列入菜单",
       "description": "透视角度（PerspectiveAngle）",
-      "command": "PerspectiveAngle",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "PerspectiveAngle"
     },
     {
       "id": "a357",
@@ -3938,8 +3541,7 @@
       "name": "滑动",
       "category": "SubD",
       "description": "滑动（Slide）",
-      "command": "Slide",
-      "cyberArcCategory": "ys-41"
+      "command": "Slide"
     },
     {
       "id": "a358",
@@ -3949,8 +3551,7 @@
       "name": "轮廓线",
       "category": "曲线",
       "description": "轮廓线（Silhouette）",
-      "command": "Silhouette",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Silhouette"
     },
     {
       "id": "a359",
@@ -3960,8 +3561,7 @@
       "name": "面积",
       "category": "分析",
       "description": "面积（Area）",
-      "command": "Area",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Area"
     },
     {
       "id": "a360",
@@ -3971,8 +3571,7 @@
       "name": "选择标注",
       "category": "编辑",
       "description": "选择标注（SelDim）",
-      "command": "SelDim",
-      "cyberArcCategory": "ys-06"
+      "command": "SelDim"
     },
     {
       "id": "a361",
@@ -3982,8 +3581,7 @@
       "name": "视口显示模式",
       "category": "未列入菜单",
       "description": "视口显示模式（SetDisplayMode）",
-      "command": "SetDisplayMode",
-      "cyberArcCategory": "ys-01"
+      "command": "SetDisplayMode"
     },
     {
       "id": "a362",
@@ -3993,8 +3591,7 @@
       "name": "选择灯光",
       "category": "编辑",
       "description": "选择灯光（SelLight）",
-      "command": "SelLight",
-      "cyberArcCategory": "ys-06"
+      "command": "SelLight"
     },
     {
       "id": "a363",
@@ -4004,8 +3601,7 @@
       "name": "视口显示模式",
       "category": "未列入菜单",
       "description": "视口显示模式（SetDisplayMode）",
-      "command": "SetDisplayMode",
-      "cyberArcCategory": "ys-01"
+      "command": "SetDisplayMode"
     },
     {
       "id": "a364",
@@ -4015,8 +3611,7 @@
       "name": "长度",
       "category": "分析",
       "description": "长度（Length）",
-      "command": "Length",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Length"
     },
     {
       "id": "a365",
@@ -4026,8 +3621,7 @@
       "name": "定义块",
       "category": "编辑",
       "description": "定义块（Block）",
-      "command": "block",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "block"
     },
     {
       "id": "a366",
@@ -4037,8 +3631,7 @@
       "name": "块管理器",
       "category": "编辑",
       "description": "块管理器（BlockManager）",
-      "command": "blockmanager",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "blockmanager"
     },
     {
       "id": "a367",
@@ -4048,8 +3641,7 @@
       "name": "选择文字",
       "category": "编辑",
       "description": "选择文字（SelText）",
-      "command": "SelText",
-      "cyberArcCategory": "ys-06"
+      "command": "SelText"
     },
     {
       "id": "a368",
@@ -4059,8 +3651,7 @@
       "name": "视口显示模式",
       "category": "未列入菜单",
       "description": "视口显示模式（SetDisplayMode）",
-      "command": "SetDisplayMode",
-      "cyberArcCategory": "ys-01"
+      "command": "SetDisplayMode"
     },
     {
       "id": "a369",
@@ -4070,8 +3661,7 @@
       "name": "视口显示模式",
       "category": "未列入菜单",
       "description": "视口显示模式（SetDisplayMode）",
-      "command": "SetDisplayMode",
-      "cyberArcCategory": "ys-01"
+      "command": "SetDisplayMode"
     },
     {
       "id": "a370",
@@ -4081,8 +3671,7 @@
       "name": "禁用剪切平面",
       "category": "未列入菜单",
       "description": "禁用剪切平面（DisableClippingPlane）",
-      "command": "DisableClippingPlane",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "DisableClippingPlane"
     },
     {
       "id": "a371",
@@ -4092,8 +3681,7 @@
       "name": "启用剪切平面",
       "category": "未列入菜单",
       "description": "启用剪切平面（EnableClippingPlane）",
-      "command": "EnableClippingPlane",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "EnableClippingPlane"
     },
     {
       "id": "a372",
@@ -4103,8 +3691,7 @@
       "name": "移至当前图层",
       "category": "编辑",
       "description": "移至当前图层（ChangeToCurrentLayer）",
-      "command": "ChangeToCurrentLayer",
-      "cyberArcCategory": "ys-09"
+      "command": "ChangeToCurrentLayer"
     },
     {
       "id": "a373",
@@ -4114,8 +3701,7 @@
       "name": "选择剪切平面",
       "category": "编辑",
       "description": "选择剪切平面（SelClippingPlane）",
-      "command": "SelClippingPlane",
-      "cyberArcCategory": "ys-06"
+      "command": "SelClippingPlane"
     },
     {
       "id": "a374",
@@ -4125,8 +3711,7 @@
       "name": "按图层选择",
       "category": "编辑",
       "description": "按图层选择（SelLayer）",
-      "command": "SelLayer",
-      "cyberArcCategory": "ys-06"
+      "command": "SelLayer"
     },
     {
       "id": "a375",
@@ -4136,8 +3721,7 @@
       "name": "设置视图",
       "category": "视图",
       "description": "设置视图（SetView）",
-      "command": "SetView",
-      "cyberArcCategory": "ys-02"
+      "command": "SetView"
     },
     {
       "id": "a376",
@@ -4147,8 +3731,7 @@
       "name": "设置视图",
       "category": "视图",
       "description": "设置视图（SetView）",
-      "command": "SetView",
-      "cyberArcCategory": "ys-02"
+      "command": "SetView"
     },
     {
       "id": "a377",
@@ -4158,8 +3741,7 @@
       "name": "设置视图",
       "category": "视图",
       "description": "设置视图（SetView）",
-      "command": "SetView",
-      "cyberArcCategory": "ys-02"
+      "command": "SetView"
     },
     {
       "id": "a378",
@@ -4169,8 +3751,7 @@
       "name": "设置视图",
       "category": "视图",
       "description": "设置视图（SetView）",
-      "command": "SetView",
-      "cyberArcCategory": "ys-02"
+      "command": "SetView"
     },
     {
       "id": "a379",
@@ -4180,8 +3761,7 @@
       "name": "设置视图",
       "category": "视图",
       "description": "设置视图（SetView）",
-      "command": "SetView",
-      "cyberArcCategory": "ys-02"
+      "command": "SetView"
     },
     {
       "id": "a380",
@@ -4191,8 +3771,7 @@
       "name": "设置视图",
       "category": "视图",
       "description": "设置视图（SetView）",
-      "command": "SetView",
-      "cyberArcCategory": "ys-02"
+      "command": "SetView"
     },
     {
       "id": "a381",
@@ -4202,8 +3781,7 @@
       "name": "视口显示模式",
       "category": "未列入菜单",
       "description": "视口显示模式（SetDisplayMode）",
-      "command": "SetDisplayMode",
-      "cyberArcCategory": "ys-01"
+      "command": "SetDisplayMode"
     },
     {
       "id": "a382",
@@ -4213,8 +3791,7 @@
       "name": "视口显示模式",
       "category": "未列入菜单",
       "description": "视口显示模式（SetDisplayMode）",
-      "command": "SetDisplayMode",
-      "cyberArcCategory": "ys-01"
+      "command": "SetDisplayMode"
     },
     {
       "id": "a383",
@@ -4224,8 +3801,7 @@
       "name": "视口显示模式",
       "category": "未列入菜单",
       "description": "视口显示模式（SetDisplayMode）",
-      "command": "SetDisplayMode",
-      "cyberArcCategory": "ys-01"
+      "command": "SetDisplayMode"
     },
     {
       "id": "a384",
@@ -4235,8 +3811,7 @@
       "name": "视口显示模式",
       "category": "未列入菜单",
       "description": "视口显示模式（SetDisplayMode）",
-      "command": "SetDisplayMode",
-      "cyberArcCategory": "ys-01"
+      "command": "SetDisplayMode"
     },
     {
       "id": "a385",
@@ -4246,8 +3821,7 @@
       "name": "V-Ray 渲染",
       "category": "插件",
       "description": "V-Ray 渲染（vrayRender）",
-      "command": "vrayRender",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "vrayRender"
     },
     {
       "id": "a386",
@@ -4257,8 +3831,7 @@
       "name": "V-Ray 渲染",
       "category": "插件",
       "description": "V-Ray 渲染（vrayRender）",
-      "command": "vrayRender",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "vrayRender"
     },
     {
       "id": "a387",
@@ -4268,8 +3841,7 @@
       "name": "视口显示模式",
       "category": "未列入菜单",
       "description": "视口显示模式（SetDisplayMode）",
-      "command": "SetDisplayMode",
-      "cyberArcCategory": "ys-01"
+      "command": "SetDisplayMode"
     },
     {
       "id": "a388",
@@ -4279,8 +3851,7 @@
       "name": "提取线型线段",
       "category": "曲线",
       "description": "提取线型线段（ExtractLineTypeSegments）",
-      "command": "ExtractLineTypeSegments",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "ExtractLineTypeSegments"
     },
     {
       "id": "a389",
@@ -4290,19 +3861,7 @@
       "name": "Enscape 设置",
       "category": "插件",
       "description": "Enscape 设置（EnscapeOpenGeneralSettingsCommand）",
-      "command": "EnscapeOpenGeneralSettingsCommand",
-      "cyberArcCategory": "ys-unmatched"
-    },
-    {
-      "id": "a390",
-      "alias": "EOP",
-      "macro": "EnscapeOpenGeneralSettingsCommand",
-      "separator": " ",
-      "name": "Enscape 设置",
-      "category": "插件",
-      "description": "Enscape 设置（EnscapeOpenGeneralSettingsCommand）",
-      "command": "EnscapeOpenGeneralSettingsCommand",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "EnscapeOpenGeneralSettingsCommand"
     },
     {
       "id": "a391",
@@ -4312,8 +3871,7 @@
       "name": "合并共面面",
       "category": "实体",
       "description": "合并共面面（MergeCoplanarFace）",
-      "command": "MergeCoplanarFace",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "MergeCoplanarFace"
     },
     {
       "id": "a392",
@@ -4323,8 +3881,7 @@
       "name": "合并所有共面面",
       "category": "实体",
       "description": "合并所有共面面（MergeAllCoplanarFaces）",
-      "command": "MergeAllCoplanarFaces",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "MergeAllCoplanarFaces"
     },
     {
       "id": "a393",
@@ -4334,8 +3891,7 @@
       "name": "挤出 SubD",
       "category": "SubD",
       "description": "挤出 SubD（ExtrudeSubD）",
-      "command": "ExtrudeSubD",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "ExtrudeSubD"
     },
     {
       "id": "a394",
@@ -4345,8 +3901,7 @@
       "name": "等轴测视图",
       "category": "视图",
       "description": "等轴测视图（Isometric）",
-      "command": "Isometric",
-      "cyberArcCategory": "ys-02"
+      "command": "Isometric"
     },
     {
       "id": "a395",
@@ -4356,8 +3911,7 @@
       "name": "等轴测视图",
       "category": "视图",
       "description": "等轴测视图（Isometric）",
-      "command": "Isometric",
-      "cyberArcCategory": "ys-02"
+      "command": "Isometric"
     },
     {
       "id": "a396",
@@ -4367,8 +3921,7 @@
       "name": "等轴测视图",
       "category": "视图",
       "description": "等轴测视图（Isometric）",
-      "command": "Isometric",
-      "cyberArcCategory": "ys-02"
+      "command": "Isometric"
     },
     {
       "id": "a397",
@@ -4378,8 +3931,7 @@
       "name": "等轴测视图",
       "category": "视图",
       "description": "等轴测视图（Isometric）",
-      "command": "Isometric",
-      "cyberArcCategory": "ys-02"
+      "command": "Isometric"
     },
     {
       "id": "a398",
@@ -4389,8 +3941,7 @@
       "name": "V-Ray 渲染",
       "category": "插件",
       "description": "V-Ray 渲染（vrayRender）",
-      "command": "vrayRender",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "vrayRender"
     },
     {
       "id": "a399",
@@ -4400,8 +3951,7 @@
       "name": "直线",
       "category": "曲线",
       "description": "直线（Line）",
-      "command": "Line",
-      "cyberArcCategory": "ys-11"
+      "command": "Line"
     },
     {
       "id": "a400",
@@ -4411,8 +3961,7 @@
       "name": "双视图曲线",
       "category": "曲线",
       "description": "双视图曲线（Crv2View）",
-      "command": "Crv2View",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "Crv2View"
     },
     {
       "id": "a401",
@@ -4422,8 +3971,7 @@
       "name": "工作组",
       "category": "文件",
       "description": "工作组（Worksession）",
-      "command": "worksession",
-      "cyberArcCategory": "ys-unmatched"
+      "command": "worksession"
     },
     {
       "id": "a402",
@@ -4433,8 +3981,7 @@
       "name": "全选",
       "category": "编辑",
       "description": "全选（SelAll）",
-      "command": "selall",
-      "cyberArcCategory": "ys-06"
+      "command": "selall"
     },
     {
       "id": "a403",
@@ -4444,8 +3991,7 @@
       "name": "全选",
       "category": "编辑",
       "description": "全选（SelAll）",
-      "command": "selall",
-      "cyberArcCategory": "ys-06"
+      "command": "selall"
     },
     {
       "id": "a404",
@@ -4455,8 +4001,7 @@
       "name": "全选",
       "category": "编辑",
       "description": "全选（SelAll）",
-      "command": "selall",
-      "cyberArcCategory": "ys-06"
+      "command": "selall"
     },
     {
       "id": "a405",
@@ -4466,8 +4011,7 @@
       "name": "转换为 SubD",
       "category": "SubD",
       "description": "转换为 SubD（ToSubD）",
-      "command": "ToSubD",
-      "cyberArcCategory": "ys-35"
+      "command": "ToSubD"
     },
     {
       "id": "a406",
@@ -4477,8 +4021,7 @@
       "name": "炸开",
       "category": "编辑",
       "description": "炸开（Explode）",
-      "command": "Explode",
-      "cyberArcCategory": "ys-18"
+      "command": "Explode"
     },
     {
       "id": "a407",
@@ -4488,8 +4031,7 @@
       "name": "分割",
       "category": "编辑",
       "description": "分割（Split）",
-      "command": "Split",
-      "cyberArcCategory": "ys-19"
+      "command": "Split"
     },
     {
       "id": "a413",
@@ -4500,8 +4042,78 @@
       "category": "视图",
       "description": "相机对齐曲面（OrientCameraToSrf）",
       "command": "OrientCameraToSrf",
-      "modifiedAt": "2026-10-26T00:00:00+08:00",
-      "cyberArcCategory": "ys-unmatched"
+      "modifiedAt": "2026-10-26T00:00:00+08:00"
+    },
+    {
+      "id": "a408",
+      "alias": "M1",
+      "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines",
+      "separator": " ",
+      "name": "SetDisplayMode RenderedLines",
+      "category": "未列入菜单",
+      "description": "视口显示模式（SetDisplayMode）",
+      "command": "SetDisplayMode",
+      "modifiedAt": ""
+    },
+    {
+      "id": "a352",
+      "alias": "E1",
+      "macro": "EnscapeOpenMaterialEditorCommand",
+      "separator": " ",
+      "name": "Enscape 材质",
+      "category": "插件",
+      "description": "Enscape 材质（EnscapeOpenMaterialEditorCommand）",
+      "command": "EnscapeOpenMaterialEditorCommand",
+      "cyberArcCategory": "Enscape",
+      "modifiedAt": ""
+    },
+    {
+      "id": "a353",
+      "alias": "E2",
+      "macro": "EnscapeOpenAssetLibraryBrowserCommand",
+      "separator": " ",
+      "name": "Enscape 资源库",
+      "category": "插件",
+      "description": "Enscape 资源库（EnscapeOpenAssetLibraryBrowserCommand）",
+      "command": "EnscapeOpenAssetLibraryBrowserCommand",
+      "cyberArcCategory": "Enscape",
+      "modifiedAt": ""
+    },
+    {
+      "id": "a351",
+      "alias": "E3",
+      "macro": "EnscapeEnableOrDisableCameraSyncCommand",
+      "separator": " ",
+      "name": "Enscape 相机同步",
+      "category": "插件",
+      "description": "Enscape 相机同步（EnscapeEnableOrDisableCameraSyncCommand）",
+      "command": "EnscapeEnableOrDisableCameraSyncCommand",
+      "cyberArcCategory": "Enscape",
+      "modifiedAt": ""
+    },
+    {
+      "id": "a313",
+      "alias": "ES",
+      "macro": "EnscapeStartCommand",
+      "separator": " ",
+      "name": "启动 Enscape",
+      "category": "插件",
+      "description": "启动 Enscape（EnscapeStartCommand）",
+      "command": "EnscapeStartCommand",
+      "cyberArcCategory": "Enscape",
+      "modifiedAt": ""
+    },
+    {
+      "id": "a390",
+      "alias": "EOP",
+      "macro": "EnscapeOpenGeneralSettingsCommand",
+      "separator": " ",
+      "name": "Enscape 设置",
+      "category": "插件",
+      "description": "Enscape 设置（EnscapeOpenGeneralSettingsCommand）",
+      "command": "EnscapeOpenGeneralSettingsCommand",
+      "cyberArcCategory": "Enscape",
+      "modifiedAt": ""
     },
     {
       "id": "a411",
@@ -4513,7 +4125,7 @@
       "description": "D5 同步（D5LiveSyncStart）",
       "command": "D5LiveSyncStart",
       "modifiedAt": "2026-12-02T00:00:00+08:00",
-      "cyberArcCategory": "ys-unmatched"
+      "cyberArcCategory": "D5"
     },
     {
       "id": "a412",
@@ -4525,7 +4137,7 @@
       "description": "D5 同步（D5LiveSyncStart）",
       "command": "D5LiveSyncStart",
       "modifiedAt": "2026-12-02T00:00:00+08:00",
-      "cyberArcCategory": "ys-unmatched"
+      "cyberArcCategory": "D5"
     },
     {
       "id": "a410",
@@ -4537,7 +4149,7 @@
       "description": "D5 视角同步关闭（D5LiveSyncViewSyncOff）",
       "command": "D5LiveSyncViewSyncOff",
       "modifiedAt": "2026-12-02T00:00:00+08:00",
-      "cyberArcCategory": "ys-unmatched"
+      "cyberArcCategory": "D5"
     },
     {
       "id": "a409",
@@ -4549,21 +4161,9 @@
       "description": "D5 视角同步开启（D5LiveSyncViewSyncOn）",
       "command": "D5LiveSyncViewSyncOn",
       "modifiedAt": "2026-12-02T00:00:00+08:00",
-      "cyberArcCategory": "ys-unmatched"
-    },
-    {
-      "id": "a408",
-      "alias": "M1",
-      "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines",
-      "separator": " ",
-      "name": "SetDisplayMode RenderedLines",
-      "category": "未列入菜单",
-      "description": "视口显示模式（SetDisplayMode）",
-      "command": "SetDisplayMode",
-      "modifiedAt": "",
-      "cyberArcCategory": "ys-01"
+      "cyberArcCategory": "D5"
     }
   ],
-  "txt": "YSID ToolbarReset\r\nYS '_4View ZEA\r\nV _MaxViewport\r\nB '_SetDisplayMode _Viewport=_Active _Mode=_Wireframe\r\nN1 '_SetDisplayMode _Viewport=_Active _Mode=_Shaded1\r\nM '_SetDisplayMode _Viewport=_Active _Mode=_Rendered\r\nGU ! _Gumball _Toggle\r\nHI ! _History _Record _Enter\r\nEX ! _ExtractSrf\r\nK '_Zoom\r\nKK '_Zoom _Selected\r\nSE '_SelCrv\r\nSW '_SelPt\r\nSR '_SelSrf\r\nSQ ! _SelDup\r\nH ! _Hide\r\nHH ! _Show\r\nHJ '_Invert\r\nHHH ! _ShowSelected\r\nPO ! _Points\r\nCV ! _Curve\r\nXC ! _Polyline\r\nCC ! _Line _BothSides\r\nCVV ! _InterpCrv\r\nCVVV ! _InterpcrvOnSrf\r\nFU fullscreen\r\nOP ! _Options\r\nCF ! _Divide _Pause _Length\r\nCG ! _Divide\r\nVF ! _Helix\r\nVG ! _Spiral\r\nSD ! _Lock\r\nDS ! _Unlock\r\nCU ! _Circle\r\nVC ! _Pipe _Pause _Cap=_No _Thick=_No\r\nCVB ! _TweenCurves\r\nCI ! _Ellipse\r\nCO ! _Sphere\r\nCP ! _Ellipsoid\r\nCJ ! _Rectangle\r\nCK ! _Polygon _Mode=_Inscribed\r\nCL ! _Box\r\nD ! _Scale1D\r\nDD ! _Scale2D\r\nDDD ! _Scale\r\nS ! _Sweep1\r\nSS ! _Sweep2\r\nW ! _Revolve _Pause _Pause _Pause  _Output=_Surface\r\nL ! _Loft\r\nZZ ! _Move\r\nO ! _BooleanSplit\r\nP ! _Patch\r\nU ! _Blend\r\nI ! _PlanarSrf\r\nJ ! _Join\r\nE ! _Explode\r\nY ! _Split\r\nT ! _Trim\r\nF ! _FilletEdge _Pause _P=_Yes\r\nG ! _Mirror _Copy=_Yes\r\nR ! _Rebuild\r\nXX ! _Rotate\r\nBL ! _BlendSrf\r\nFG _ExtrudeCrv\r\nX ! _SetPt\r\nWW ! _RailRevolve _S\r\nVB ! _Flip\r\nFF ! _BlendEdge _Pause _P=_Yes\r\nA ! _Project\r\nFFF ! _FilletSrf\r\nQ ! _Offset _\r\nQQ ! _OffsetSrf\r\nUU ! _BlendCrv\r\nJJ ! _Group\r\nEE ! _Ungroup\r\nYY ! _SplitEdge\r\nTT ! _MergeEdge\r\nBM ! _DraftAngleAnalysis\r\nBN ! _Zebra\r\nYU ! _ExtendSrf\r\nYK ! _SrfSeam\r\nSH ! _ShrinkTrimmedSrfToEdge\r\nBK ! _MatchSrf\r\nBJ ! _MergeSrf\r\nDF ! _Fillet _Dynamic=_Yes\r\nBZ ! _Dim\r\nFGG _ExtrudeSrf\r\nAS ! _InsertKnot\r\nSA ! _RemoveKnot\r\nZX ! _DupEdge\r\nNM ! _Intersect\r\nAR ! _ArrayPolar\r\nAT ! _Array\r\nPL ! _Plane\r\nTU ! _TurnTable\r\nUV '_SelU\r\nVU '_SelV\r\nYI ! _ExtendDynamic _Type=_Natural\r\nRR ! _FitCrv\r\nRRR ! _FitSrf\r\nJK ! _Cap\r\nBKK ! _Match\r\nOO ! _BooleanUnion\r\nBNM _ShowEdges\r\nBO ! _CageEdit\r\nZD ! _Make2D\r\nGH ! _Mirror _Pause _Y\r\nHG ! _Mirror _Pause _X\r\nAQ ! _Picture\r\nYII ! _Extend _Enter _Type=_Arc _Pause _ToPoint\r\nDFF ! _FilletCorners\r\nAA ! _Pull\r\nZXX ! _ExtractIsoCurve\r\nKL ! _CreateUVCrv\r\nLK ! _FlowAlongSrf\r\nTY ! _Untrim _KeepTrimObjects=_No\r\nWZ ! _TextObject\r\nXXX ! _Rotate3D\r\nBB ! _Copy\r\nDW ! _Orient _Pause _S _A _Copy=_Yes\r\nDWW ! _Orient3Pt _Copy=_Yes _S=_Yes\r\nLKK ! _Flow\r\nLJF ! _Twist\r\nAE ! _ArrayCrv\r\nUVN ! _MoveUVN\r\nBX ! _DimAligned\r\nBC ! _DimAngle\r\nWQ ! _Bend\r\nGR ! _Radiate\r\nDOT ! _Dot\r\nYD ! _RoundHole\r\nBOO ! _BoundingBox\r\nYP ! _Smash\r\nJE ! _JoinEdge\r\nZXXX ! _ExtractWireframe\r\nBV ! _DimRadius\r\nBVV ! _Leader\r\nUI ! _EdgeSrf\r\nJY ! _MakeUniform\r\nAQQ _SetObjectDisplayMode\r\nDE ! _ChangeDegree _Pause _Deformable=_Yes\r\nWE ! _AreaCentroid\r\nWEE ! _VolumeCentroid\r\nQQQ ! _VariableOffsetSrf\r\nYDD ! _PlaceHole\r\nQW ! _OffsetCrvOnSrf\r\nQWW ! _Fin\r\nYKK ! _CrvSeam\r\nPLL ! _SrfPt\r\nDEL ! _RemoveMultiKnot\r\nVBN ! _CurvatureGraph\r\nAW ! _ArrayLinear\r\nGRA grasshopper\r\nRX ! _SoftMove\r\nQX ! _Shear\r\nVBB ! _Dir\r\nPH ! _Smooth\r\nDJ ! _Contour\r\nRT ! _RebuildEdges\r\nDFFF ! _Chamfer\r\nXV _Between\r\nCCV ! _CurveThroughPt\r\nERT ! _ConvertToSingleSpans _I _B\r\nOOO ! _BooleanDifference\r\nKKK _DollyZoom\r\nFFFF ! _ChamferEdge _Pause _P=_Yes\r\nHO ! _HidePt\r\nHOO ! ShowPt\r\nHOP ! _InvertPt\r\nQQQQ ! _Shell\r\nCZ ! _Line _Normal\r\nCUU ! _Circle _P _V\r\nPOO ! _CrvStart\r\nLKKK ! _Splop\r\nII ! _NetworkSrf\r\nZXC ! _CrvDeviation\r\nPM '_CPlane _3Point\r\nGUU _GumballReset\r\nNO Notes\r\nQA -ViewportProperties _W _R !\r\nFE ! _FilletEdge _Edit\r\nDELL ! _RemoveAllNakedMicroEdges\r\nOV ! _OneView _Enter\r\nOVV ! _OneView _E _Enter\r\nVI -ViewCaptureToFile\r\nML ! _MeshFromLines _Pause _Pause '_SelLast _ToSubD _D=_Yes _Enter\r\nMN ! _UnifyMeshNormals\r\nMF ! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No\r\nTM ! _ExtractControlPolygon\r\nTNN ! _ToNurbs _Pause _D=_Yes _Enter _Undo _SetRedrawOff -Layer _O TN-SubD _Enter -ChangeLayer _N TN-SubD _Copy _Pause _InPlace  _ChangeToCurrentLayer -Layer _F TN-SubD _Enter _ToNurbs _Pause _D=_Yes _Enter _SetRedrawOn\r\nMDD ! _Subdivide _Pause _NoEcho _Undo _SetRedrawOff -Layer _O MD-SudD _Enter -ChangeLayer _N MD-SudD _Copy _Pause _InPlace _Subdivide _Pause Enter _ChangeToCurrentLayer -Layer _F MD-SudD _Enter _SetRedrawOn\r\nTNM ! _ToSubD _Pause _D=_Yes _Enter\r\nMQ ! _MeshPlane\r\nMW ! _MeshBox\r\nME ! _MeshCylinder _Solid=_No\r\nMR ! _MeshSphere\r\nMT ! _MeshTorus\r\nFZ ! _BackgroundBitmap _Place _Pause _Pause _Grayscale=_No !\r\nFX ! _BackgroundBitmap _Remove !\r\nFC ! _BackgroundBitmap _Move _Pause _Pause !\r\nFV ! _BackgroundBitmap _Scale _Pause _Pause _Pause !\r\nMP '_CPlane _World _Top\r\nZQ ! _MakePeriodic\r\nGHH ! _Mirror _Pause _Z\r\nXQ ! _SubDPlane\r\nXW ! _SubDBox\r\nXE ! _SubDCylinder _Solid=_No\r\nXR ! _SubDSphere\r\nXT ! _SubDTorus\r\nXY ! _MultiPipe\r\nASD ! _InsertPoint\r\nAD ! _InsertEdge _Type=_Loop\r\nAC ! _Crease\r\nRC ! _RemoveCrease\r\nSL ! _Slide\r\nBF ! _Bevel\r\nBR ! _Bridge\r\nGT ! _Reflect\r\nOFF ! _OffsetSubD _Solid=_Yes _Deletelput=_Yes\r\nJS ! _Stitch\r\nQU ! _QuadRemesh\r\nXA _SelectionFilterVertices\r\nXS _SelectionFilterEdges\r\nXD _SelectionFilterFaces\r\nXF _SelectionFilterNone\r\nTG '_SubDFaceEdgeVertexToggle\r\nFH ! _BackgroundBitmap _Visible=_No !\r\nFHH ! _BackgroundBitmap _Visible=_Yes !\r\nWB ! _PackageManager\r\nYH ! _-NamedView Save _Pause _Enter\r\nHY ! _-NamedView _Restore _Pause _Enter\r\nXCV ! _ContinueCurve\r\nDDDD ! _ScalePositions\r\n3DM ! _Rescue3dmFile\r\nSDD ! _LockViewport\r\nET SoftTransform _Enable=_No _Enter\r\nER SoftTransform\r\nName ! _NamedSelections\r\nMFF ! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No _A\r\nDZ ! _Align _Pause _ToCurve\r\nDX ! _Align _Pause _ToLine\r\nDC ! _Align _Pause _ToFitPlane\r\nDV ! _Align _Pause _ToPlane\r\nDVV ! _Align _Pause _ToPlane _3Point\r\nIO NoEcho -Options _C _S _C=_No _Enterend\r\nOI NoEcho -Options _C _S _C=_Yes _Enterend\r\nBMN ! _ShowEnds\r\nOL import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\One Line-2.0.gh\"\r\nEEE ! _ExplodeBlock\r\nKS KeyShotRender\r\nKU KeyShotUpdate\r\nSSX ! _SubDSweep2\r\nSX ! _SubDSweep1\r\nLX ! _SubDLoft\r\nMM ! _MakeSubDFriendly\r\nAV ! _AlignVertices\r\nJJJ ! _Block\r\nFUU CommandPrompt _S _T _Enter\r\nIX ! _Fill\r\nFB ! _BackgroundBitmap _Align _Pause _Pause _Pause _Pause !\r\nMG '_SetDisplayMode _Viewport=_Active _Mode=_Ghosted\r\nBCV ! _DimCurveLength\r\nTE ! _Text\r\nJB NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.2 _Enterend\r\nJM NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=1 _Enterend\r\nJN NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.6 _Enterend\r\nKLL ! _ApplyCrv\r\nWH ! _What\r\nGI ! _GumballAlignment _CPlane\r\nGO ! _GumballAlignment _Object\r\nGP ! _GumballAlignment _World\r\nGY ! _GumballRelocate _Pause _Pause _Enter\r\nST '_SelPolySrf\r\nGF ! _RadiateFind\r\nGTT ! _RemoveSymmetry\r\nYYY ! _Intersect _Pause _SetRedrawOff '_Invert _Split '_SelPt _Enter '_Invert _Delete _SetRedrawOn\r\nRFG ! _Circle _FitPoints _Pause '_SelLast -Rebuild _D=3 _D=Yes _P _Pause _Enter _ExtrudeCrv _Pause _Solid=_No _B=_No _L=_Yes _Output=_SubD 2 _Enter\r\nPOM '_CPlane _Object\r\nDQ ! _Distribute\r\nWX ! _Revolve _Pause _Pause _Pause _Output=_SubD\r\nJPM ! _ClippingPlane\r\nSZ ShowZBuffer\r\nHP ! _HistoryPurge _A\r\nMD ! _Subdivide\r\nTN ! _ToNurbs _D=_Yes\r\nSY '_SelMesh\r\nSU '_SelSubD\r\nBFF !_SubdExpandEdges\r\nDAC DivideAlongCreases\r\nHHM ShowRenderMesh\r\nHM HideRenderMesh\r\nEM ExtractRenderMesh\r\nHF ! _Heightfield\r\nXH ! _SetPerFaceColorByFacePack\r\nXHH ! _RemovePerFaceColors _Pause _Enter\r\nXN ! _Xnurbs\r\nADD ! _Inset\r\nOK import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\Hole array-AT2.0.gh\"\r\nGH2 _NoEcho _SetRedrawOff -Squish _Enter _SplitSeams=_No _Enter  _SelLast -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn\r\nGH1 _NoEcho _SetRedrawOff -Mesh _Pause _D _A _Angle=2 _AspectRatio=1 _Enter _Enter _SelLast  -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn\r\nGH3 _NoEcho _SetRedrawOff -_Layer _F Mesh _Enter _SetRedrawOn\r\nGH4 _NoEcho _SetRedrawOff -_Layer _O Mesh _Enter _SetRedrawOn\r\nTMM ! _Mesh\r\nM2 -Squish _Enter _SplitSeams=_No _Enter\r\nOKK import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\Hole array-AR2.0.gh\"\r\nLKJ import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\FlowAlongSrf-2.0.gh\"\r\nZXM ! _DupMeshEdge\r\nYYYY ! _SplitDisjointMesh\r\nOPS ! _Containers\r\nBVC ! _DimVolume\r\nPP ! _PushPull\r\nYR ! _SplitRefitSurface _CreateBeziers=_Yes _Deletelput=_Yes _Pause _Pause _Degree=5\r\nACC ! _SubDCrease\r\nES EnscapeStartCommand\r\nSTL ShrinkWrap\r\nPMC ! _Hatch\r\nAM '_AutoAlignCPlane _Enabled _Enter\r\nYUU ! _ExtendTrimmedSrf\r\nRH RhinoHair\r\nCZZ ! _Line _Normal\r\nMK ! _ExtractControlPolygon\r\nPMM '_CPlane _World _Top\r\nSF SelectionFilter\r\nGXY ! _Reflect\r\nQUAD ! _QuadRemesh\r\nLL _Box\r\nCH ! _Cylinder\r\nFZZ ! _BackgroundBitmap _Grayscale=_No !\r\nJPL ! _ClippingPlane\r\nDG _Line _Normal _Pause _Pause 0.001 _NoEcho _Plane a '_SelLast 0 10 10 SetRedrawOff _SelLast '_CPlane _Object _Move v '_SelLast 0 200 _CPlane _World _Top _SelNone _SelSmall 0.01 Delete Enter SetRedrawOn\r\nS1 '_SelSubD\r\nYX .X 0\r\nCB circle\r\nAB _ApplyBoxMapping\r\nABB _MatchMapping\r\nS2 '_SelMesh\r\nSQQ '_SelBlockInstance\r\nMA _MatchProperties\r\nPU Purge\r\nVV _-ViewportProperties _Projection _Toggle _Parallel\r\nZ1 '_CPlane\r\nZ2 '_CPlane _3POINT\r\nMB _MeshBox\r\nX1 ! _-SetPt XSet=Yes YSet=No ZSet=No Alignment=World\r\nX2 ! _-SetPt XSet=No YSet=Yes ZSet=No Alignment=World\r\nX3 ! _-SetPt XSet=No YSet=No ZSet=Yes Alignment=World\r\nTC _MatchLayer\r\nS0 _Select _Pause _SelNone _-SelLayer _Pick _SelPrev _Enter _Isolate _SelNone\r\nCCC CloseCrv\r\nLA '_lasso\r\nMWW _MappingWidget\r\nE3 EnscapeEnableOrDisableCameraSyncCommand\r\nE1 EnscapeOpenMaterialEditorCommand\r\nE2 EnscapeOpenAssetLibraryBrowserCommand\r\nE4 Sun\r\nVVV _-ViewportProperties _Projection _TwoPointPerspective\r\nVVA _PerspectiveAngle\r\nGG _Slide\r\nexx _Silhouette\r\nMJ Area\r\nS4 '_SelDim\r\nNN '_SetDisplayMode _Shaded2\r\nS3 '_SelLight\r\nV1 '_SetDisplayMode _Viewport=_Active _Mode=_Arctic\r\nCD Length\r\nB1 block\r\nB2 blockmanager\r\nSTT SelText\r\nV2 '_SetDisplayMode _Viewport=_Active _Mode=_Diagram\r\nV3 '_SetDisplayMode _Viewport=_Active _Mode=_Ghosted\r\nP0 _DisableClippingPlane\r\nP9 _EnableClippingPlane\r\nCTC ChangeToCurrentLayer\r\nSC SelClippingPlane\r\nS5 '_SelLayer\r\nQ1 '_SetView _Wrold _Top\r\nQ2 '_SetView _Wrold _Left\r\nQ3 '_SetView _Wrold _Front\r\nQ11 '_SetView _Wrold _Perspective\r\nQ22 '_SetView _Wrold _Right\r\nQ33 '_SetView _Wrold _Back\r\nV5 '_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive\r\nV11 '_SetDisplayMode _Viewport=_Active _Mode=_ArcticLines\r\nV4 '_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines\r\nVRI '_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive\r\nVR _vrayRender\r\nRV !_vrayRender Interactive\r\nN '_SetDisplayMode _Viewport=_Active _Mode=_Shaded\r\nESS ! _ExtractLineTypeSegments\r\nESOP EnscapeOpenGeneralSettingsCommand\r\nEOP EnscapeOpenGeneralSettingsCommand\r\nMC _MergeCoplanarFace\r\nMCC _MergeAllCoplanarFaces\r\nEED _ExtrudeSubD\r\nA1 _Isometric _NE\r\nA2 _Isometric _NW\r\nA3 _Isometric _SE\r\nA4 _Isometric _SW\r\nR1 ! _vrayRender Interactive\r\nNL _Line _Normal _Pause\r\nC2 Crv2View\r\nWS worksession\r\nW1 _selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _save\r\nW2 _selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _save\r\nW3 _selall _ExplodeBlock _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _Purge _save\r\nT1 ! _ToSubD _Pause _D=_Yes _Enter _ExtractControlPolygon\r\nT2 ! _Explode _UnifyMeshNormals _join\r\nY6 ! _Split _Point\r\nOC OrientCameraToSrf\r\nD1 D5LiveSyncStart\r\nD11 D5LiveSyncStart\r\nD33 D5LiveSyncViewSyncOff\r\nD3 D5LiveSyncViewSyncOn\r\nM1 '_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines\r\n",
-  "updatedAt": "2026-12-02T10:11:52.368Z"
+  "txt": "YSID ToolbarReset\r\nYS '_4View ZEA\r\nV _MaxViewport\r\nB '_SetDisplayMode _Viewport=_Active _Mode=_Wireframe\r\nN1 '_SetDisplayMode _Viewport=_Active _Mode=_Shaded1\r\nM '_SetDisplayMode _Viewport=_Active _Mode=_Rendered\r\nGU ! _Gumball _Toggle\r\nHI ! _History _Record _Enter\r\nEX ! _ExtractSrf\r\nK '_Zoom\r\nKK '_Zoom _Selected\r\nSE '_SelCrv\r\nSW '_SelPt\r\nSR '_SelSrf\r\nSQ ! _SelDup\r\nH ! _Hide\r\nHH ! _Show\r\nHJ '_Invert\r\nHHH ! _ShowSelected\r\nPO ! _Points\r\nCV ! _Curve\r\nXC ! _Polyline\r\nCC ! _Line _BothSides\r\nCVV ! _InterpCrv\r\nCVVV ! _InterpcrvOnSrf\r\nFU fullscreen\r\nOP ! _Options\r\nCF ! _Divide _Pause _Length\r\nCG ! _Divide\r\nVF ! _Helix\r\nVG ! _Spiral\r\nSD ! _Lock\r\nDS ! _Unlock\r\nCU ! _Circle\r\nVC ! _Pipe _Pause _Cap=_No _Thick=_No\r\nCVB ! _TweenCurves\r\nCI ! _Ellipse\r\nCO ! _Sphere\r\nCP ! _Ellipsoid\r\nCJ ! _Rectangle\r\nCK ! _Polygon _Mode=_Inscribed\r\nCL ! _Box\r\nD ! _Scale1D\r\nDD ! _Scale2D\r\nDDD ! _Scale\r\nS ! _Sweep1\r\nSS ! _Sweep2\r\nW ! _Revolve _Pause _Pause _Pause  _Output=_Surface\r\nL ! _Loft\r\nZZ ! _Move\r\nO ! _BooleanSplit\r\nP ! _Patch\r\nU ! _Blend\r\nI ! _PlanarSrf\r\nJ ! _Join\r\nE ! _Explode\r\nY ! _Split\r\nT ! _Trim\r\nF ! _FilletEdge _Pause _P=_Yes\r\nG ! _Mirror _Copy=_Yes\r\nR ! _Rebuild\r\nXX ! _Rotate\r\nBL ! _BlendSrf\r\nFG _ExtrudeCrv\r\nX ! _SetPt\r\nWW ! _RailRevolve _S\r\nVB ! _Flip\r\nFF ! _BlendEdge _Pause _P=_Yes\r\nA ! _Project\r\nFFF ! _FilletSrf\r\nQ ! _Offset _\r\nQQ ! _OffsetSrf\r\nUU ! _BlendCrv\r\nJJ ! _Group\r\nEE ! _Ungroup\r\nYY ! _SplitEdge\r\nTT ! _MergeEdge\r\nBM ! _DraftAngleAnalysis\r\nBN ! _Zebra\r\nYU ! _ExtendSrf\r\nYK ! _SrfSeam\r\nSH ! _ShrinkTrimmedSrfToEdge\r\nBK ! _MatchSrf\r\nBJ ! _MergeSrf\r\nDF ! _Fillet _Dynamic=_Yes\r\nBZ ! _Dim\r\nFGG _ExtrudeSrf\r\nAS ! _InsertKnot\r\nSA ! _RemoveKnot\r\nZX ! _DupEdge\r\nNM ! _Intersect\r\nAR ! _ArrayPolar\r\nAT ! _Array\r\nPL ! _Plane\r\nTU ! _TurnTable\r\nUV '_SelU\r\nVU '_SelV\r\nYI ! _ExtendDynamic _Type=_Natural\r\nRR ! _FitCrv\r\nRRR ! _FitSrf\r\nJK ! _Cap\r\nBKK ! _Match\r\nOO ! _BooleanUnion\r\nBNM _ShowEdges\r\nBO ! _CageEdit\r\nZD ! _Make2D\r\nGH ! _Mirror _Pause _Y\r\nHG ! _Mirror _Pause _X\r\nAQ ! _Picture\r\nYII ! _Extend _Enter _Type=_Arc _Pause _ToPoint\r\nDFF ! _FilletCorners\r\nAA ! _Pull\r\nZXX ! _ExtractIsoCurve\r\nKL ! _CreateUVCrv\r\nLK ! _FlowAlongSrf\r\nTY ! _Untrim _KeepTrimObjects=_No\r\nWZ ! _TextObject\r\nXXX ! _Rotate3D\r\nBB ! _Copy\r\nDW ! _Orient _Pause _S _A _Copy=_Yes\r\nDWW ! _Orient3Pt _Copy=_Yes _S=_Yes\r\nLKK ! _Flow\r\nLJF ! _Twist\r\nAE ! _ArrayCrv\r\nUVN ! _MoveUVN\r\nBX ! _DimAligned\r\nBC ! _DimAngle\r\nWQ ! _Bend\r\nGR ! _Radiate\r\nDOT ! _Dot\r\nYD ! _RoundHole\r\nBOO ! _BoundingBox\r\nYP ! _Smash\r\nJE ! _JoinEdge\r\nZXXX ! _ExtractWireframe\r\nBV ! _DimRadius\r\nBVV ! _Leader\r\nUI ! _EdgeSrf\r\nJY ! _MakeUniform\r\nAQQ _SetObjectDisplayMode\r\nDE ! _ChangeDegree _Pause _Deformable=_Yes\r\nWE ! _AreaCentroid\r\nWEE ! _VolumeCentroid\r\nQQQ ! _VariableOffsetSrf\r\nYDD ! _PlaceHole\r\nQW ! _OffsetCrvOnSrf\r\nQWW ! _Fin\r\nYKK ! _CrvSeam\r\nPLL ! _SrfPt\r\nDEL ! _RemoveMultiKnot\r\nVBN ! _CurvatureGraph\r\nAW ! _ArrayLinear\r\nGRA grasshopper\r\nRX ! _SoftMove\r\nQX ! _Shear\r\nVBB ! _Dir\r\nPH ! _Smooth\r\nDJ ! _Contour\r\nRT ! _RebuildEdges\r\nDFFF ! _Chamfer\r\nXV _Between\r\nCCV ! _CurveThroughPt\r\nERT ! _ConvertToSingleSpans _I _B\r\nOOO ! _BooleanDifference\r\nKKK _DollyZoom\r\nFFFF ! _ChamferEdge _Pause _P=_Yes\r\nHO ! _HidePt\r\nHOO ! ShowPt\r\nHOP ! _InvertPt\r\nQQQQ ! _Shell\r\nCZ ! _Line _Normal\r\nCUU ! _Circle _P _V\r\nPOO ! _CrvStart\r\nLKKK ! _Splop\r\nII ! _NetworkSrf\r\nZXC ! _CrvDeviation\r\nPM '_CPlane _3Point\r\nGUU _GumballReset\r\nNO Notes\r\nQA -ViewportProperties _W _R !\r\nFE ! _FilletEdge _Edit\r\nDELL ! _RemoveAllNakedMicroEdges\r\nOV ! _OneView _Enter\r\nOVV ! _OneView _E _Enter\r\nVI -ViewCaptureToFile\r\nML ! _MeshFromLines _Pause _Pause '_SelLast _ToSubD _D=_Yes _Enter\r\nMN ! _UnifyMeshNormals\r\nMF ! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No\r\nTM ! _ExtractControlPolygon\r\nTNN ! _ToNurbs _Pause _D=_Yes _Enter _Undo _SetRedrawOff -Layer _O TN-SubD _Enter -ChangeLayer _N TN-SubD _Copy _Pause _InPlace  _ChangeToCurrentLayer -Layer _F TN-SubD _Enter _ToNurbs _Pause _D=_Yes _Enter _SetRedrawOn\r\nMDD ! _Subdivide _Pause _NoEcho _Undo _SetRedrawOff -Layer _O MD-SudD _Enter -ChangeLayer _N MD-SudD _Copy _Pause _InPlace _Subdivide _Pause Enter _ChangeToCurrentLayer -Layer _F MD-SudD _Enter _SetRedrawOn\r\nTNM ! _ToSubD _Pause _D=_Yes _Enter\r\nMQ ! _MeshPlane\r\nMW ! _MeshBox\r\nME ! _MeshCylinder _Solid=_No\r\nMR ! _MeshSphere\r\nMT ! _MeshTorus\r\nFZ ! _BackgroundBitmap _Place _Pause _Pause _Grayscale=_No !\r\nFX ! _BackgroundBitmap _Remove !\r\nFC ! _BackgroundBitmap _Move _Pause _Pause !\r\nFV ! _BackgroundBitmap _Scale _Pause _Pause _Pause !\r\nMP '_CPlane _World _Top\r\nZQ ! _MakePeriodic\r\nGHH ! _Mirror _Pause _Z\r\nXQ ! _SubDPlane\r\nXW ! _SubDBox\r\nXE ! _SubDCylinder _Solid=_No\r\nXR ! _SubDSphere\r\nXT ! _SubDTorus\r\nXY ! _MultiPipe\r\nASD ! _InsertPoint\r\nAD ! _InsertEdge _Type=_Loop\r\nAC ! _Crease\r\nRC ! _RemoveCrease\r\nSL ! _Slide\r\nBF ! _Bevel\r\nBR ! _Bridge\r\nGT ! _Reflect\r\nOFF ! _OffsetSubD _Solid=_Yes _Deletelput=_Yes\r\nJS ! _Stitch\r\nQU ! _QuadRemesh\r\nXA _SelectionFilterVertices\r\nXS _SelectionFilterEdges\r\nXD _SelectionFilterFaces\r\nXF _SelectionFilterNone\r\nTG '_SubDFaceEdgeVertexToggle\r\nFH ! _BackgroundBitmap _Visible=_No !\r\nFHH ! _BackgroundBitmap _Visible=_Yes !\r\nWB ! _PackageManager\r\nYH ! _-NamedView Save _Pause _Enter\r\nHY ! _-NamedView _Restore _Pause _Enter\r\nXCV ! _ContinueCurve\r\nDDDD ! _ScalePositions\r\n3DM ! _Rescue3dmFile\r\nSDD ! _LockViewport\r\nET SoftTransform _Enable=_No _Enter\r\nER SoftTransform\r\nName ! _NamedSelections\r\nMFF ! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No _A\r\nDZ ! _Align _Pause _ToCurve\r\nDX ! _Align _Pause _ToLine\r\nDC ! _Align _Pause _ToFitPlane\r\nDV ! _Align _Pause _ToPlane\r\nDVV ! _Align _Pause _ToPlane _3Point\r\nIO NoEcho -Options _C _S _C=_No _Enterend\r\nOI NoEcho -Options _C _S _C=_Yes _Enterend\r\nBMN ! _ShowEnds\r\nOL import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\One Line-2.0.gh\"\r\nEEE ! _ExplodeBlock\r\nKS KeyShotRender\r\nKU KeyShotUpdate\r\nSSX ! _SubDSweep2\r\nSX ! _SubDSweep1\r\nLX ! _SubDLoft\r\nMM ! _MakeSubDFriendly\r\nAV ! _AlignVertices\r\nJJJ ! _Block\r\nFUU CommandPrompt _S _T _Enter\r\nIX ! _Fill\r\nFB ! _BackgroundBitmap _Align _Pause _Pause _Pause _Pause !\r\nMG '_SetDisplayMode _Viewport=_Active _Mode=_Ghosted\r\nBCV ! _DimCurveLength\r\nTE ! _Text\r\nJB NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.2 _Enterend\r\nJM NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=1 _Enterend\r\nJN NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.6 _Enterend\r\nKLL ! _ApplyCrv\r\nWH ! _What\r\nGI ! _GumballAlignment _CPlane\r\nGO ! _GumballAlignment _Object\r\nGP ! _GumballAlignment _World\r\nGY ! _GumballRelocate _Pause _Pause _Enter\r\nST '_SelPolySrf\r\nGF ! _RadiateFind\r\nGTT ! _RemoveSymmetry\r\nYYY ! _Intersect _Pause _SetRedrawOff '_Invert _Split '_SelPt _Enter '_Invert _Delete _SetRedrawOn\r\nRFG ! _Circle _FitPoints _Pause '_SelLast -Rebuild _D=3 _D=Yes _P _Pause _Enter _ExtrudeCrv _Pause _Solid=_No _B=_No _L=_Yes _Output=_SubD 2 _Enter\r\nPOM '_CPlane _Object\r\nDQ ! _Distribute\r\nWX ! _Revolve _Pause _Pause _Pause _Output=_SubD\r\nJPM ! _ClippingPlane\r\nSZ ShowZBuffer\r\nHP ! _HistoryPurge _A\r\nMD ! _Subdivide\r\nTN ! _ToNurbs _D=_Yes\r\nSY '_SelMesh\r\nSU '_SelSubD\r\nBFF !_SubdExpandEdges\r\nDAC DivideAlongCreases\r\nHHM ShowRenderMesh\r\nHM HideRenderMesh\r\nEM ExtractRenderMesh\r\nHF ! _Heightfield\r\nXH ! _SetPerFaceColorByFacePack\r\nXHH ! _RemovePerFaceColors _Pause _Enter\r\nXN ! _Xnurbs\r\nADD ! _Inset\r\nOK import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\Hole array-AT2.0.gh\"\r\nGH2 _NoEcho _SetRedrawOff -Squish _Enter _SplitSeams=_No _Enter  _SelLast -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn\r\nGH1 _NoEcho _SetRedrawOff -Mesh _Pause _D _A _Angle=2 _AspectRatio=1 _Enter _Enter _SelLast  -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn\r\nGH3 _NoEcho _SetRedrawOff -_Layer _F Mesh _Enter _SetRedrawOn\r\nGH4 _NoEcho _SetRedrawOff -_Layer _O Mesh _Enter _SetRedrawOn\r\nTMM ! _Mesh\r\nM2 -Squish _Enter _SplitSeams=_No _Enter\r\nOKK import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\Hole array-AR2.0.gh\"\r\nLKJ import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\FlowAlongSrf-2.0.gh\"\r\nZXM ! _DupMeshEdge\r\nYYYY ! _SplitDisjointMesh\r\nOPS ! _Containers\r\nBVC ! _DimVolume\r\nPP ! _PushPull\r\nYR ! _SplitRefitSurface _CreateBeziers=_Yes _Deletelput=_Yes _Pause _Pause _Degree=5\r\nACC ! _SubDCrease\r\nSTL ShrinkWrap\r\nPMC ! _Hatch\r\nAM '_AutoAlignCPlane _Enabled _Enter\r\nYUU ! _ExtendTrimmedSrf\r\nRH RhinoHair\r\nCZZ ! _Line _Normal\r\nMK ! _ExtractControlPolygon\r\nPMM '_CPlane _World _Top\r\nSF SelectionFilter\r\nGXY ! _Reflect\r\nQUAD ! _QuadRemesh\r\nLL _Box\r\nCH ! _Cylinder\r\nFZZ ! _BackgroundBitmap _Grayscale=_No !\r\nJPL ! _ClippingPlane\r\nDG _Line _Normal _Pause _Pause 0.001 _NoEcho _Plane a '_SelLast 0 10 10 SetRedrawOff _SelLast '_CPlane _Object _Move v '_SelLast 0 200 _CPlane _World _Top _SelNone _SelSmall 0.01 Delete Enter SetRedrawOn\r\nS1 '_SelSubD\r\nYX .X 0\r\nCB circle\r\nAB _ApplyBoxMapping\r\nABB _MatchMapping\r\nS2 '_SelMesh\r\nSQQ '_SelBlockInstance\r\nMA _MatchProperties\r\nPU Purge\r\nVV _-ViewportProperties _Projection _Toggle _Parallel\r\nZ1 '_CPlane\r\nZ2 '_CPlane _3POINT\r\nMB _MeshBox\r\nX1 ! _-SetPt XSet=Yes YSet=No ZSet=No Alignment=World\r\nX2 ! _-SetPt XSet=No YSet=Yes ZSet=No Alignment=World\r\nX3 ! _-SetPt XSet=No YSet=No ZSet=Yes Alignment=World\r\nTC _MatchLayer\r\nS0 _Select _Pause _SelNone _-SelLayer _Pick _SelPrev _Enter _Isolate _SelNone\r\nCCC CloseCrv\r\nLA '_lasso\r\nMWW _MappingWidget\r\nE4 Sun\r\nVVV _-ViewportProperties _Projection _TwoPointPerspective\r\nVVA _PerspectiveAngle\r\nGG _Slide\r\nexx _Silhouette\r\nMJ Area\r\nS4 '_SelDim\r\nNN '_SetDisplayMode _Shaded2\r\nS3 '_SelLight\r\nV1 '_SetDisplayMode _Viewport=_Active _Mode=_Arctic\r\nCD Length\r\nB1 block\r\nB2 blockmanager\r\nSTT SelText\r\nV2 '_SetDisplayMode _Viewport=_Active _Mode=_Diagram\r\nV3 '_SetDisplayMode _Viewport=_Active _Mode=_Ghosted\r\nP0 _DisableClippingPlane\r\nP9 _EnableClippingPlane\r\nCTC ChangeToCurrentLayer\r\nSC SelClippingPlane\r\nS5 '_SelLayer\r\nQ1 '_SetView _Wrold _Top\r\nQ2 '_SetView _Wrold _Left\r\nQ3 '_SetView _Wrold _Front\r\nQ11 '_SetView _Wrold _Perspective\r\nQ22 '_SetView _Wrold _Right\r\nQ33 '_SetView _Wrold _Back\r\nV5 '_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive\r\nV11 '_SetDisplayMode _Viewport=_Active _Mode=_ArcticLines\r\nV4 '_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines\r\nVRI '_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive\r\nVR _vrayRender\r\nRV !_vrayRender Interactive\r\nN '_SetDisplayMode _Viewport=_Active _Mode=_Shaded\r\nESS ! _ExtractLineTypeSegments\r\nESOP EnscapeOpenGeneralSettingsCommand\r\nMC _MergeCoplanarFace\r\nMCC _MergeAllCoplanarFaces\r\nEED _ExtrudeSubD\r\nA1 _Isometric _NE\r\nA2 _Isometric _NW\r\nA3 _Isometric _SE\r\nA4 _Isometric _SW\r\nR1 ! _vrayRender Interactive\r\nNL _Line _Normal _Pause\r\nC2 Crv2View\r\nWS worksession\r\nW1 _selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _save\r\nW2 _selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _save\r\nW3 _selall _ExplodeBlock _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _Purge _save\r\nT1 ! _ToSubD _Pause _D=_Yes _Enter _ExtractControlPolygon\r\nT2 ! _Explode _UnifyMeshNormals _join\r\nY6 ! _Split _Point\r\nOC OrientCameraToSrf\r\nM1 '_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines\r\nE1 EnscapeOpenMaterialEditorCommand\r\nE2 EnscapeOpenAssetLibraryBrowserCommand\r\nE3 EnscapeEnableOrDisableCameraSyncCommand\r\nES EnscapeStartCommand\r\nEOP EnscapeOpenGeneralSettingsCommand\r\nD1 D5LiveSyncStart\r\nD11 D5LiveSyncStart\r\nD33 D5LiveSyncViewSyncOff\r\nD3 D5LiveSyncViewSyncOn\r\n",
+  "updatedAt": "2026-12-02T10:15:32.784Z"
 }
