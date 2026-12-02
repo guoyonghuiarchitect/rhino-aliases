@@ -1,0 +1,4150 @@
+{
+  "schema": 1,
+  "categoryScheme": "rhino8-menu-v1",
+  "source": "Cyber-Arc Rhino Aliases 20261026.txt",
+  "entries": [
+    {
+      "id": "a0",
+      "alias": "YSID",
+      "macro": "ToolbarReset",
+      "separator": " ",
+      "name": "重置工具栏",
+      "category": "自定义与待补充",
+      "description": "重置工具栏（ToolbarReset）",
+      "command": "ToolbarReset"
+    },
+    {
+      "id": "a1",
+      "alias": "YS",
+      "macro": "'_4View ZEA",
+      "separator": " ",
+      "name": "四视图",
+      "category": "视图",
+      "description": "四视图（4View）",
+      "command": "4View"
+    },
+    {
+      "id": "a2",
+      "alias": "V",
+      "macro": "_MaxViewport",
+      "separator": " ",
+      "name": "最大化视口",
+      "category": "视图",
+      "description": "最大化视口（MaxViewport）",
+      "command": "MaxViewport"
+    },
+    {
+      "id": "a3",
+      "alias": "B",
+      "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Wireframe",
+      "separator": " ",
+      "name": "视口显示模式",
+      "category": "未列入菜单",
+      "description": "视口显示模式（SetDisplayMode）",
+      "command": "SetDisplayMode"
+    },
+    {
+      "id": "a4",
+      "alias": "N1",
+      "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Shaded1",
+      "separator": " ",
+      "name": "视口显示模式",
+      "category": "未列入菜单",
+      "description": "视口显示模式（SetDisplayMode）",
+      "command": "SetDisplayMode"
+    },
+    {
+      "id": "a5",
+      "alias": "M",
+      "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Rendered",
+      "separator": " ",
+      "name": "视口显示模式",
+      "category": "未列入菜单",
+      "description": "视口显示模式（SetDisplayMode）",
+      "command": "SetDisplayMode"
+    },
+    {
+      "id": "a6",
+      "alias": "GU",
+      "macro": "! _Gumball _Toggle",
+      "separator": " ",
+      "name": "操作轴",
+      "category": "未列入菜单",
+      "description": "操作轴（Gumball）",
+      "command": "Gumball"
+    },
+    {
+      "id": "a7",
+      "alias": "HI",
+      "macro": "! _History _Record _Enter",
+      "separator": " ",
+      "name": "历史记录",
+      "category": "未列入菜单",
+      "description": "历史记录（History）",
+      "command": "History"
+    },
+    {
+      "id": "a8",
+      "alias": "EX",
+      "macro": "! _ExtractSrf",
+      "separator": " ",
+      "name": "提取曲面",
+      "category": "实体",
+      "description": "提取曲面（ExtractSrf）",
+      "command": "ExtractSrf"
+    },
+    {
+      "id": "a9",
+      "alias": "K",
+      "macro": "'_Zoom",
+      "separator": " ",
+      "name": "缩放视图",
+      "category": "视图",
+      "description": "缩放视图（Zoom）",
+      "command": "Zoom"
+    },
+    {
+      "id": "a10",
+      "alias": "KK",
+      "macro": "'_Zoom _Selected",
+      "separator": " ",
+      "name": "缩放视图",
+      "category": "视图",
+      "description": "缩放视图（Zoom）",
+      "command": "Zoom"
+    },
+    {
+      "id": "a11",
+      "alias": "SE",
+      "macro": "'_SelCrv",
+      "separator": " ",
+      "name": "选择曲线",
+      "category": "编辑",
+      "description": "选择曲线（SelCrv）",
+      "command": "SelCrv"
+    },
+    {
+      "id": "a12",
+      "alias": "SW",
+      "macro": "'_SelPt",
+      "separator": " ",
+      "name": "选择点",
+      "category": "编辑",
+      "description": "选择点（SelPt）",
+      "command": "SelPt"
+    },
+    {
+      "id": "a13",
+      "alias": "SR",
+      "macro": "'_SelSrf",
+      "separator": " ",
+      "name": "选择曲面",
+      "category": "编辑",
+      "description": "选择曲面（SelSrf）",
+      "command": "SelSrf"
+    },
+    {
+      "id": "a14",
+      "alias": "SQ",
+      "macro": "! _SelDup",
+      "separator": " ",
+      "name": "选择重复对象",
+      "category": "编辑",
+      "description": "选择重复对象（SelDup）",
+      "command": "SelDup"
+    },
+    {
+      "id": "a15",
+      "alias": "H",
+      "macro": "! _Hide",
+      "separator": " ",
+      "name": "隐藏",
+      "category": "编辑",
+      "description": "隐藏（Hide）",
+      "command": "Hide"
+    },
+    {
+      "id": "a16",
+      "alias": "HH",
+      "macro": "! _Show",
+      "separator": " ",
+      "name": "显示",
+      "category": "编辑",
+      "description": "显示（Show）",
+      "command": "Show"
+    },
+    {
+      "id": "a17",
+      "alias": "HJ",
+      "macro": "'_Invert",
+      "separator": " ",
+      "name": "反选",
+      "category": "编辑",
+      "description": "反选（Invert）",
+      "command": "Invert"
+    },
+    {
+      "id": "a18",
+      "alias": "HHH",
+      "macro": "! _ShowSelected",
+      "separator": " ",
+      "name": "显示选定对象",
+      "category": "编辑",
+      "description": "显示选定对象（ShowSelected）",
+      "command": "ShowSelected"
+    },
+    {
+      "id": "a19",
+      "alias": "PO",
+      "macro": "! _Points",
+      "separator": " ",
+      "name": "控制点",
+      "category": "曲线",
+      "description": "控制点（Points）",
+      "command": "Points"
+    },
+    {
+      "id": "a20",
+      "alias": "CV",
+      "macro": "! _Curve",
+      "separator": " ",
+      "name": "控制点曲线",
+      "category": "曲线",
+      "description": "控制点曲线（Curve）",
+      "command": "Curve"
+    },
+    {
+      "id": "a21",
+      "alias": "XC",
+      "macro": "! _Polyline",
+      "separator": " ",
+      "name": "多段线",
+      "category": "曲线",
+      "description": "多段线（Polyline）",
+      "command": "Polyline"
+    },
+    {
+      "id": "a22",
+      "alias": "CC",
+      "macro": "! _Line _BothSides",
+      "separator": " ",
+      "name": "直线",
+      "category": "曲线",
+      "description": "直线（Line）",
+      "command": "Line"
+    },
+    {
+      "id": "a23",
+      "alias": "CVV",
+      "macro": "! _InterpCrv",
+      "separator": " ",
+      "name": "插值曲线",
+      "category": "曲线",
+      "description": "插值曲线（InterpCrv）",
+      "command": "InterpCrv"
+    },
+    {
+      "id": "a24",
+      "alias": "CVVV",
+      "macro": "! _InterpcrvOnSrf",
+      "separator": " ",
+      "name": "曲面插值曲线",
+      "category": "曲线",
+      "description": "曲面插值曲线（InterpcrvOnSrf）",
+      "command": "InterpcrvOnSrf"
+    },
+    {
+      "id": "a25",
+      "alias": "FU",
+      "macro": "fullscreen",
+      "separator": " ",
+      "name": "全屏",
+      "category": "未列入菜单",
+      "description": "全屏（Fullscreen）",
+      "command": "fullscreen"
+    },
+    {
+      "id": "a26",
+      "alias": "OP",
+      "macro": "! _Options",
+      "separator": " ",
+      "name": "选项",
+      "category": "工具",
+      "description": "选项（Options）",
+      "command": "Options"
+    },
+    {
+      "id": "a27",
+      "alias": "CF",
+      "macro": "! _Divide _Pause _Length",
+      "separator": " ",
+      "name": "等分曲线",
+      "category": "曲线",
+      "description": "等分曲线（Divide）",
+      "command": "Divide"
+    },
+    {
+      "id": "a28",
+      "alias": "CG",
+      "macro": "! _Divide",
+      "separator": " ",
+      "name": "等分曲线",
+      "category": "曲线",
+      "description": "等分曲线（Divide）",
+      "command": "Divide"
+    },
+    {
+      "id": "a29",
+      "alias": "VF",
+      "macro": "! _Helix",
+      "separator": " ",
+      "name": "螺旋线",
+      "category": "曲线",
+      "description": "螺旋线（Helix）",
+      "command": "Helix"
+    },
+    {
+      "id": "a30",
+      "alias": "VG",
+      "macro": "! _Spiral",
+      "separator": " ",
+      "name": "平面螺旋线",
+      "category": "曲线",
+      "description": "平面螺旋线（Spiral）",
+      "command": "Spiral"
+    },
+    {
+      "id": "a31",
+      "alias": "SD",
+      "macro": "! _Lock",
+      "separator": " ",
+      "name": "锁定",
+      "category": "编辑",
+      "description": "锁定（Lock）",
+      "command": "Lock"
+    },
+    {
+      "id": "a32",
+      "alias": "DS",
+      "macro": "! _Unlock",
+      "separator": " ",
+      "name": "解锁",
+      "category": "编辑",
+      "description": "解锁（Unlock）",
+      "command": "Unlock"
+    },
+    {
+      "id": "a33",
+      "alias": "CU",
+      "macro": "! _Circle",
+      "separator": " ",
+      "name": "圆",
+      "category": "曲线",
+      "description": "圆（Circle）",
+      "command": "Circle"
+    },
+    {
+      "id": "a34",
+      "alias": "VC",
+      "macro": "! _Pipe _Pause _Cap=_No _Thick=_No",
+      "separator": " ",
+      "name": "圆管",
+      "category": "实体",
+      "description": "圆管（Pipe）",
+      "command": "Pipe"
+    },
+    {
+      "id": "a35",
+      "alias": "CVB",
+      "macro": "! _TweenCurves",
+      "separator": " ",
+      "name": "中间曲线",
+      "category": "曲线",
+      "description": "中间曲线（TweenCurves）",
+      "command": "TweenCurves"
+    },
+    {
+      "id": "a36",
+      "alias": "CI",
+      "macro": "! _Ellipse",
+      "separator": " ",
+      "name": "椭圆",
+      "category": "曲线",
+      "description": "椭圆（Ellipse）",
+      "command": "Ellipse"
+    },
+    {
+      "id": "a37",
+      "alias": "CO",
+      "macro": "! _Sphere",
+      "separator": " ",
+      "name": "球体",
+      "category": "实体",
+      "description": "球体（Sphere）",
+      "command": "Sphere"
+    },
+    {
+      "id": "a38",
+      "alias": "CP",
+      "macro": "! _Ellipsoid",
+      "separator": " ",
+      "name": "椭球体",
+      "category": "实体",
+      "description": "椭球体（Ellipsoid）",
+      "command": "Ellipsoid"
+    },
+    {
+      "id": "a39",
+      "alias": "CJ",
+      "macro": "! _Rectangle",
+      "separator": " ",
+      "name": "矩形",
+      "category": "曲线",
+      "description": "矩形（Rectangle）",
+      "command": "Rectangle"
+    },
+    {
+      "id": "a40",
+      "alias": "CK",
+      "macro": "! _Polygon _Mode=_Inscribed",
+      "separator": " ",
+      "name": "多边形",
+      "category": "曲线",
+      "description": "多边形（Polygon）",
+      "command": "Polygon"
+    },
+    {
+      "id": "a41",
+      "alias": "CL",
+      "macro": "! _Box",
+      "separator": " ",
+      "name": "长方体",
+      "category": "实体",
+      "description": "长方体（Box）",
+      "command": "Box"
+    },
+    {
+      "id": "a42",
+      "alias": "D",
+      "macro": "! _Scale1D",
+      "separator": " ",
+      "name": "单向缩放",
+      "category": "变换",
+      "description": "单向缩放（Scale1D）",
+      "command": "Scale1D"
+    },
+    {
+      "id": "a43",
+      "alias": "DD",
+      "macro": "! _Scale2D",
+      "separator": " ",
+      "name": "二维缩放",
+      "category": "变换",
+      "description": "二维缩放（Scale2D）",
+      "command": "Scale2D"
+    },
+    {
+      "id": "a44",
+      "alias": "DDD",
+      "macro": "! _Scale",
+      "separator": " ",
+      "name": "三维缩放",
+      "category": "变换",
+      "description": "三维缩放（Scale）",
+      "command": "Scale"
+    },
+    {
+      "id": "a45",
+      "alias": "S",
+      "macro": "! _Sweep1",
+      "separator": " ",
+      "name": "单轨扫掠",
+      "category": "曲面",
+      "description": "单轨扫掠（Sweep1）",
+      "command": "Sweep1"
+    },
+    {
+      "id": "a46",
+      "alias": "SS",
+      "macro": "! _Sweep2",
+      "separator": " ",
+      "name": "双轨扫掠",
+      "category": "曲面",
+      "description": "双轨扫掠（Sweep2）",
+      "command": "Sweep2"
+    },
+    {
+      "id": "a47",
+      "alias": "W",
+      "macro": "! _Revolve _Pause _Pause _Pause  _Output=_Surface",
+      "separator": " ",
+      "name": "旋转曲面",
+      "category": "曲面",
+      "description": "旋转曲面（Revolve）",
+      "command": "Revolve"
+    },
+    {
+      "id": "a48",
+      "alias": "L",
+      "macro": "! _Loft",
+      "separator": " ",
+      "name": "放样",
+      "category": "曲面",
+      "description": "放样（Loft）",
+      "command": "Loft"
+    },
+    {
+      "id": "a49",
+      "alias": "ZZ",
+      "macro": "! _Move",
+      "separator": " ",
+      "name": "移动",
+      "category": "变换",
+      "description": "移动（Move）",
+      "command": "Move"
+    },
+    {
+      "id": "a50",
+      "alias": "O",
+      "macro": "! _BooleanSplit",
+      "separator": " ",
+      "name": "布尔分割",
+      "category": "实体",
+      "description": "布尔分割（BooleanSplit）",
+      "command": "BooleanSplit"
+    },
+    {
+      "id": "a51",
+      "alias": "P",
+      "macro": "! _Patch",
+      "separator": " ",
+      "name": "嵌面",
+      "category": "曲面",
+      "description": "嵌面（Patch）",
+      "command": "Patch"
+    },
+    {
+      "id": "a52",
+      "alias": "U",
+      "macro": "! _Blend",
+      "separator": " ",
+      "name": "混接",
+      "category": "未列入菜单",
+      "description": "混接（Blend）",
+      "command": "Blend"
+    },
+    {
+      "id": "a53",
+      "alias": "I",
+      "macro": "! _PlanarSrf",
+      "separator": " ",
+      "name": "平面曲面",
+      "category": "曲面",
+      "description": "平面曲面（PlanarSrf）",
+      "command": "PlanarSrf"
+    },
+    {
+      "id": "a54",
+      "alias": "J",
+      "macro": "! _Join",
+      "separator": " ",
+      "name": "组合",
+      "category": "编辑",
+      "description": "组合（Join）",
+      "command": "Join"
+    },
+    {
+      "id": "a55",
+      "alias": "E",
+      "macro": "! _Explode",
+      "separator": " ",
+      "name": "炸开",
+      "category": "编辑",
+      "description": "炸开（Explode）",
+      "command": "Explode"
+    },
+    {
+      "id": "a56",
+      "alias": "Y",
+      "macro": "! _Split",
+      "separator": " ",
+      "name": "分割",
+      "category": "编辑",
+      "description": "分割（Split）",
+      "command": "Split"
+    },
+    {
+      "id": "a57",
+      "alias": "T",
+      "macro": "! _Trim",
+      "separator": " ",
+      "name": "修剪",
+      "category": "编辑",
+      "description": "修剪（Trim）",
+      "command": "Trim"
+    },
+    {
+      "id": "a58",
+      "alias": "F",
+      "macro": "! _FilletEdge _Pause _P=_Yes",
+      "separator": " ",
+      "name": "边缘圆角",
+      "category": "实体",
+      "description": "边缘圆角（FilletEdge）",
+      "command": "FilletEdge"
+    },
+    {
+      "id": "a59",
+      "alias": "G",
+      "macro": "! _Mirror _Copy=_Yes",
+      "separator": " ",
+      "name": "镜像",
+      "category": "变换",
+      "description": "镜像（Mirror）",
+      "command": "Mirror"
+    },
+    {
+      "id": "a60",
+      "alias": "R",
+      "macro": "! _Rebuild",
+      "separator": " ",
+      "name": "重建",
+      "category": "编辑",
+      "description": "重建（Rebuild）",
+      "command": "Rebuild"
+    },
+    {
+      "id": "a61",
+      "alias": "XX",
+      "macro": "! _Rotate",
+      "separator": " ",
+      "name": "旋转",
+      "category": "变换",
+      "description": "旋转（Rotate）",
+      "command": "Rotate"
+    },
+    {
+      "id": "a62",
+      "alias": "BL",
+      "macro": "! _BlendSrf",
+      "separator": " ",
+      "name": "混接曲面",
+      "category": "曲面",
+      "description": "混接曲面（BlendSrf）",
+      "command": "BlendSrf"
+    },
+    {
+      "id": "a63",
+      "alias": "FG",
+      "macro": "_ExtrudeCrv",
+      "separator": " ",
+      "name": "挤出曲线",
+      "category": "实体",
+      "description": "挤出曲线（ExtrudeCrv）",
+      "command": "ExtrudeCrv"
+    },
+    {
+      "id": "a64",
+      "alias": "X",
+      "macro": "! _SetPt",
+      "separator": " ",
+      "name": "设置点坐标",
+      "category": "变换",
+      "description": "设置点坐标（SetPt）",
+      "command": "SetPt"
+    },
+    {
+      "id": "a65",
+      "alias": "WW",
+      "macro": "! _RailRevolve _S",
+      "separator": " ",
+      "name": "沿轨旋转",
+      "category": "曲面",
+      "description": "沿轨旋转（RailRevolve）",
+      "command": "RailRevolve"
+    },
+    {
+      "id": "a66",
+      "alias": "VB",
+      "macro": "! _Flip",
+      "separator": " ",
+      "name": "翻转",
+      "category": "未列入菜单",
+      "description": "翻转（Flip）",
+      "command": "Flip"
+    },
+    {
+      "id": "a67",
+      "alias": "FF",
+      "macro": "! _BlendEdge _Pause _P=_Yes",
+      "separator": " ",
+      "name": "混接边缘",
+      "category": "实体",
+      "description": "混接边缘（BlendEdge）",
+      "command": "BlendEdge"
+    },
+    {
+      "id": "a68",
+      "alias": "A",
+      "macro": "! _Project",
+      "separator": " ",
+      "name": "投影",
+      "category": "曲线",
+      "description": "投影（Project）",
+      "command": "Project"
+    },
+    {
+      "id": "a69",
+      "alias": "FFF",
+      "macro": "! _FilletSrf",
+      "separator": " ",
+      "name": "曲面圆角",
+      "category": "曲面",
+      "description": "曲面圆角（FilletSrf）",
+      "command": "FilletSrf"
+    },
+    {
+      "id": "a70",
+      "alias": "Q",
+      "macro": "! _Offset _",
+      "separator": " ",
+      "name": "偏移曲线",
+      "category": "曲线",
+      "description": "偏移曲线（Offset）",
+      "command": "Offset"
+    },
+    {
+      "id": "a71",
+      "alias": "QQ",
+      "macro": "! _OffsetSrf",
+      "separator": " ",
+      "name": "偏移曲面",
+      "category": "实体",
+      "description": "偏移曲面（OffsetSrf）",
+      "command": "OffsetSrf"
+    },
+    {
+      "id": "a72",
+      "alias": "UU",
+      "macro": "! _BlendCrv",
+      "separator": " ",
+      "name": "混接曲线",
+      "category": "曲线",
+      "description": "混接曲线（BlendCrv）",
+      "command": "BlendCrv"
+    },
+    {
+      "id": "a73",
+      "alias": "JJ",
+      "macro": "! _Group",
+      "separator": " ",
+      "name": "群组",
+      "category": "编辑",
+      "description": "群组（Group）",
+      "command": "Group"
+    },
+    {
+      "id": "a74",
+      "alias": "EE",
+      "macro": "! _Ungroup",
+      "separator": " ",
+      "name": "解组",
+      "category": "编辑",
+      "description": "解组（Ungroup）",
+      "command": "Ungroup"
+    },
+    {
+      "id": "a75",
+      "alias": "YY",
+      "macro": "! _SplitEdge",
+      "separator": " ",
+      "name": "分割边缘",
+      "category": "未列入菜单",
+      "description": "分割边缘（SplitEdge）",
+      "command": "SplitEdge"
+    },
+    {
+      "id": "a76",
+      "alias": "TT",
+      "macro": "! _MergeEdge",
+      "separator": " ",
+      "name": "合并边缘",
+      "category": "曲面",
+      "description": "合并边缘（MergeEdge）",
+      "command": "MergeEdge"
+    },
+    {
+      "id": "a77",
+      "alias": "BM",
+      "macro": "! _DraftAngleAnalysis",
+      "separator": " ",
+      "name": "拔模角分析",
+      "category": "分析",
+      "description": "拔模角分析（DraftAngleAnalysis）",
+      "command": "DraftAngleAnalysis"
+    },
+    {
+      "id": "a78",
+      "alias": "BN",
+      "macro": "! _Zebra",
+      "separator": " ",
+      "name": "斑马纹分析",
+      "category": "分析",
+      "description": "斑马纹分析（Zebra）",
+      "command": "Zebra"
+    },
+    {
+      "id": "a79",
+      "alias": "YU",
+      "macro": "! _ExtendSrf",
+      "separator": " ",
+      "name": "延伸曲面",
+      "category": "曲面",
+      "description": "延伸曲面（ExtendSrf）",
+      "command": "ExtendSrf"
+    },
+    {
+      "id": "a80",
+      "alias": "YK",
+      "macro": "! _SrfSeam",
+      "separator": " ",
+      "name": "曲面接缝",
+      "category": "曲面",
+      "description": "曲面接缝（SrfSeam）",
+      "command": "SrfSeam"
+    },
+    {
+      "id": "a81",
+      "alias": "SH",
+      "macro": "! _ShrinkTrimmedSrfToEdge",
+      "separator": " ",
+      "name": "收缩修剪曲面",
+      "category": "未列入菜单",
+      "description": "收缩修剪曲面（ShrinkTrimmedSrfToEdge）",
+      "command": "ShrinkTrimmedSrfToEdge"
+    },
+    {
+      "id": "a82",
+      "alias": "BK",
+      "macro": "! _MatchSrf",
+      "separator": " ",
+      "name": "匹配曲面",
+      "category": "曲面",
+      "description": "匹配曲面（MatchSrf）",
+      "command": "MatchSrf"
+    },
+    {
+      "id": "a83",
+      "alias": "BJ",
+      "macro": "! _MergeSrf",
+      "separator": " ",
+      "name": "合并曲面",
+      "category": "曲面",
+      "description": "合并曲面（MergeSrf）",
+      "command": "MergeSrf"
+    },
+    {
+      "id": "a84",
+      "alias": "DF",
+      "macro": "! _Fillet _Dynamic=_Yes",
+      "separator": " ",
+      "name": "曲线圆角",
+      "category": "曲线",
+      "description": "曲线圆角（Fillet）",
+      "command": "Fillet"
+    },
+    {
+      "id": "a85",
+      "alias": "BZ",
+      "macro": "! _Dim",
+      "separator": " ",
+      "name": "线性标注",
+      "category": "制图",
+      "description": "线性标注（Dim）",
+      "command": "Dim"
+    },
+    {
+      "id": "a86",
+      "alias": "FGG",
+      "macro": "_ExtrudeSrf",
+      "separator": " ",
+      "name": "挤出曲面",
+      "category": "实体",
+      "description": "挤出曲面（ExtrudeSrf）",
+      "command": "ExtrudeSrf"
+    },
+    {
+      "id": "a87",
+      "alias": "AS",
+      "macro": "! _InsertKnot",
+      "separator": " ",
+      "name": "插入节点",
+      "category": "编辑",
+      "description": "插入节点（InsertKnot）",
+      "command": "InsertKnot"
+    },
+    {
+      "id": "a88",
+      "alias": "SA",
+      "macro": "! _RemoveKnot",
+      "separator": " ",
+      "name": "移除节点",
+      "category": "编辑",
+      "description": "移除节点（RemoveKnot）",
+      "command": "RemoveKnot"
+    },
+    {
+      "id": "a89",
+      "alias": "ZX",
+      "macro": "! _DupEdge",
+      "separator": " ",
+      "name": "复制边缘",
+      "category": "曲线",
+      "description": "复制边缘（DupEdge）",
+      "command": "DupEdge"
+    },
+    {
+      "id": "a90",
+      "alias": "NM",
+      "macro": "! _Intersect",
+      "separator": " ",
+      "name": "交线",
+      "category": "曲线",
+      "description": "交线（Intersect）",
+      "command": "Intersect"
+    },
+    {
+      "id": "a91",
+      "alias": "AR",
+      "macro": "! _ArrayPolar",
+      "separator": " ",
+      "name": "环形阵列",
+      "category": "变换",
+      "description": "环形阵列（ArrayPolar）",
+      "command": "ArrayPolar"
+    },
+    {
+      "id": "a92",
+      "alias": "AT",
+      "macro": "! _Array",
+      "separator": " ",
+      "name": "矩形阵列",
+      "category": "变换",
+      "description": "矩形阵列（Array）",
+      "command": "Array"
+    },
+    {
+      "id": "a93",
+      "alias": "PL",
+      "macro": "! _Plane",
+      "separator": " ",
+      "name": "平面",
+      "category": "曲面",
+      "description": "平面（Plane）",
+      "command": "Plane"
+    },
+    {
+      "id": "a94",
+      "alias": "TU",
+      "macro": "! _TurnTable",
+      "separator": " ",
+      "name": "转台",
+      "category": "视图",
+      "description": "转台（TurnTable）",
+      "command": "TurnTable"
+    },
+    {
+      "id": "a95",
+      "alias": "UV",
+      "macro": "'_SelU",
+      "separator": " ",
+      "name": "SelU",
+      "category": "编辑",
+      "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
+      "command": "SelU"
+    },
+    {
+      "id": "a96",
+      "alias": "VU",
+      "macro": "'_SelV",
+      "separator": " ",
+      "name": "SelV",
+      "category": "编辑",
+      "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
+      "command": "SelV"
+    },
+    {
+      "id": "a97",
+      "alias": "YI",
+      "macro": "! _ExtendDynamic _Type=_Natural",
+      "separator": " ",
+      "name": "动态延伸",
+      "category": "未列入菜单",
+      "description": "动态延伸（ExtendDynamic）",
+      "command": "ExtendDynamic"
+    },
+    {
+      "id": "a98",
+      "alias": "RR",
+      "macro": "! _FitCrv",
+      "separator": " ",
+      "name": "拟合曲线",
+      "category": "曲线",
+      "description": "拟合曲线（FitCrv）",
+      "command": "FitCrv"
+    },
+    {
+      "id": "a99",
+      "alias": "RRR",
+      "macro": "! _FitSrf",
+      "separator": " ",
+      "name": "拟合曲面",
+      "category": "曲面",
+      "description": "拟合曲面（FitSrf）",
+      "command": "FitSrf"
+    },
+    {
+      "id": "a100",
+      "alias": "JK",
+      "macro": "! _Cap",
+      "separator": " ",
+      "name": "封闭平面洞",
+      "category": "实体",
+      "description": "封闭平面洞（Cap）",
+      "command": "Cap"
+    },
+    {
+      "id": "a101",
+      "alias": "BKK",
+      "macro": "! _Match",
+      "separator": " ",
+      "name": "匹配曲线",
+      "category": "曲线",
+      "description": "匹配曲线（Match）",
+      "command": "Match"
+    },
+    {
+      "id": "a102",
+      "alias": "OO",
+      "macro": "! _BooleanUnion",
+      "separator": " ",
+      "name": "布尔并集",
+      "category": "实体",
+      "description": "布尔并集（BooleanUnion）",
+      "command": "BooleanUnion"
+    },
+    {
+      "id": "a103",
+      "alias": "BNM",
+      "macro": "_ShowEdges",
+      "separator": " ",
+      "name": "显示边缘",
+      "category": "未列入菜单",
+      "description": "显示边缘（ShowEdges）",
+      "command": "ShowEdges"
+    },
+    {
+      "id": "a104",
+      "alias": "BO",
+      "macro": "! _CageEdit",
+      "separator": " ",
+      "name": "控制体编辑",
+      "category": "变换",
+      "description": "控制体编辑（CageEdit）",
+      "command": "CageEdit"
+    },
+    {
+      "id": "a105",
+      "alias": "ZD",
+      "macro": "! _Make2D",
+      "separator": " ",
+      "name": "二维投影",
+      "category": "制图",
+      "description": "二维投影（Make2D）",
+      "command": "Make2D"
+    },
+    {
+      "id": "a106",
+      "alias": "GH",
+      "macro": "! _Mirror _Pause _Y",
+      "separator": " ",
+      "name": "镜像",
+      "category": "变换",
+      "description": "镜像（Mirror）",
+      "command": "Mirror"
+    },
+    {
+      "id": "a107",
+      "alias": "HG",
+      "macro": "! _Mirror _Pause _X",
+      "separator": " ",
+      "name": "镜像",
+      "category": "变换",
+      "description": "镜像（Mirror）",
+      "command": "Mirror"
+    },
+    {
+      "id": "a108",
+      "alias": "AQ",
+      "macro": "! _Picture",
+      "separator": " ",
+      "name": "图片",
+      "category": "曲面",
+      "description": "图片（Picture）",
+      "command": "Picture"
+    },
+    {
+      "id": "a109",
+      "alias": "YII",
+      "macro": "! _Extend _Enter _Type=_Arc _Pause _ToPoint",
+      "separator": " ",
+      "name": "延伸",
+      "category": "曲线",
+      "description": "延伸（Extend）",
+      "command": "Extend"
+    },
+    {
+      "id": "a110",
+      "alias": "DFF",
+      "macro": "! _FilletCorners",
+      "separator": " ",
+      "name": "多重圆角",
+      "category": "曲线",
+      "description": "多重圆角（FilletCorners）",
+      "command": "FilletCorners"
+    },
+    {
+      "id": "a111",
+      "alias": "AA",
+      "macro": "! _Pull",
+      "separator": " ",
+      "name": "拉回曲线",
+      "category": "曲线",
+      "description": "拉回曲线（Pull）",
+      "command": "Pull"
+    },
+    {
+      "id": "a112",
+      "alias": "ZXX",
+      "macro": "! _ExtractIsoCurve",
+      "separator": " ",
+      "name": "提取等参线",
+      "category": "曲线",
+      "description": "提取等参线（ExtractIsoCurve）",
+      "command": "ExtractIsoCurve"
+    },
+    {
+      "id": "a113",
+      "alias": "KL",
+      "macro": "! _CreateUVCrv",
+      "separator": " ",
+      "name": "创建 UV 曲线",
+      "category": "曲线",
+      "description": "创建 UV 曲线（CreateUVCrv）",
+      "command": "CreateUVCrv"
+    },
+    {
+      "id": "a114",
+      "alias": "LK",
+      "macro": "! _FlowAlongSrf",
+      "separator": " ",
+      "name": "沿曲面流动",
+      "category": "变换",
+      "description": "沿曲面流动（FlowAlongSrf）",
+      "command": "FlowAlongSrf"
+    },
+    {
+      "id": "a115",
+      "alias": "TY",
+      "macro": "! _Untrim _KeepTrimObjects=_No",
+      "separator": " ",
+      "name": "取消修剪",
+      "category": "曲面",
+      "description": "取消修剪（Untrim）",
+      "command": "Untrim"
+    },
+    {
+      "id": "a116",
+      "alias": "WZ",
+      "macro": "! _TextObject",
+      "separator": " ",
+      "name": "文字对象",
+      "category": "实体",
+      "description": "文字对象（TextObject）",
+      "command": "TextObject"
+    },
+    {
+      "id": "a117",
+      "alias": "XXX",
+      "macro": "! _Rotate3D",
+      "separator": " ",
+      "name": "三维旋转",
+      "category": "变换",
+      "description": "三维旋转（Rotate3D）",
+      "command": "Rotate3D"
+    },
+    {
+      "id": "a118",
+      "alias": "BB",
+      "macro": "! _Copy",
+      "separator": " ",
+      "name": "复制",
+      "category": "变换",
+      "description": "复制（Copy）",
+      "command": "Copy"
+    },
+    {
+      "id": "a119",
+      "alias": "DW",
+      "macro": "! _Orient _Pause _S _A _Copy=_Yes",
+      "separator": " ",
+      "name": "定向",
+      "category": "变换",
+      "description": "定向（Orient）",
+      "command": "Orient"
+    },
+    {
+      "id": "a120",
+      "alias": "DWW",
+      "macro": "! _Orient3Pt _Copy=_Yes _S=_Yes",
+      "separator": " ",
+      "name": "三点定向",
+      "category": "变换",
+      "description": "三点定向（Orient3Pt）",
+      "command": "Orient3Pt"
+    },
+    {
+      "id": "a121",
+      "alias": "LKK",
+      "macro": "! _Flow",
+      "separator": " ",
+      "name": "沿曲线流动",
+      "category": "变换",
+      "description": "沿曲线流动（Flow）",
+      "command": "Flow"
+    },
+    {
+      "id": "a122",
+      "alias": "LJF",
+      "macro": "! _Twist",
+      "separator": " ",
+      "name": "扭转",
+      "category": "变换",
+      "description": "扭转（Twist）",
+      "command": "Twist"
+    },
+    {
+      "id": "a123",
+      "alias": "AE",
+      "macro": "! _ArrayCrv",
+      "separator": " ",
+      "name": "沿曲线阵列",
+      "category": "变换",
+      "description": "沿曲线阵列（ArrayCrv）",
+      "command": "ArrayCrv"
+    },
+    {
+      "id": "a124",
+      "alias": "UVN",
+      "macro": "! _MoveUVN",
+      "separator": " ",
+      "name": "沿 UVN 移动",
+      "category": "变换",
+      "description": "沿 UVN 移动（MoveUVN）",
+      "command": "MoveUVN"
+    },
+    {
+      "id": "a125",
+      "alias": "BX",
+      "macro": "! _DimAligned",
+      "separator": " ",
+      "name": "对齐标注",
+      "category": "制图",
+      "description": "对齐标注（DimAligned）",
+      "command": "DimAligned"
+    },
+    {
+      "id": "a126",
+      "alias": "BC",
+      "macro": "! _DimAngle",
+      "separator": " ",
+      "name": "角度标注",
+      "category": "制图",
+      "description": "角度标注（DimAngle）",
+      "command": "DimAngle"
+    },
+    {
+      "id": "a127",
+      "alias": "WQ",
+      "macro": "! _Bend",
+      "separator": " ",
+      "name": "弯曲",
+      "category": "变换",
+      "description": "弯曲（Bend）",
+      "command": "Bend"
+    },
+    {
+      "id": "a128",
+      "alias": "GR",
+      "macro": "! _Radiate",
+      "separator": " ",
+      "name": "Radiate",
+      "category": "SubD",
+      "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
+      "command": "Radiate"
+    },
+    {
+      "id": "a129",
+      "alias": "DOT",
+      "macro": "! _Dot",
+      "separator": " ",
+      "name": "注解点",
+      "category": "制图",
+      "description": "注解点（Dot）",
+      "command": "Dot"
+    },
+    {
+      "id": "a130",
+      "alias": "YD",
+      "macro": "! _RoundHole",
+      "separator": " ",
+      "name": "圆孔",
+      "category": "实体",
+      "description": "圆孔（RoundHole）",
+      "command": "RoundHole"
+    },
+    {
+      "id": "a131",
+      "alias": "BOO",
+      "macro": "! _BoundingBox",
+      "separator": " ",
+      "name": "包围盒",
+      "category": "分析",
+      "description": "包围盒（BoundingBox）",
+      "command": "BoundingBox"
+    },
+    {
+      "id": "a132",
+      "alias": "YP",
+      "macro": "! _Smash",
+      "separator": " ",
+      "name": "压平",
+      "category": "未列入菜单",
+      "description": "压平（Smash）",
+      "command": "Smash"
+    },
+    {
+      "id": "a133",
+      "alias": "JE",
+      "macro": "! _JoinEdge",
+      "separator": " ",
+      "name": "接合边缘",
+      "category": "未列入菜单",
+      "description": "接合边缘（JoinEdge）",
+      "command": "JoinEdge"
+    },
+    {
+      "id": "a134",
+      "alias": "ZXXX",
+      "macro": "! _ExtractWireframe",
+      "separator": " ",
+      "name": "提取线框",
+      "category": "曲线",
+      "description": "提取线框（ExtractWireframe）",
+      "command": "ExtractWireframe"
+    },
+    {
+      "id": "a135",
+      "alias": "BV",
+      "macro": "! _DimRadius",
+      "separator": " ",
+      "name": "半径标注",
+      "category": "制图",
+      "description": "半径标注（DimRadius）",
+      "command": "DimRadius"
+    },
+    {
+      "id": "a136",
+      "alias": "BVV",
+      "macro": "! _Leader",
+      "separator": " ",
+      "name": "引线",
+      "category": "制图",
+      "description": "引线（Leader）",
+      "command": "Leader"
+    },
+    {
+      "id": "a137",
+      "alias": "UI",
+      "macro": "! _EdgeSrf",
+      "separator": " ",
+      "name": "边缘曲面",
+      "category": "曲面",
+      "description": "边缘曲面（EdgeSrf）",
+      "command": "EdgeSrf"
+    },
+    {
+      "id": "a138",
+      "alias": "JY",
+      "macro": "! _MakeUniform",
+      "separator": " ",
+      "name": "均匀化",
+      "category": "未列入菜单",
+      "description": "均匀化（MakeUniform）",
+      "command": "MakeUniform"
+    },
+    {
+      "id": "a139",
+      "alias": "AQQ",
+      "macro": "_SetObjectDisplayMode",
+      "separator": " ",
+      "name": "对象显示模式",
+      "category": "未列入菜单",
+      "description": "对象显示模式（SetObjectDisplayMode）",
+      "command": "SetObjectDisplayMode"
+    },
+    {
+      "id": "a140",
+      "alias": "DE",
+      "macro": "! _ChangeDegree _Pause _Deformable=_Yes",
+      "separator": " ",
+      "name": "更改阶数",
+      "category": "编辑",
+      "description": "更改阶数（ChangeDegree）",
+      "command": "ChangeDegree"
+    },
+    {
+      "id": "a141",
+      "alias": "WE",
+      "macro": "! _AreaCentroid",
+      "separator": " ",
+      "name": "面积重心",
+      "category": "分析",
+      "description": "面积重心（AreaCentroid）",
+      "command": "AreaCentroid"
+    },
+    {
+      "id": "a142",
+      "alias": "WEE",
+      "macro": "! _VolumeCentroid",
+      "separator": " ",
+      "name": "体积重心",
+      "category": "分析",
+      "description": "体积重心（VolumeCentroid）",
+      "command": "VolumeCentroid"
+    },
+    {
+      "id": "a143",
+      "alias": "QQQ",
+      "macro": "! _VariableOffsetSrf",
+      "separator": " ",
+      "name": "可变偏移曲面",
+      "category": "曲面",
+      "description": "可变偏移曲面（VariableOffsetSrf）",
+      "command": "VariableOffsetSrf"
+    },
+    {
+      "id": "a144",
+      "alias": "YDD",
+      "macro": "! _PlaceHole",
+      "separator": " ",
+      "name": "放置孔",
+      "category": "实体",
+      "description": "放置孔（PlaceHole）",
+      "command": "PlaceHole"
+    },
+    {
+      "id": "a145",
+      "alias": "QW",
+      "macro": "! _OffsetCrvOnSrf",
+      "separator": " ",
+      "name": "曲面上偏移",
+      "category": "曲线",
+      "description": "曲面上偏移（OffsetCrvOnSrf）",
+      "command": "OffsetCrvOnSrf"
+    },
+    {
+      "id": "a146",
+      "alias": "QWW",
+      "macro": "! _Fin",
+      "separator": " ",
+      "name": "鳍状曲面",
+      "category": "曲面",
+      "description": "鳍状曲面（Fin）",
+      "command": "Fin"
+    },
+    {
+      "id": "a147",
+      "alias": "YKK",
+      "macro": "! _CrvSeam",
+      "separator": " ",
+      "name": "曲线接缝",
+      "category": "曲线",
+      "description": "曲线接缝（CrvSeam）",
+      "command": "CrvSeam"
+    },
+    {
+      "id": "a148",
+      "alias": "PLL",
+      "macro": "! _SrfPt",
+      "separator": " ",
+      "name": "角点曲面",
+      "category": "曲面",
+      "description": "角点曲面（SrfPt）",
+      "command": "SrfPt"
+    },
+    {
+      "id": "a149",
+      "alias": "DEL",
+      "macro": "! _RemoveMultiKnot",
+      "separator": " ",
+      "name": "移除多重节点",
+      "category": "未列入菜单",
+      "description": "移除多重节点（RemoveMultiKnot）",
+      "command": "RemoveMultiKnot"
+    },
+    {
+      "id": "a150",
+      "alias": "VBN",
+      "macro": "! _CurvatureGraph",
+      "separator": " ",
+      "name": "曲率图",
+      "category": "分析",
+      "description": "曲率图（CurvatureGraph）",
+      "command": "CurvatureGraph"
+    },
+    {
+      "id": "a151",
+      "alias": "AW",
+      "macro": "! _ArrayLinear",
+      "separator": " ",
+      "name": "线性阵列",
+      "category": "变换",
+      "description": "线性阵列（ArrayLinear）",
+      "command": "ArrayLinear"
+    },
+    {
+      "id": "a152",
+      "alias": "GRA",
+      "macro": "grasshopper",
+      "separator": " ",
+      "name": "Grasshopper",
+      "category": "工具",
+      "description": "Grasshopper（Grasshopper）",
+      "command": "grasshopper"
+    },
+    {
+      "id": "a153",
+      "alias": "RX",
+      "macro": "! _SoftMove",
+      "separator": " ",
+      "name": "软移动",
+      "category": "变换",
+      "description": "软移动（SoftMove）",
+      "command": "SoftMove"
+    },
+    {
+      "id": "a154",
+      "alias": "QX",
+      "macro": "! _Shear",
+      "separator": " ",
+      "name": "剪切变形",
+      "category": "变换",
+      "description": "剪切变形（Shear）",
+      "command": "Shear"
+    },
+    {
+      "id": "a155",
+      "alias": "VBB",
+      "macro": "! _Dir",
+      "separator": " ",
+      "name": "方向",
+      "category": "分析",
+      "description": "方向（Dir）",
+      "command": "Dir"
+    },
+    {
+      "id": "a156",
+      "alias": "PH",
+      "macro": "! _Smooth",
+      "separator": " ",
+      "name": "平滑",
+      "category": "变换",
+      "description": "平滑（Smooth）",
+      "command": "Smooth"
+    },
+    {
+      "id": "a157",
+      "alias": "DJ",
+      "macro": "! _Contour",
+      "separator": " ",
+      "name": "等高线",
+      "category": "曲线",
+      "description": "等高线（Contour）",
+      "command": "Contour"
+    },
+    {
+      "id": "a158",
+      "alias": "RT",
+      "macro": "! _RebuildEdges",
+      "separator": " ",
+      "name": "重建边缘",
+      "category": "未列入菜单",
+      "description": "重建边缘（RebuildEdges）",
+      "command": "RebuildEdges"
+    },
+    {
+      "id": "a159",
+      "alias": "DFFF",
+      "macro": "! _Chamfer",
+      "separator": " ",
+      "name": "曲线倒角",
+      "category": "曲线",
+      "description": "曲线倒角（Chamfer）",
+      "command": "Chamfer"
+    },
+    {
+      "id": "a160",
+      "alias": "XV",
+      "macro": "_Between",
+      "separator": " ",
+      "name": "Between",
+      "category": "自定义与待补充",
+      "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
+      "command": "Between"
+    },
+    {
+      "id": "a161",
+      "alias": "CCV",
+      "macro": "! _CurveThroughPt",
+      "separator": " ",
+      "name": "穿点曲线",
+      "category": "曲线",
+      "description": "穿点曲线（CurveThroughPt）",
+      "command": "CurveThroughPt"
+    },
+    {
+      "id": "a162",
+      "alias": "ERT",
+      "macro": "! _ConvertToSingleSpans _I _B",
+      "separator": " ",
+      "name": "转换单跨曲线",
+      "category": "曲面",
+      "description": "转换单跨曲线（ConvertToSingleSpans）",
+      "command": "ConvertToSingleSpans"
+    },
+    {
+      "id": "a163",
+      "alias": "OOO",
+      "macro": "! _BooleanDifference",
+      "separator": " ",
+      "name": "布尔差集",
+      "category": "实体",
+      "description": "布尔差集（BooleanDifference）",
+      "command": "BooleanDifference"
+    },
+    {
+      "id": "a164",
+      "alias": "KKK",
+      "macro": "_DollyZoom",
+      "separator": " ",
+      "name": "推拉变焦",
+      "category": "视图",
+      "description": "推拉变焦（DollyZoom）",
+      "command": "DollyZoom"
+    },
+    {
+      "id": "a165",
+      "alias": "FFFF",
+      "macro": "! _ChamferEdge _Pause _P=_Yes",
+      "separator": " ",
+      "name": "边缘倒角",
+      "category": "实体",
+      "description": "边缘倒角（ChamferEdge）",
+      "command": "ChamferEdge"
+    },
+    {
+      "id": "a166",
+      "alias": "HO",
+      "macro": "! _HidePt",
+      "separator": " ",
+      "name": "隐藏点",
+      "category": "编辑",
+      "description": "隐藏点（HidePt）",
+      "command": "HidePt"
+    },
+    {
+      "id": "a167",
+      "alias": "HOO",
+      "macro": "! ShowPt",
+      "separator": " ",
+      "name": "显示点",
+      "category": "编辑",
+      "description": "显示点（ShowPt）",
+      "command": "ShowPt"
+    },
+    {
+      "id": "a168",
+      "alias": "HOP",
+      "macro": "! _InvertPt",
+      "separator": " ",
+      "name": "反选点",
+      "category": "编辑",
+      "description": "反选点（InvertPt）",
+      "command": "InvertPt"
+    },
+    {
+      "id": "a169",
+      "alias": "QQQQ",
+      "macro": "! _Shell",
+      "separator": " ",
+      "name": "抽壳",
+      "category": "实体",
+      "description": "抽壳（Shell）",
+      "command": "Shell"
+    },
+    {
+      "id": "a170",
+      "alias": "CZ",
+      "macro": "! _Line _Normal",
+      "separator": " ",
+      "name": "直线",
+      "category": "曲线",
+      "description": "直线（Line）",
+      "command": "Line"
+    },
+    {
+      "id": "a171",
+      "alias": "CUU",
+      "macro": "! _Circle _P _V",
+      "separator": " ",
+      "name": "圆",
+      "category": "曲线",
+      "description": "圆（Circle）",
+      "command": "Circle"
+    },
+    {
+      "id": "a172",
+      "alias": "POO",
+      "macro": "! _CrvStart",
+      "separator": " ",
+      "name": "曲线起点",
+      "category": "曲线",
+      "description": "曲线起点（CrvStart）",
+      "command": "CrvStart"
+    },
+    {
+      "id": "a173",
+      "alias": "LKKK",
+      "macro": "! _Splop",
+      "separator": " ",
+      "name": "贴附",
+      "category": "未列入菜单",
+      "description": "贴附（Splop）",
+      "command": "Splop"
+    },
+    {
+      "id": "a174",
+      "alias": "II",
+      "macro": "! _NetworkSrf",
+      "separator": " ",
+      "name": "网格线曲面",
+      "category": "曲面",
+      "description": "网格线曲面（NetworkSrf）",
+      "command": "NetworkSrf"
+    },
+    {
+      "id": "a175",
+      "alias": "ZXC",
+      "macro": "! _CrvDeviation",
+      "separator": " ",
+      "name": "曲线偏差",
+      "category": "分析",
+      "description": "曲线偏差（CrvDeviation）",
+      "command": "CrvDeviation"
+    },
+    {
+      "id": "a176",
+      "alias": "PM",
+      "macro": "'_CPlane _3Point",
+      "separator": " ",
+      "name": "工作平面",
+      "category": "视图",
+      "description": "工作平面（CPlane）",
+      "command": "CPlane"
+    },
+    {
+      "id": "a177",
+      "alias": "GUU",
+      "macro": "_GumballReset",
+      "separator": " ",
+      "name": "重置操作轴",
+      "category": "未列入菜单",
+      "description": "重置操作轴（GumballReset）",
+      "command": "GumballReset"
+    },
+    {
+      "id": "a178",
+      "alias": "NO",
+      "macro": "Notes",
+      "separator": " ",
+      "name": "备注",
+      "category": "文件",
+      "description": "备注（Notes）",
+      "command": "Notes"
+    },
+    {
+      "id": "a179",
+      "alias": "QA",
+      "macro": "-ViewportProperties _W _R !",
+      "separator": " ",
+      "name": "视口属性",
+      "category": "视图",
+      "description": "视口属性（ViewportProperties）",
+      "command": "ViewportProperties"
+    },
+    {
+      "id": "a180",
+      "alias": "FE",
+      "macro": "! _FilletEdge _Edit",
+      "separator": " ",
+      "name": "边缘圆角",
+      "category": "实体",
+      "description": "边缘圆角（FilletEdge）",
+      "command": "FilletEdge"
+    },
+    {
+      "id": "a181",
+      "alias": "DELL",
+      "macro": "! _RemoveAllNakedMicroEdges",
+      "separator": " ",
+      "name": "移除微小裸边",
+      "category": "未列入菜单",
+      "description": "移除微小裸边（RemoveAllNakedMicroEdges）",
+      "command": "RemoveAllNakedMicroEdges"
+    },
+    {
+      "id": "a182",
+      "alias": "OV",
+      "macro": "! _OneView _Enter",
+      "separator": " ",
+      "name": "单视图",
+      "category": "未列入菜单",
+      "description": "单视图（OneView）",
+      "command": "OneView"
+    },
+    {
+      "id": "a183",
+      "alias": "OVV",
+      "macro": "! _OneView _E _Enter",
+      "separator": " ",
+      "name": "单视图",
+      "category": "未列入菜单",
+      "description": "单视图（OneView）",
+      "command": "OneView"
+    },
+    {
+      "id": "a184",
+      "alias": "VI",
+      "macro": "-ViewCaptureToFile",
+      "separator": " ",
+      "name": "视图截图",
+      "category": "视图",
+      "description": "视图截图（ViewCaptureToFile）",
+      "command": "ViewCaptureToFile"
+    },
+    {
+      "id": "a185",
+      "alias": "ML",
+      "macro": "! _MeshFromLines _Pause _Pause '_SelLast _ToSubD _D=_Yes _Enter",
+      "separator": " ",
+      "name": "从线创建网格",
+      "category": "未列入菜单",
+      "description": "从线创建网格（MeshFromLines）",
+      "command": "MeshFromLines"
+    },
+    {
+      "id": "a186",
+      "alias": "MN",
+      "macro": "! _UnifyMeshNormals",
+      "separator": " ",
+      "name": "统一网格法线",
+      "category": "网格",
+      "description": "统一网格法线（UnifyMeshNormals）",
+      "command": "UnifyMeshNormals"
+    },
+    {
+      "id": "a187",
+      "alias": "MF",
+      "macro": "! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No",
+      "separator": " ",
+      "name": "三维面",
+      "category": "网格",
+      "description": "三维面（3DFace）",
+      "command": "3DFace"
+    },
+    {
+      "id": "a188",
+      "alias": "TM",
+      "macro": "! _ExtractControlPolygon",
+      "separator": " ",
+      "name": "提取控制多边形",
+      "category": "网格",
+      "description": "提取控制多边形（ExtractControlPolygon）",
+      "command": "ExtractControlPolygon"
+    },
+    {
+      "id": "a189",
+      "alias": "TNN",
+      "macro": "! _ToNurbs _Pause _D=_Yes _Enter _Undo _SetRedrawOff -Layer _O TN-SubD _Enter -ChangeLayer _N TN-SubD _Copy _Pause _InPlace  _ChangeToCurrentLayer -Layer _F TN-SubD _Enter _ToNurbs _Pause _D=_Yes _Enter _SetRedrawOn",
+      "separator": " ",
+      "name": "转换为 NURBS",
+      "category": "未列入菜单",
+      "description": "转换为 NURBS（ToNurbs）",
+      "command": "ToNurbs"
+    },
+    {
+      "id": "a190",
+      "alias": "MDD",
+      "macro": "! _Subdivide _Pause _NoEcho _Undo _SetRedrawOff -Layer _O MD-SudD _Enter -ChangeLayer _N MD-SudD _Copy _Pause _InPlace _Subdivide _Pause Enter _ChangeToCurrentLayer -Layer _F MD-SudD _Enter _SetRedrawOn",
+      "separator": " ",
+      "name": "细分",
+      "category": "自定义与待补充",
+      "description": "细分（Subdivide）",
+      "command": "Subdivide"
+    },
+    {
+      "id": "a191",
+      "alias": "TNM",
+      "macro": "! _ToSubD _Pause _D=_Yes _Enter",
+      "separator": " ",
+      "name": "转换为 SubD",
+      "category": "SubD",
+      "description": "转换为 SubD（ToSubD）",
+      "command": "ToSubD"
+    },
+    {
+      "id": "a192",
+      "alias": "MQ",
+      "macro": "! _MeshPlane",
+      "separator": " ",
+      "name": "网格平面",
+      "category": "网格",
+      "description": "网格平面（MeshPlane）",
+      "command": "MeshPlane"
+    },
+    {
+      "id": "a193",
+      "alias": "MW",
+      "macro": "! _MeshBox",
+      "separator": " ",
+      "name": "网格方体",
+      "category": "网格",
+      "description": "网格方体（MeshBox）",
+      "command": "MeshBox"
+    },
+    {
+      "id": "a194",
+      "alias": "ME",
+      "macro": "! _MeshCylinder _Solid=_No",
+      "separator": " ",
+      "name": "网格圆柱",
+      "category": "网格",
+      "description": "网格圆柱（MeshCylinder）",
+      "command": "MeshCylinder"
+    },
+    {
+      "id": "a195",
+      "alias": "MR",
+      "macro": "! _MeshSphere",
+      "separator": " ",
+      "name": "网格球体",
+      "category": "网格",
+      "description": "网格球体（MeshSphere）",
+      "command": "MeshSphere"
+    },
+    {
+      "id": "a196",
+      "alias": "MT",
+      "macro": "! _MeshTorus",
+      "separator": " ",
+      "name": "网格圆环",
+      "category": "网格",
+      "description": "网格圆环（MeshTorus）",
+      "command": "MeshTorus"
+    },
+    {
+      "id": "a197",
+      "alias": "FZ",
+      "macro": "! _BackgroundBitmap _Place _Pause _Pause _Grayscale=_No !",
+      "separator": " ",
+      "name": "背景位图",
+      "category": "视图",
+      "description": "背景位图（BackgroundBitmap）",
+      "command": "BackgroundBitmap"
+    },
+    {
+      "id": "a198",
+      "alias": "FX",
+      "macro": "! _BackgroundBitmap _Remove !",
+      "separator": " ",
+      "name": "背景位图",
+      "category": "视图",
+      "description": "背景位图（BackgroundBitmap）",
+      "command": "BackgroundBitmap"
+    },
+    {
+      "id": "a199",
+      "alias": "FC",
+      "macro": "! _BackgroundBitmap _Move _Pause _Pause !",
+      "separator": " ",
+      "name": "背景位图",
+      "category": "视图",
+      "description": "背景位图（BackgroundBitmap）",
+      "command": "BackgroundBitmap"
+    },
+    {
+      "id": "a200",
+      "alias": "FV",
+      "macro": "! _BackgroundBitmap _Scale _Pause _Pause _Pause !",
+      "separator": " ",
+      "name": "背景位图",
+      "category": "视图",
+      "description": "背景位图（BackgroundBitmap）",
+      "command": "BackgroundBitmap"
+    },
+    {
+      "id": "a201",
+      "alias": "MP",
+      "macro": "'_CPlane _World _Top",
+      "separator": " ",
+      "name": "工作平面",
+      "category": "视图",
+      "description": "工作平面（CPlane）",
+      "command": "CPlane"
+    },
+    {
+      "id": "a202",
+      "alias": "ZQ",
+      "macro": "! _MakePeriodic",
+      "separator": " ",
+      "name": "周期化",
+      "category": "编辑",
+      "description": "周期化（MakePeriodic）",
+      "command": "MakePeriodic"
+    },
+    {
+      "id": "a203",
+      "alias": "GHH",
+      "macro": "! _Mirror _Pause _Z",
+      "separator": " ",
+      "name": "镜像",
+      "category": "变换",
+      "description": "镜像（Mirror）",
+      "command": "Mirror"
+    },
+    {
+      "id": "a204",
+      "alias": "XQ",
+      "macro": "! _SubDPlane",
+      "separator": " ",
+      "name": "SubD 平面",
+      "category": "SubD",
+      "description": "SubD 平面（SubDPlane）",
+      "command": "SubDPlane"
+    },
+    {
+      "id": "a205",
+      "alias": "XW",
+      "macro": "! _SubDBox",
+      "separator": " ",
+      "name": "SubD 方体",
+      "category": "SubD",
+      "description": "SubD 方体（SubDBox）",
+      "command": "SubDBox"
+    },
+    {
+      "id": "a206",
+      "alias": "XE",
+      "macro": "! _SubDCylinder _Solid=_No",
+      "separator": " ",
+      "name": "SubD 圆柱",
+      "category": "SubD",
+      "description": "SubD 圆柱（SubDCylinder）",
+      "command": "SubDCylinder"
+    },
+    {
+      "id": "a207",
+      "alias": "XR",
+      "macro": "! _SubDSphere",
+      "separator": " ",
+      "name": "SubD 球体",
+      "category": "SubD",
+      "description": "SubD 球体（SubDSphere）",
+      "command": "SubDSphere"
+    },
+    {
+      "id": "a208",
+      "alias": "XT",
+      "macro": "! _SubDTorus",
+      "separator": " ",
+      "name": "SubD 圆环",
+      "category": "SubD",
+      "description": "SubD 圆环（SubDTorus）",
+      "command": "SubDTorus"
+    },
+    {
+      "id": "a209",
+      "alias": "XY",
+      "macro": "! _MultiPipe",
+      "separator": " ",
+      "name": "多管连接",
+      "category": "SubD",
+      "description": "多管连接（MultiPipe）",
+      "command": "MultiPipe"
+    },
+    {
+      "id": "a210",
+      "alias": "ASD",
+      "macro": "! _InsertPoint",
+      "separator": " ",
+      "name": "插入点",
+      "category": "SubD",
+      "description": "插入点（InsertPoint）",
+      "command": "InsertPoint"
+    },
+    {
+      "id": "a211",
+      "alias": "AD",
+      "macro": "! _InsertEdge _Type=_Loop",
+      "separator": " ",
+      "name": "插入边",
+      "category": "SubD",
+      "description": "插入边（InsertEdge）",
+      "command": "InsertEdge"
+    },
+    {
+      "id": "a212",
+      "alias": "AC",
+      "macro": "! _Crease",
+      "separator": " ",
+      "name": "锐边",
+      "category": "SubD",
+      "description": "锐边（Crease）",
+      "command": "Crease"
+    },
+    {
+      "id": "a213",
+      "alias": "RC",
+      "macro": "! _RemoveCrease",
+      "separator": " ",
+      "name": "移除锐边",
+      "category": "SubD",
+      "description": "移除锐边（RemoveCrease）",
+      "command": "RemoveCrease"
+    },
+    {
+      "id": "a214",
+      "alias": "SL",
+      "macro": "! _Slide",
+      "separator": " ",
+      "name": "滑动",
+      "category": "SubD",
+      "description": "滑动（Slide）",
+      "command": "Slide"
+    },
+    {
+      "id": "a215",
+      "alias": "BF",
+      "macro": "! _Bevel",
+      "separator": " ",
+      "name": "倒角",
+      "category": "网格",
+      "description": "倒角（Bevel）",
+      "command": "Bevel"
+    },
+    {
+      "id": "a216",
+      "alias": "BR",
+      "macro": "! _Bridge",
+      "separator": " ",
+      "name": "桥接",
+      "category": "未列入菜单",
+      "description": "桥接（Bridge）",
+      "command": "Bridge"
+    },
+    {
+      "id": "a217",
+      "alias": "GT",
+      "macro": "! _Reflect",
+      "separator": " ",
+      "name": "镜像对称",
+      "category": "SubD",
+      "description": "镜像对称（Reflect）",
+      "command": "Reflect"
+    },
+    {
+      "id": "a218",
+      "alias": "OFF",
+      "macro": "! _OffsetSubD _Solid=_Yes _Deletelput=_Yes",
+      "separator": " ",
+      "name": "偏移 SubD",
+      "category": "SubD",
+      "description": "偏移 SubD（OffsetSubD）",
+      "command": "OffsetSubD"
+    },
+    {
+      "id": "a219",
+      "alias": "JS",
+      "macro": "! _Stitch",
+      "separator": " ",
+      "name": "缝合",
+      "category": "网格",
+      "description": "缝合（Stitch）",
+      "command": "Stitch"
+    },
+    {
+      "id": "a220",
+      "alias": "QU",
+      "macro": "! _QuadRemesh",
+      "separator": " ",
+      "name": "四边形重构",
+      "category": "SubD",
+      "description": "四边形重构（QuadRemesh）",
+      "command": "QuadRemesh"
+    },
+    {
+      "id": "a221",
+      "alias": "XA",
+      "macro": "_SelectionFilterVertices",
+      "separator": " ",
+      "name": "顶点过滤",
+      "category": "未列入菜单",
+      "description": "顶点过滤（SelectionFilterVertices）",
+      "command": "SelectionFilterVertices"
+    },
+    {
+      "id": "a222",
+      "alias": "XS",
+      "macro": "_SelectionFilterEdges",
+      "separator": " ",
+      "name": "边缘过滤",
+      "category": "未列入菜单",
+      "description": "边缘过滤（SelectionFilterEdges）",
+      "command": "SelectionFilterEdges"
+    },
+    {
+      "id": "a223",
+      "alias": "XD",
+      "macro": "_SelectionFilterFaces",
+      "separator": " ",
+      "name": "面过滤",
+      "category": "未列入菜单",
+      "description": "面过滤（SelectionFilterFaces）",
+      "command": "SelectionFilterFaces"
+    },
+    {
+      "id": "a224",
+      "alias": "XF",
+      "macro": "_SelectionFilterNone",
+      "separator": " ",
+      "name": "关闭过滤",
+      "category": "未列入菜单",
+      "description": "关闭过滤（SelectionFilterNone）",
+      "command": "SelectionFilterNone"
+    },
+    {
+      "id": "a225",
+      "alias": "TG",
+      "macro": "'_SubDFaceEdgeVertexToggle",
+      "separator": " ",
+      "name": "切换 SubD 子对象",
+      "category": "未列入菜单",
+      "description": "切换 SubD 子对象（SubDFaceEdgeVertexToggle）",
+      "command": "SubDFaceEdgeVertexToggle"
+    },
+    {
+      "id": "a226",
+      "alias": "FH",
+      "macro": "! _BackgroundBitmap _Visible=_No !",
+      "separator": " ",
+      "name": "背景位图",
+      "category": "视图",
+      "description": "背景位图（BackgroundBitmap）",
+      "command": "BackgroundBitmap"
+    },
+    {
+      "id": "a227",
+      "alias": "FHH",
+      "macro": "! _BackgroundBitmap _Visible=_Yes !",
+      "separator": " ",
+      "name": "背景位图",
+      "category": "视图",
+      "description": "背景位图（BackgroundBitmap）",
+      "command": "BackgroundBitmap"
+    },
+    {
+      "id": "a228",
+      "alias": "WB",
+      "macro": "! _PackageManager",
+      "separator": " ",
+      "name": "插件管理器",
+      "category": "工具",
+      "description": "插件管理器（PackageManager）",
+      "command": "PackageManager"
+    },
+    {
+      "id": "a229",
+      "alias": "YH",
+      "macro": "! _-NamedView Save _Pause _Enter",
+      "separator": " ",
+      "name": "命名视图",
+      "category": "视图",
+      "description": "命名视图（NamedView）",
+      "command": "NamedView"
+    },
+    {
+      "id": "a230",
+      "alias": "HY",
+      "macro": "! _-NamedView _Restore _Pause _Enter",
+      "separator": " ",
+      "name": "命名视图",
+      "category": "视图",
+      "description": "命名视图（NamedView）",
+      "command": "NamedView"
+    },
+    {
+      "id": "a231",
+      "alias": "XCV",
+      "macro": "! _ContinueCurve",
+      "separator": " ",
+      "name": "延续曲线",
+      "category": "曲线",
+      "description": "延续曲线（ContinueCurve）",
+      "command": "ContinueCurve"
+    },
+    {
+      "id": "a232",
+      "alias": "DDDD",
+      "macro": "! _ScalePositions",
+      "separator": " ",
+      "name": "缩放位置",
+      "category": "未列入菜单",
+      "description": "缩放位置（ScalePositions）",
+      "command": "ScalePositions"
+    },
+    {
+      "id": "a233",
+      "alias": "3DM",
+      "macro": "! _Rescue3dmFile",
+      "separator": " ",
+      "name": "修复文件",
+      "category": "工具",
+      "description": "修复文件（Rescue3dmFile）",
+      "command": "Rescue3dmFile"
+    },
+    {
+      "id": "a234",
+      "alias": "SDD",
+      "macro": "! _LockViewport",
+      "separator": " ",
+      "name": "锁定视口",
+      "category": "视图",
+      "description": "锁定视口（LockViewport）",
+      "command": "LockViewport"
+    },
+    {
+      "id": "a235",
+      "alias": "ET",
+      "macro": "SoftTransform _Enable=_No _Enter",
+      "separator": " ",
+      "name": "软变换",
+      "category": "未列入菜单",
+      "description": "软变换（SoftTransform）",
+      "command": "SoftTransform"
+    },
+    {
+      "id": "a236",
+      "alias": "ER",
+      "macro": "SoftTransform",
+      "separator": " ",
+      "name": "软变换",
+      "category": "未列入菜单",
+      "description": "软变换（SoftTransform）",
+      "command": "SoftTransform"
+    },
+    {
+      "id": "a237",
+      "alias": "Name",
+      "macro": "! _NamedSelections",
+      "separator": " ",
+      "name": "命名选择",
+      "category": "未列入菜单",
+      "description": "命名选择（NamedSelections）",
+      "command": "NamedSelections"
+    },
+    {
+      "id": "a238",
+      "alias": "MFF",
+      "macro": "! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No _A",
+      "separator": " ",
+      "name": "三维面",
+      "category": "网格",
+      "description": "三维面（3DFace）",
+      "command": "3DFace"
+    },
+    {
+      "id": "a239",
+      "alias": "DZ",
+      "macro": "! _Align _Pause _ToCurve",
+      "separator": " ",
+      "name": "对齐",
+      "category": "变换",
+      "description": "对齐（Align）",
+      "command": "Align"
+    },
+    {
+      "id": "a240",
+      "alias": "DX",
+      "macro": "! _Align _Pause _ToLine",
+      "separator": " ",
+      "name": "对齐",
+      "category": "变换",
+      "description": "对齐（Align）",
+      "command": "Align"
+    },
+    {
+      "id": "a241",
+      "alias": "DC",
+      "macro": "! _Align _Pause _ToFitPlane",
+      "separator": " ",
+      "name": "对齐",
+      "category": "变换",
+      "description": "对齐（Align）",
+      "command": "Align"
+    },
+    {
+      "id": "a242",
+      "alias": "DV",
+      "macro": "! _Align _Pause _ToPlane",
+      "separator": " ",
+      "name": "对齐",
+      "category": "变换",
+      "description": "对齐（Align）",
+      "command": "Align"
+    },
+    {
+      "id": "a243",
+      "alias": "DVV",
+      "macro": "! _Align _Pause _ToPlane _3Point",
+      "separator": " ",
+      "name": "对齐",
+      "category": "变换",
+      "description": "对齐（Align）",
+      "command": "Align"
+    },
+    {
+      "id": "a244",
+      "alias": "IO",
+      "macro": "NoEcho -Options _C _S _C=_No _Enterend",
+      "separator": " ",
+      "name": "NoEcho",
+      "category": "未列入菜单",
+      "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
+      "command": "NoEcho"
+    },
+    {
+      "id": "a245",
+      "alias": "OI",
+      "macro": "NoEcho -Options _C _S _C=_Yes _Enterend",
+      "separator": " ",
+      "name": "NoEcho",
+      "category": "未列入菜单",
+      "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
+      "command": "NoEcho"
+    },
+    {
+      "id": "a246",
+      "alias": "BMN",
+      "macro": "! _ShowEnds",
+      "separator": " ",
+      "name": "显示端点",
+      "category": "分析",
+      "description": "显示端点（ShowEnds）",
+      "command": "ShowEnds"
+    },
+    {
+      "id": "a247",
+      "alias": "OL",
+      "macro": "import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\One Line-2.0.gh\"",
+      "separator": " ",
+      "name": "导入文件",
+      "category": "文件",
+      "description": "导入文件（Import）",
+      "command": "import"
+    },
+    {
+      "id": "a248",
+      "alias": "EEE",
+      "macro": "! _ExplodeBlock",
+      "separator": " ",
+      "name": "炸开块",
+      "category": "编辑",
+      "description": "炸开块（ExplodeBlock）",
+      "command": "ExplodeBlock"
+    },
+    {
+      "id": "a249",
+      "alias": "KS",
+      "macro": "KeyShotRender",
+      "separator": " ",
+      "name": "KeyShot 渲染",
+      "category": "插件",
+      "description": "KeyShot 渲染（KeyShotRender）",
+      "command": "KeyShotRender"
+    },
+    {
+      "id": "a250",
+      "alias": "KU",
+      "macro": "KeyShotUpdate",
+      "separator": " ",
+      "name": "KeyShot 更新",
+      "category": "插件",
+      "description": "KeyShot 更新（KeyShotUpdate）",
+      "command": "KeyShotUpdate"
+    },
+    {
+      "id": "a251",
+      "alias": "SSX",
+      "macro": "! _SubDSweep2",
+      "separator": " ",
+      "name": "SubD 双轨扫掠",
+      "category": "SubD",
+      "description": "SubD 双轨扫掠（SubDSweep2）",
+      "command": "SubDSweep2"
+    },
+    {
+      "id": "a252",
+      "alias": "SX",
+      "macro": "! _SubDSweep1",
+      "separator": " ",
+      "name": "SubD 单轨扫掠",
+      "category": "SubD",
+      "description": "SubD 单轨扫掠（SubDSweep1）",
+      "command": "SubDSweep1"
+    },
+    {
+      "id": "a253",
+      "alias": "LX",
+      "macro": "! _SubDLoft",
+      "separator": " ",
+      "name": "SubD 放样",
+      "category": "SubD",
+      "description": "SubD 放样（SubDLoft）",
+      "command": "SubDLoft"
+    },
+    {
+      "id": "a254",
+      "alias": "MM",
+      "macro": "! _MakeSubDFriendly",
+      "separator": " ",
+      "name": "SubD 友好曲线",
+      "category": "曲线",
+      "description": "SubD 友好曲线（MakeSubDFriendly）",
+      "command": "MakeSubDFriendly"
+    },
+    {
+      "id": "a255",
+      "alias": "AV",
+      "macro": "! _AlignVertices",
+      "separator": " ",
+      "name": "对齐顶点",
+      "category": "网格",
+      "description": "对齐顶点（AlignVertices）",
+      "command": "AlignVertices"
+    },
+    {
+      "id": "a256",
+      "alias": "JJJ",
+      "macro": "! _Block",
+      "separator": " ",
+      "name": "定义块",
+      "category": "编辑",
+      "description": "定义块（Block）",
+      "command": "Block"
+    },
+    {
+      "id": "a257",
+      "alias": "FUU",
+      "macro": "CommandPrompt _S _T _Enter",
+      "separator": " ",
+      "name": "命令提示",
+      "category": "未列入菜单",
+      "description": "命令提示（CommandPrompt）",
+      "command": "CommandPrompt"
+    },
+    {
+      "id": "a258",
+      "alias": "IX",
+      "macro": "! _Fill",
+      "separator": " ",
+      "name": "填充",
+      "category": "SubD",
+      "description": "填充（Fill）",
+      "command": "Fill"
+    },
+    {
+      "id": "a259",
+      "alias": "FB",
+      "macro": "! _BackgroundBitmap _Align _Pause _Pause _Pause _Pause !",
+      "separator": " ",
+      "name": "背景位图",
+      "category": "视图",
+      "description": "背景位图（BackgroundBitmap）",
+      "command": "BackgroundBitmap"
+    },
+    {
+      "id": "a260",
+      "alias": "MG",
+      "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Ghosted",
+      "separator": " ",
+      "name": "视口显示模式",
+      "category": "未列入菜单",
+      "description": "视口显示模式（SetDisplayMode）",
+      "command": "SetDisplayMode"
+    },
+    {
+      "id": "a261",
+      "alias": "BCV",
+      "macro": "! _DimCurveLength",
+      "separator": " ",
+      "name": "曲线长度标注",
+      "category": "制图",
+      "description": "曲线长度标注（DimCurveLength）",
+      "command": "DimCurveLength"
+    },
+    {
+      "id": "a262",
+      "alias": "TE",
+      "macro": "! _Text",
+      "separator": " ",
+      "name": "文字",
+      "category": "制图",
+      "description": "文字（Text）",
+      "command": "Text"
+    },
+    {
+      "id": "a263",
+      "alias": "JB",
+      "macro": "NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.2 _Enterend",
+      "separator": " ",
+      "name": "NoEcho",
+      "category": "未列入菜单",
+      "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
+      "command": "NoEcho"
+    },
+    {
+      "id": "a264",
+      "alias": "JM",
+      "macro": "NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=1 _Enterend",
+      "separator": " ",
+      "name": "NoEcho",
+      "category": "未列入菜单",
+      "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
+      "command": "NoEcho"
+    },
+    {
+      "id": "a265",
+      "alias": "JN",
+      "macro": "NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.6 _Enterend",
+      "separator": " ",
+      "name": "NoEcho",
+      "category": "未列入菜单",
+      "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
+      "command": "NoEcho"
+    },
+    {
+      "id": "a266",
+      "alias": "KLL",
+      "macro": "! _ApplyCrv",
+      "separator": " ",
+      "name": "应用曲线",
+      "category": "曲线",
+      "description": "应用曲线（ApplyCrv）",
+      "command": "ApplyCrv"
+    },
+    {
+      "id": "a267",
+      "alias": "WH",
+      "macro": "! _What",
+      "separator": " ",
+      "name": "对象信息",
+      "category": "未列入菜单",
+      "description": "对象信息（What）",
+      "command": "What"
+    },
+    {
+      "id": "a268",
+      "alias": "GI",
+      "macro": "! _GumballAlignment _CPlane",
+      "separator": " ",
+      "name": "操作轴对齐",
+      "category": "未列入菜单",
+      "description": "操作轴对齐（GumballAlignment）",
+      "command": "GumballAlignment"
+    },
+    {
+      "id": "a269",
+      "alias": "GO",
+      "macro": "! _GumballAlignment _Object",
+      "separator": " ",
+      "name": "操作轴对齐",
+      "category": "未列入菜单",
+      "description": "操作轴对齐（GumballAlignment）",
+      "command": "GumballAlignment"
+    },
+    {
+      "id": "a270",
+      "alias": "GP",
+      "macro": "! _GumballAlignment _World",
+      "separator": " ",
+      "name": "操作轴对齐",
+      "category": "未列入菜单",
+      "description": "操作轴对齐（GumballAlignment）",
+      "command": "GumballAlignment"
+    },
+    {
+      "id": "a271",
+      "alias": "GY",
+      "macro": "! _GumballRelocate _Pause _Pause _Enter",
+      "separator": " ",
+      "name": "重定位操作轴",
+      "category": "未列入菜单",
+      "description": "重定位操作轴（GumballRelocate）",
+      "command": "GumballRelocate"
+    },
+    {
+      "id": "a272",
+      "alias": "ST",
+      "macro": "'_SelPolySrf",
+      "separator": " ",
+      "name": "选择多重曲面",
+      "category": "编辑",
+      "description": "选择多重曲面（SelPolySrf）",
+      "command": "SelPolySrf"
+    },
+    {
+      "id": "a273",
+      "alias": "GF",
+      "macro": "! _RadiateFind",
+      "separator": " ",
+      "name": "RadiateFind",
+      "category": "SubD",
+      "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
+      "command": "RadiateFind"
+    },
+    {
+      "id": "a274",
+      "alias": "GTT",
+      "macro": "! _RemoveSymmetry",
+      "separator": " ",
+      "name": "移除对称",
+      "category": "SubD",
+      "description": "移除对称（RemoveSymmetry）",
+      "command": "RemoveSymmetry"
+    },
+    {
+      "id": "a275",
+      "alias": "YYY",
+      "macro": "! _Intersect _Pause _SetRedrawOff '_Invert _Split '_SelPt _Enter '_Invert _Delete _SetRedrawOn",
+      "separator": " ",
+      "name": "交线",
+      "category": "曲线",
+      "description": "交线（Intersect）",
+      "command": "Intersect"
+    },
+    {
+      "id": "a276",
+      "alias": "RFG",
+      "macro": "! _Circle _FitPoints _Pause '_SelLast -Rebuild _D=3 _D=Yes _P _Pause _Enter _ExtrudeCrv _Pause _Solid=_No _B=_No _L=_Yes _Output=_SubD 2 _Enter",
+      "separator": " ",
+      "name": "圆",
+      "category": "曲线",
+      "description": "圆（Circle）",
+      "command": "Circle"
+    },
+    {
+      "id": "a277",
+      "alias": "POM",
+      "macro": "'_CPlane _Object",
+      "separator": " ",
+      "name": "工作平面",
+      "category": "视图",
+      "description": "工作平面（CPlane）",
+      "command": "CPlane"
+    },
+    {
+      "id": "a278",
+      "alias": "DQ",
+      "macro": "! _Distribute",
+      "separator": " ",
+      "name": "分布",
+      "category": "未列入菜单",
+      "description": "分布（Distribute）",
+      "command": "Distribute"
+    },
+    {
+      "id": "a279",
+      "alias": "WX",
+      "macro": "! _Revolve _Pause _Pause _Pause _Output=_SubD",
+      "separator": " ",
+      "name": "旋转曲面",
+      "category": "曲面",
+      "description": "旋转曲面（Revolve）",
+      "command": "Revolve"
+    },
+    {
+      "id": "a280",
+      "alias": "JPM",
+      "macro": "! _ClippingPlane",
+      "separator": " ",
+      "name": "剪切平面",
+      "category": "视图",
+      "description": "剪切平面（ClippingPlane）",
+      "command": "ClippingPlane"
+    },
+    {
+      "id": "a281",
+      "alias": "SZ",
+      "macro": "ShowZBuffer",
+      "separator": " ",
+      "name": "深度显示",
+      "category": "未列入菜单",
+      "description": "深度显示（ShowZBuffer）",
+      "command": "ShowZBuffer"
+    },
+    {
+      "id": "a282",
+      "alias": "HP",
+      "macro": "! _HistoryPurge _A",
+      "separator": " ",
+      "name": "清理历史",
+      "category": "未列入菜单",
+      "description": "清理历史（HistoryPurge）",
+      "command": "HistoryPurge"
+    },
+    {
+      "id": "a283",
+      "alias": "MD",
+      "macro": "! _Subdivide",
+      "separator": " ",
+      "name": "细分",
+      "category": "自定义与待补充",
+      "description": "细分（Subdivide）",
+      "command": "Subdivide"
+    },
+    {
+      "id": "a284",
+      "alias": "TN",
+      "macro": "! _ToNurbs _D=_Yes",
+      "separator": " ",
+      "name": "转换为 NURBS",
+      "category": "未列入菜单",
+      "description": "转换为 NURBS（ToNurbs）",
+      "command": "ToNurbs"
+    },
+    {
+      "id": "a285",
+      "alias": "SY",
+      "macro": "'_SelMesh",
+      "separator": " ",
+      "name": "选择网格",
+      "category": "编辑",
+      "description": "选择网格（SelMesh）",
+      "command": "SelMesh"
+    },
+    {
+      "id": "a286",
+      "alias": "SU",
+      "macro": "'_SelSubD",
+      "separator": " ",
+      "name": "选择 SubD",
+      "category": "编辑",
+      "description": "选择 SubD（SelSubD）",
+      "command": "SelSubD"
+    },
+    {
+      "id": "a287",
+      "alias": "BFF",
+      "macro": "!_SubdExpandEdges",
+      "separator": " ",
+      "name": "扩展 SubD 边缘",
+      "category": "SubD",
+      "description": "扩展 SubD 边缘（SubdExpandEdges）",
+      "command": "SubdExpandEdges"
+    },
+    {
+      "id": "a288",
+      "alias": "DAC",
+      "macro": "DivideAlongCreases",
+      "separator": " ",
+      "name": "沿锐边分割",
+      "category": "曲面",
+      "description": "沿锐边分割（DivideAlongCreases）",
+      "command": "DivideAlongCreases"
+    },
+    {
+      "id": "a289",
+      "alias": "HHM",
+      "macro": "ShowRenderMesh",
+      "separator": " ",
+      "name": "显示渲染网格",
+      "category": "未列入菜单",
+      "description": "显示渲染网格（ShowRenderMesh）",
+      "command": "ShowRenderMesh"
+    },
+    {
+      "id": "a290",
+      "alias": "HM",
+      "macro": "HideRenderMesh",
+      "separator": " ",
+      "name": "隐藏渲染网格",
+      "category": "未列入菜单",
+      "description": "隐藏渲染网格（HideRenderMesh）",
+      "command": "HideRenderMesh"
+    },
+    {
+      "id": "a291",
+      "alias": "EM",
+      "macro": "ExtractRenderMesh",
+      "separator": " ",
+      "name": "提取渲染网格",
+      "category": "未列入菜单",
+      "description": "提取渲染网格（ExtractRenderMesh）",
+      "command": "ExtractRenderMesh"
+    },
+    {
+      "id": "a292",
+      "alias": "HF",
+      "macro": "! _Heightfield",
+      "separator": " ",
+      "name": "高度场",
+      "category": "曲面",
+      "description": "高度场（Heightfield）",
+      "command": "Heightfield"
+    },
+    {
+      "id": "a293",
+      "alias": "XH",
+      "macro": "! _SetPerFaceColorByFacePack",
+      "separator": " ",
+      "name": "按面组着色",
+      "category": "SubD",
+      "description": "按面组着色（SetPerFaceColorByFacePack）",
+      "command": "SetPerFaceColorByFacePack"
+    },
+    {
+      "id": "a294",
+      "alias": "XHH",
+      "macro": "! _RemovePerFaceColors _Pause _Enter",
+      "separator": " ",
+      "name": "移除面颜色",
+      "category": "编辑",
+      "description": "移除面颜色（RemovePerFaceColors）",
+      "command": "RemovePerFaceColors"
+    },
+    {
+      "id": "a295",
+      "alias": "XN",
+      "macro": "! _Xnurbs",
+      "separator": " ",
+      "name": "XNurbs 曲面",
+      "category": "插件",
+      "description": "XNurbs 曲面（Xnurbs）",
+      "command": "Xnurbs"
+    },
+    {
+      "id": "a296",
+      "alias": "ADD",
+      "macro": "! _Inset",
+      "separator": " ",
+      "name": "内嵌",
+      "category": "未列入菜单",
+      "description": "内嵌（Inset）",
+      "command": "Inset"
+    },
+    {
+      "id": "a297",
+      "alias": "OK",
+      "macro": "import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\Hole array-AT2.0.gh\"",
+      "separator": " ",
+      "name": "导入文件",
+      "category": "文件",
+      "description": "导入文件（Import）",
+      "command": "import"
+    },
+    {
+      "id": "a298",
+      "alias": "GH2",
+      "macro": "_NoEcho _SetRedrawOff -Squish _Enter _SplitSeams=_No _Enter  _SelLast -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn",
+      "separator": " ",
+      "name": "NoEcho",
+      "category": "未列入菜单",
+      "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
+      "command": "NoEcho"
+    },
+    {
+      "id": "a299",
+      "alias": "GH1",
+      "macro": "_NoEcho _SetRedrawOff -Mesh _Pause _D _A _Angle=2 _AspectRatio=1 _Enter _Enter _SelLast  -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn",
+      "separator": " ",
+      "name": "NoEcho",
+      "category": "未列入菜单",
+      "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
+      "command": "NoEcho"
+    },
+    {
+      "id": "a300",
+      "alias": "GH3",
+      "macro": "_NoEcho _SetRedrawOff -_Layer _F Mesh _Enter _SetRedrawOn",
+      "separator": " ",
+      "name": "NoEcho",
+      "category": "未列入菜单",
+      "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
+      "command": "NoEcho"
+    },
+    {
+      "id": "a301",
+      "alias": "GH4",
+      "macro": "_NoEcho _SetRedrawOff -_Layer _O Mesh _Enter _SetRedrawOn",
+      "separator": " ",
+      "name": "NoEcho",
+      "category": "未列入菜单",
+      "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
+      "command": "NoEcho"
+    },
+    {
+      "id": "a302",
+      "alias": "TMM",
+      "macro": "! _Mesh",
+      "separator": " ",
+      "name": "网格化",
+      "category": "网格",
+      "description": "网格化（Mesh）",
+      "command": "Mesh"
+    },
+    {
+      "id": "a303",
+      "alias": "M2",
+      "macro": "-Squish _Enter _SplitSeams=_No _Enter",
+      "separator": " ",
+      "name": "展开",
+      "category": "未列入菜单",
+      "description": "展开（Squish）",
+      "command": "Squish"
+    },
+    {
+      "id": "a304",
+      "alias": "OKK",
+      "macro": "import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\Hole array-AR2.0.gh\"",
+      "separator": " ",
+      "name": "导入文件",
+      "category": "文件",
+      "description": "导入文件（Import）",
+      "command": "import"
+    },
+    {
+      "id": "a305",
+      "alias": "LKJ",
+      "macro": "import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\FlowAlongSrf-2.0.gh\"",
+      "separator": " ",
+      "name": "导入文件",
+      "category": "文件",
+      "description": "导入文件（Import）",
+      "command": "import"
+    },
+    {
+      "id": "a306",
+      "alias": "ZXM",
+      "macro": "! _DupMeshEdge",
+      "separator": " ",
+      "name": "复制网格边缘",
+      "category": "曲线",
+      "description": "复制网格边缘（DupMeshEdge）",
+      "command": "DupMeshEdge"
+    },
+    {
+      "id": "a307",
+      "alias": "YYYY",
+      "macro": "! _SplitDisjointMesh",
+      "separator": " ",
+      "name": "分离不相连网格",
+      "category": "网格",
+      "description": "分离不相连网格（SplitDisjointMesh）",
+      "command": "SplitDisjointMesh"
+    },
+    {
+      "id": "a308",
+      "alias": "OPS",
+      "macro": "! _Containers",
+      "separator": " ",
+      "name": "容器",
+      "category": "未列入菜单",
+      "description": "容器（Containers）",
+      "command": "Containers"
+    },
+    {
+      "id": "a309",
+      "alias": "BVC",
+      "macro": "! _DimVolume",
+      "separator": " ",
+      "name": "体积标注",
+      "category": "制图",
+      "description": "体积标注（DimVolume）",
+      "command": "DimVolume"
+    },
+    {
+      "id": "a310",
+      "alias": "PP",
+      "macro": "! _PushPull",
+      "separator": " ",
+      "name": "推拉",
+      "category": "自定义与待补充",
+      "description": "推拉（PushPull）",
+      "command": "PushPull"
+    },
+    {
+      "id": "a311",
+      "alias": "YR",
+      "macro": "! _SplitRefitSurface _CreateBeziers=_Yes _Deletelput=_Yes _Pause _Pause _Degree=5",
+      "separator": " ",
+      "name": "分割并重拟合曲面",
+      "category": "未列入菜单",
+      "description": "分割并重拟合曲面（SplitRefitSurface）",
+      "command": "SplitRefitSurface"
+    },
+    {
+      "id": "a312",
+      "alias": "ACC",
+      "macro": "! _SubDCrease",
+      "separator": " ",
+      "name": "SubD 锐边",
+      "category": "SubD",
+      "description": "SubD 锐边（SubDCrease）",
+      "command": "SubDCrease"
+    },
+    {
+      "id": "a313",
+      "alias": "ES",
+      "macro": "EnscapeStartCommand",
+      "separator": " ",
+      "name": "启动 Enscape",
+      "category": "插件",
+      "description": "启动 Enscape（EnscapeStartCommand）",
+      "command": "EnscapeStartCommand"
+    },
+    {
+      "id": "a314",
+      "alias": "STL",
+      "macro": "ShrinkWrap",
+      "separator": " ",
+      "name": "包裹网格",
+      "category": "网格",
+      "description": "包裹网格（ShrinkWrap）",
+      "command": "ShrinkWrap"
+    },
+    {
+      "id": "a315",
+      "alias": "PMC",
+      "macro": "! _Hatch",
+      "separator": " ",
+      "name": "填充图案",
+      "category": "制图",
+      "description": "填充图案（Hatch）",
+      "command": "Hatch"
+    },
+    {
+      "id": "a316",
+      "alias": "AM",
+      "macro": "'_AutoAlignCPlane _Enabled _Enter",
+      "separator": " ",
+      "name": "自动对齐工作平面",
+      "category": "未列入菜单",
+      "description": "自动对齐工作平面（AutoAlignCPlane）",
+      "command": "AutoAlignCPlane"
+    },
+    {
+      "id": "a317",
+      "alias": "YUU",
+      "macro": "! _ExtendTrimmedSrf",
+      "separator": " ",
+      "name": "延伸修剪曲面",
+      "category": "自定义与待补充",
+      "description": "延伸修剪曲面（ExtendTrimmedSrf）",
+      "command": "ExtendTrimmedSrf"
+    },
+    {
+      "id": "a318",
+      "alias": "RH",
+      "macro": "RhinoHair",
+      "separator": " ",
+      "name": "RhinoHair",
+      "category": "插件",
+      "description": "RhinoHair（RhinoHair）",
+      "command": "RhinoHair"
+    },
+    {
+      "id": "a319",
+      "alias": "CZZ",
+      "macro": "! _Line _Normal",
+      "separator": " ",
+      "name": "直线",
+      "category": "曲线",
+      "description": "直线（Line）",
+      "command": "Line"
+    },
+    {
+      "id": "a320",
+      "alias": "MK",
+      "macro": "! _ExtractControlPolygon",
+      "separator": " ",
+      "name": "提取控制多边形",
+      "category": "网格",
+      "description": "提取控制多边形（ExtractControlPolygon）",
+      "command": "ExtractControlPolygon"
+    },
+    {
+      "id": "a321",
+      "alias": "PMM",
+      "macro": "'_CPlane _World _Top",
+      "separator": " ",
+      "name": "工作平面",
+      "category": "视图",
+      "description": "工作平面（CPlane）",
+      "command": "CPlane"
+    },
+    {
+      "id": "a322",
+      "alias": "SF",
+      "macro": "SelectionFilter",
+      "separator": " ",
+      "name": "选择过滤器",
+      "category": "编辑",
+      "description": "选择过滤器（SelectionFilter）",
+      "command": "SelectionFilter"
+    },
+    {
+      "id": "a323",
+      "alias": "GXY",
+      "macro": "! _Reflect",
+      "separator": " ",
+      "name": "镜像对称",
+      "category": "SubD",
+      "description": "镜像对称（Reflect）",
+      "command": "Reflect"
+    },
+    {
+      "id": "a324",
+      "alias": "QUAD",
+      "macro": "! _QuadRemesh",
+      "separator": " ",
+      "name": "四边形重构",
+      "category": "SubD",
+      "description": "四边形重构（QuadRemesh）",
+      "command": "QuadRemesh"
+    },
+    {
+      "id": "a325",
+      "alias": "LL",
+      "macro": "_Box",
+      "separator": " ",
+      "name": "长方体",
+      "category": "实体",
+      "description": "长方体（Box）",
+      "command": "Box"
+    },
+    {
+      "id": "a326",
+      "alias": "CH",
+      "macro": "! _Cylinder",
+      "separator": " ",
+      "name": "圆柱",
+      "category": "实体",
+      "description": "圆柱（Cylinder）",
+      "command": "Cylinder"
+    },
+    {
+      "id": "a327",
+      "alias": "FZZ",
+      "macro": "! _BackgroundBitmap _Grayscale=_No !",
+      "separator": " ",
+      "name": "背景位图",
+      "category": "视图",
+      "description": "背景位图（BackgroundBitmap）",
+      "command": "BackgroundBitmap"
+    },
+    {
+      "id": "a328",
+      "alias": "JPL",
+      "macro": "! _ClippingPlane",
+      "separator": " ",
+      "name": "剪切平面",
+      "category": "视图",
+      "description": "剪切平面（ClippingPlane）",
+      "command": "ClippingPlane"
+    },
+    {
+      "id": "a329",
+      "alias": "DG",
+      "macro": "_Line _Normal _Pause _Pause 0.001 _NoEcho _Plane a '_SelLast 0 10 10 SetRedrawOff _SelLast '_CPlane _Object _Move v '_SelLast 0 200 _CPlane _World _Top _SelNone _SelSmall 0.01 Delete Enter SetRedrawOn",
+      "separator": " ",
+      "name": "直线",
+      "category": "曲线",
+      "description": "直线（Line）",
+      "command": "Line"
+    },
+    {
+      "id": "a330",
+      "alias": "S1",
+      "macro": "'_SelSubD",
+      "separator": " ",
+      "name": "选择 SubD",
+      "category": "编辑",
+      "description": "选择 SubD（SelSubD）",
+      "command": "SelSubD"
+    },
+    {
+      "id": "a331",
+      "alias": "YX",
+      "macro": ".X 0",
+      "separator": " ",
+      "name": "X",
+      "category": "自定义与待补充",
+      "description": "待补充：自定义宏或未收录命令，请核对完整内容。",
+      "command": "X"
+    },
+    {
+      "id": "a332",
+      "alias": "CB",
+      "macro": "circle",
+      "separator": " ",
+      "name": "圆",
+      "category": "曲线",
+      "description": "圆（Circle）",
+      "command": "circle"
+    },
+    {
+      "id": "a333",
+      "alias": "AB",
+      "macro": "_ApplyBoxMapping",
+      "separator": " ",
+      "name": "盒状贴图",
+      "category": "未列入菜单",
+      "description": "盒状贴图（ApplyBoxMapping）",
+      "command": "ApplyBoxMapping"
+    },
+    {
+      "id": "a334",
+      "alias": "ABB",
+      "macro": "_MatchMapping",
+      "separator": " ",
+      "name": "匹配贴图",
+      "category": "未列入菜单",
+      "description": "匹配贴图（MatchMapping）",
+      "command": "MatchMapping"
+    },
+    {
+      "id": "a335",
+      "alias": "S2",
+      "macro": "'_SelMesh",
+      "separator": " ",
+      "name": "选择网格",
+      "category": "编辑",
+      "description": "选择网格（SelMesh）",
+      "command": "SelMesh"
+    },
+    {
+      "id": "a336",
+      "alias": "SQQ",
+      "macro": "'_SelBlockInstance",
+      "separator": " ",
+      "name": "选择块实例",
+      "category": "编辑",
+      "description": "选择块实例（SelBlockInstance）",
+      "command": "SelBlockInstance"
+    },
+    {
+      "id": "a337",
+      "alias": "MA",
+      "macro": "_MatchProperties",
+      "separator": " ",
+      "name": "匹配属性",
+      "category": "未列入菜单",
+      "description": "匹配属性（MatchProperties）",
+      "command": "MatchProperties"
+    },
+    {
+      "id": "a338",
+      "alias": "PU",
+      "macro": "Purge",
+      "separator": " ",
+      "name": "清理",
+      "category": "工具",
+      "description": "清理（Purge）",
+      "command": "Purge"
+    },
+    {
+      "id": "a339",
+      "alias": "VV",
+      "macro": "_-ViewportProperties _Projection _Toggle _Parallel",
+      "separator": " ",
+      "name": "视口属性",
+      "category": "视图",
+      "description": "视口属性（ViewportProperties）",
+      "command": "ViewportProperties"
+    },
+    {
+      "id": "a340",
+      "alias": "Z1",
+      "macro": "'_CPlane",
+      "separator": " ",
+      "name": "工作平面",
+      "category": "视图",
+      "description": "工作平面（CPlane）",
+      "command": "CPlane"
+    },
+    {
+      "id": "a341",
+      "alias": "Z2",
+      "macro": "'_CPlane _3POINT",
+      "separator": " ",
+      "name": "工作平面",
+      "category": "视图",
+      "description": "工作平面（CPlane）",
+      "command": "CPlane"
+    },
+    {
+      "id": "a342",
+      "alias": "MB",
+      "macro": "_MeshBox",
+      "separator": " ",
+      "name": "网格方体",
+      "category": "网格",
+      "description": "网格方体（MeshBox）",
+      "command": "MeshBox"
+    },
+    {
+      "id": "a343",
+      "alias": "X1",
+      "macro": "! _-SetPt XSet=Yes YSet=No ZSet=No Alignment=World",
+      "separator": " ",
+      "name": "设置点坐标",
+      "category": "变换",
+      "description": "设置点坐标（SetPt）",
+      "command": "SetPt"
+    },
+    {
+      "id": "a344",
+      "alias": "X2",
+      "macro": "! _-SetPt XSet=No YSet=Yes ZSet=No Alignment=World",
+      "separator": " ",
+      "name": "设置点坐标",
+      "category": "变换",
+      "description": "设置点坐标（SetPt）",
+      "command": "SetPt"
+    },
+    {
+      "id": "a345",
+      "alias": "X3",
+      "macro": "! _-SetPt XSet=No YSet=No ZSet=Yes Alignment=World",
+      "separator": " ",
+      "name": "设置点坐标",
+      "category": "变换",
+      "description": "设置点坐标（SetPt）",
+      "command": "SetPt"
+    },
+    {
+      "id": "a346",
+      "alias": "TC",
+      "macro": "_MatchLayer",
+      "separator": " ",
+      "name": "匹配图层",
+      "category": "编辑",
+      "description": "匹配图层（MatchLayer）",
+      "command": "MatchLayer"
+    },
+    {
+      "id": "a347",
+      "alias": "S0",
+      "macro": "_Select _Pause _SelNone _-SelLayer _Pick _SelPrev _Enter _Isolate _SelNone",
+      "separator": " ",
+      "name": "选择",
+      "category": "未列入菜单",
+      "description": "选择（Select）",
+      "command": "Select"
+    },
+    {
+      "id": "a348",
+      "alias": "CCC",
+      "macro": "CloseCrv",
+      "separator": " ",
+      "name": "闭合曲线",
+      "category": "曲线",
+      "description": "闭合曲线（CloseCrv）",
+      "command": "CloseCrv"
+    },
+    {
+      "id": "a349",
+      "alias": "LA",
+      "macro": "'_lasso",
+      "separator": " ",
+      "name": "套索选择",
+      "category": "编辑",
+      "description": "套索选择（Lasso）",
+      "command": "lasso"
+    },
+    {
+      "id": "a350",
+      "alias": "MWW",
+      "macro": "_MappingWidget",
+      "separator": " ",
+      "name": "贴图控件",
+      "category": "未列入菜单",
+      "description": "贴图控件（MappingWidget）",
+      "command": "MappingWidget"
+    },
+    {
+      "id": "a351",
+      "alias": "E3",
+      "macro": "EnscapeEnableOrDisableCameraSyncCommand",
+      "separator": " ",
+      "name": "Enscape 相机同步",
+      "category": "插件",
+      "description": "Enscape 相机同步（EnscapeEnableOrDisableCameraSyncCommand）",
+      "command": "EnscapeEnableOrDisableCameraSyncCommand"
+    },
+    {
+      "id": "a352",
+      "alias": "E1",
+      "macro": "EnscapeOpenMaterialEditorCommand",
+      "separator": " ",
+      "name": "Enscape 材质",
+      "category": "插件",
+      "description": "Enscape 材质（EnscapeOpenMaterialEditorCommand）",
+      "command": "EnscapeOpenMaterialEditorCommand"
+    },
+    {
+      "id": "a353",
+      "alias": "E2",
+      "macro": "EnscapeOpenAssetLibraryBrowserCommand",
+      "separator": " ",
+      "name": "Enscape 资源库",
+      "category": "插件",
+      "description": "Enscape 资源库（EnscapeOpenAssetLibraryBrowserCommand）",
+      "command": "EnscapeOpenAssetLibraryBrowserCommand"
+    },
+    {
+      "id": "a354",
+      "alias": "E4",
+      "macro": "Sun",
+      "separator": " ",
+      "name": "太阳",
+      "category": "渲染",
+      "description": "太阳（Sun）",
+      "command": "Sun"
+    },
+    {
+      "id": "a355",
+      "alias": "VVV",
+      "macro": "_-ViewportProperties _Projection _TwoPointPerspective",
+      "separator": " ",
+      "name": "视口属性",
+      "category": "视图",
+      "description": "视口属性（ViewportProperties）",
+      "command": "ViewportProperties"
+    },
+    {
+      "id": "a356",
+      "alias": "VVA",
+      "macro": "_PerspectiveAngle",
+      "separator": " ",
+      "name": "透视角度",
+      "category": "未列入菜单",
+      "description": "透视角度（PerspectiveAngle）",
+      "command": "PerspectiveAngle"
+    },
+    {
+      "id": "a357",
+      "alias": "GG",
+      "macro": "_Slide",
+      "separator": " ",
+      "name": "滑动",
+      "category": "SubD",
+      "description": "滑动（Slide）",
+      "command": "Slide"
+    },
+    {
+      "id": "a358",
+      "alias": "exx",
+      "macro": "_Silhouette",
+      "separator": " ",
+      "name": "轮廓线",
+      "category": "曲线",
+      "description": "轮廓线（Silhouette）",
+      "command": "Silhouette"
+    },
+    {
+      "id": "a359",
+      "alias": "MJ",
+      "macro": "Area",
+      "separator": " ",
+      "name": "面积",
+      "category": "分析",
+      "description": "面积（Area）",
+      "command": "Area"
+    },
+    {
+      "id": "a360",
+      "alias": "S4",
+      "macro": "'_SelDim",
+      "separator": " ",
+      "name": "选择标注",
+      "category": "编辑",
+      "description": "选择标注（SelDim）",
+      "command": "SelDim"
+    },
+    {
+      "id": "a361",
+      "alias": "NN",
+      "macro": "'_SetDisplayMode _Shaded2",
+      "separator": " ",
+      "name": "视口显示模式",
+      "category": "未列入菜单",
+      "description": "视口显示模式（SetDisplayMode）",
+      "command": "SetDisplayMode"
+    },
+    {
+      "id": "a362",
+      "alias": "S3",
+      "macro": "'_SelLight",
+      "separator": " ",
+      "name": "选择灯光",
+      "category": "编辑",
+      "description": "选择灯光（SelLight）",
+      "command": "SelLight"
+    },
+    {
+      "id": "a363",
+      "alias": "V1",
+      "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Arctic",
+      "separator": " ",
+      "name": "视口显示模式",
+      "category": "未列入菜单",
+      "description": "视口显示模式（SetDisplayMode）",
+      "command": "SetDisplayMode"
+    },
+    {
+      "id": "a364",
+      "alias": "CD",
+      "macro": "Length",
+      "separator": " ",
+      "name": "长度",
+      "category": "分析",
+      "description": "长度（Length）",
+      "command": "Length"
+    },
+    {
+      "id": "a365",
+      "alias": "B1",
+      "macro": "block",
+      "separator": " ",
+      "name": "定义块",
+      "category": "编辑",
+      "description": "定义块（Block）",
+      "command": "block"
+    },
+    {
+      "id": "a366",
+      "alias": "B2",
+      "macro": "blockmanager",
+      "separator": " ",
+      "name": "块管理器",
+      "category": "编辑",
+      "description": "块管理器（BlockManager）",
+      "command": "blockmanager"
+    },
+    {
+      "id": "a367",
+      "alias": "STT",
+      "macro": "SelText",
+      "separator": " ",
+      "name": "选择文字",
+      "category": "编辑",
+      "description": "选择文字（SelText）",
+      "command": "SelText"
+    },
+    {
+      "id": "a368",
+      "alias": "V2",
+      "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Diagram",
+      "separator": " ",
+      "name": "视口显示模式",
+      "category": "未列入菜单",
+      "description": "视口显示模式（SetDisplayMode）",
+      "command": "SetDisplayMode"
+    },
+    {
+      "id": "a369",
+      "alias": "V3",
+      "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Ghosted",
+      "separator": " ",
+      "name": "视口显示模式",
+      "category": "未列入菜单",
+      "description": "视口显示模式（SetDisplayMode）",
+      "command": "SetDisplayMode"
+    },
+    {
+      "id": "a370",
+      "alias": "P0",
+      "macro": "_DisableClippingPlane",
+      "separator": " ",
+      "name": "禁用剪切平面",
+      "category": "未列入菜单",
+      "description": "禁用剪切平面（DisableClippingPlane）",
+      "command": "DisableClippingPlane"
+    },
+    {
+      "id": "a371",
+      "alias": "P9",
+      "macro": "_EnableClippingPlane",
+      "separator": " ",
+      "name": "启用剪切平面",
+      "category": "未列入菜单",
+      "description": "启用剪切平面（EnableClippingPlane）",
+      "command": "EnableClippingPlane"
+    },
+    {
+      "id": "a372",
+      "alias": "CTC",
+      "macro": "ChangeToCurrentLayer",
+      "separator": " ",
+      "name": "移至当前图层",
+      "category": "编辑",
+      "description": "移至当前图层（ChangeToCurrentLayer）",
+      "command": "ChangeToCurrentLayer"
+    },
+    {
+      "id": "a373",
+      "alias": "SC",
+      "macro": "SelClippingPlane",
+      "separator": " ",
+      "name": "选择剪切平面",
+      "category": "编辑",
+      "description": "选择剪切平面（SelClippingPlane）",
+      "command": "SelClippingPlane"
+    },
+    {
+      "id": "a374",
+      "alias": "S5",
+      "macro": "'_SelLayer",
+      "separator": " ",
+      "name": "按图层选择",
+      "category": "编辑",
+      "description": "按图层选择（SelLayer）",
+      "command": "SelLayer"
+    },
+    {
+      "id": "a375",
+      "alias": "Q1",
+      "macro": "'_SetView _Wrold _Top",
+      "separator": " ",
+      "name": "设置视图",
+      "category": "视图",
+      "description": "设置视图（SetView）",
+      "command": "SetView"
+    },
+    {
+      "id": "a376",
+      "alias": "Q2",
+      "macro": "'_SetView _Wrold _Left",
+      "separator": " ",
+      "name": "设置视图",
+      "category": "视图",
+      "description": "设置视图（SetView）",
+      "command": "SetView"
+    },
+    {
+      "id": "a377",
+      "alias": "Q3",
+      "macro": "'_SetView _Wrold _Front",
+      "separator": " ",
+      "name": "设置视图",
+      "category": "视图",
+      "description": "设置视图（SetView）",
+      "command": "SetView"
+    },
+    {
+      "id": "a378",
+      "alias": "Q11",
+      "macro": "'_SetView _Wrold _Perspective",
+      "separator": " ",
+      "name": "设置视图",
+      "category": "视图",
+      "description": "设置视图（SetView）",
+      "command": "SetView"
+    },
+    {
+      "id": "a379",
+      "alias": "Q22",
+      "macro": "'_SetView _Wrold _Right",
+      "separator": " ",
+      "name": "设置视图",
+      "category": "视图",
+      "description": "设置视图（SetView）",
+      "command": "SetView"
+    },
+    {
+      "id": "a380",
+      "alias": "Q33",
+      "macro": "'_SetView _Wrold _Back",
+      "separator": " ",
+      "name": "设置视图",
+      "category": "视图",
+      "description": "设置视图（SetView）",
+      "command": "SetView"
+    },
+    {
+      "id": "a381",
+      "alias": "V5",
+      "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive",
+      "separator": " ",
+      "name": "视口显示模式",
+      "category": "未列入菜单",
+      "description": "视口显示模式（SetDisplayMode）",
+      "command": "SetDisplayMode"
+    },
+    {
+      "id": "a382",
+      "alias": "V11",
+      "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_ArcticLines",
+      "separator": " ",
+      "name": "视口显示模式",
+      "category": "未列入菜单",
+      "description": "视口显示模式（SetDisplayMode）",
+      "command": "SetDisplayMode"
+    },
+    {
+      "id": "a383",
+      "alias": "V4",
+      "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines",
+      "separator": " ",
+      "name": "视口显示模式",
+      "category": "未列入菜单",
+      "description": "视口显示模式（SetDisplayMode）",
+      "command": "SetDisplayMode"
+    },
+    {
+      "id": "a384",
+      "alias": "VRI",
+      "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive",
+      "separator": " ",
+      "name": "视口显示模式",
+      "category": "未列入菜单",
+      "description": "视口显示模式（SetDisplayMode）",
+      "command": "SetDisplayMode"
+    },
+    {
+      "id": "a385",
+      "alias": "VR",
+      "macro": "_vrayRender",
+      "separator": " ",
+      "name": "V-Ray 渲染",
+      "category": "插件",
+      "description": "V-Ray 渲染（vrayRender）",
+      "command": "vrayRender"
+    },
+    {
+      "id": "a386",
+      "alias": "RV",
+      "macro": "!_vrayRender Interactive",
+      "separator": " ",
+      "name": "V-Ray 渲染",
+      "category": "插件",
+      "description": "V-Ray 渲染（vrayRender）",
+      "command": "vrayRender"
+    },
+    {
+      "id": "a387",
+      "alias": "N",
+      "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_Shaded",
+      "separator": " ",
+      "name": "视口显示模式",
+      "category": "未列入菜单",
+      "description": "视口显示模式（SetDisplayMode）",
+      "command": "SetDisplayMode"
+    },
+    {
+      "id": "a388",
+      "alias": "ESS",
+      "macro": "! _ExtractLineTypeSegments",
+      "separator": " ",
+      "name": "提取线型线段",
+      "category": "曲线",
+      "description": "提取线型线段（ExtractLineTypeSegments）",
+      "command": "ExtractLineTypeSegments"
+    },
+    {
+      "id": "a389",
+      "alias": "ESOP",
+      "macro": "EnscapeOpenGeneralSettingsCommand",
+      "separator": " ",
+      "name": "Enscape 设置",
+      "category": "插件",
+      "description": "Enscape 设置（EnscapeOpenGeneralSettingsCommand）",
+      "command": "EnscapeOpenGeneralSettingsCommand"
+    },
+    {
+      "id": "a390",
+      "alias": "EOP",
+      "macro": "EnscapeOpenGeneralSettingsCommand",
+      "separator": " ",
+      "name": "Enscape 设置",
+      "category": "插件",
+      "description": "Enscape 设置（EnscapeOpenGeneralSettingsCommand）",
+      "command": "EnscapeOpenGeneralSettingsCommand"
+    },
+    {
+      "id": "a391",
+      "alias": "MC",
+      "macro": "_MergeCoplanarFace",
+      "separator": " ",
+      "name": "合并共面面",
+      "category": "实体",
+      "description": "合并共面面（MergeCoplanarFace）",
+      "command": "MergeCoplanarFace"
+    },
+    {
+      "id": "a392",
+      "alias": "MCC",
+      "macro": "_MergeAllCoplanarFaces",
+      "separator": " ",
+      "name": "合并所有共面面",
+      "category": "实体",
+      "description": "合并所有共面面（MergeAllCoplanarFaces）",
+      "command": "MergeAllCoplanarFaces"
+    },
+    {
+      "id": "a393",
+      "alias": "EED",
+      "macro": "_ExtrudeSubD",
+      "separator": " ",
+      "name": "挤出 SubD",
+      "category": "SubD",
+      "description": "挤出 SubD（ExtrudeSubD）",
+      "command": "ExtrudeSubD"
+    },
+    {
+      "id": "a394",
+      "alias": "A1",
+      "macro": "_Isometric _NE",
+      "separator": " ",
+      "name": "等轴测视图",
+      "category": "视图",
+      "description": "等轴测视图（Isometric）",
+      "command": "Isometric"
+    },
+    {
+      "id": "a395",
+      "alias": "A2",
+      "macro": "_Isometric _NW",
+      "separator": " ",
+      "name": "等轴测视图",
+      "category": "视图",
+      "description": "等轴测视图（Isometric）",
+      "command": "Isometric"
+    },
+    {
+      "id": "a396",
+      "alias": "A3",
+      "macro": "_Isometric _SE",
+      "separator": " ",
+      "name": "等轴测视图",
+      "category": "视图",
+      "description": "等轴测视图（Isometric）",
+      "command": "Isometric"
+    },
+    {
+      "id": "a397",
+      "alias": "A4",
+      "macro": "_Isometric _SW",
+      "separator": " ",
+      "name": "等轴测视图",
+      "category": "视图",
+      "description": "等轴测视图（Isometric）",
+      "command": "Isometric"
+    },
+    {
+      "id": "a398",
+      "alias": "R1",
+      "macro": "! _vrayRender Interactive",
+      "separator": " ",
+      "name": "V-Ray 渲染",
+      "category": "插件",
+      "description": "V-Ray 渲染（vrayRender）",
+      "command": "vrayRender"
+    },
+    {
+      "id": "a399",
+      "alias": "NL",
+      "macro": "_Line _Normal _Pause",
+      "separator": " ",
+      "name": "直线",
+      "category": "曲线",
+      "description": "直线（Line）",
+      "command": "Line"
+    },
+    {
+      "id": "a400",
+      "alias": "C2",
+      "macro": "Crv2View",
+      "separator": " ",
+      "name": "双视图曲线",
+      "category": "曲线",
+      "description": "双视图曲线（Crv2View）",
+      "command": "Crv2View"
+    },
+    {
+      "id": "a401",
+      "alias": "WS",
+      "macro": "worksession",
+      "separator": " ",
+      "name": "工作组",
+      "category": "文件",
+      "description": "工作组（Worksession）",
+      "command": "worksession"
+    },
+    {
+      "id": "a402",
+      "alias": "W1",
+      "macro": "_selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _save",
+      "separator": " ",
+      "name": "全选",
+      "category": "编辑",
+      "description": "全选（SelAll）",
+      "command": "selall"
+    },
+    {
+      "id": "a403",
+      "alias": "W2",
+      "macro": "_selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _save",
+      "separator": " ",
+      "name": "全选",
+      "category": "编辑",
+      "description": "全选（SelAll）",
+      "command": "selall"
+    },
+    {
+      "id": "a404",
+      "alias": "W3",
+      "macro": "_selall _ExplodeBlock _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _Purge _save",
+      "separator": " ",
+      "name": "全选",
+      "category": "编辑",
+      "description": "全选（SelAll）",
+      "command": "selall"
+    },
+    {
+      "id": "a405",
+      "alias": "T1",
+      "macro": "! _ToSubD _Pause _D=_Yes _Enter _ExtractControlPolygon",
+      "separator": " ",
+      "name": "转换为 SubD",
+      "category": "SubD",
+      "description": "转换为 SubD（ToSubD）",
+      "command": "ToSubD"
+    },
+    {
+      "id": "a406",
+      "alias": "T2",
+      "macro": "! _Explode _UnifyMeshNormals _join",
+      "separator": " ",
+      "name": "炸开",
+      "category": "编辑",
+      "description": "炸开（Explode）",
+      "command": "Explode"
+    },
+    {
+      "id": "a407",
+      "alias": "Y6",
+      "macro": "! _Split _Point",
+      "separator": " ",
+      "name": "分割",
+      "category": "编辑",
+      "description": "分割（Split）",
+      "command": "Split"
+    },
+    {
+      "id": "a408",
+      "alias": "M1",
+      "macro": "'_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines",
+      "separator": " ",
+      "name": "视口显示模式",
+      "category": "未列入菜单",
+      "description": "视口显示模式（SetDisplayMode）",
+      "command": "SetDisplayMode"
+    },
+    {
+      "id": "a409",
+      "alias": "D3",
+      "macro": "D5LiveSyncViewSyncOn",
+      "separator": " ",
+      "name": "D5 视角同步开启",
+      "category": "插件",
+      "description": "D5 视角同步开启（D5LiveSyncViewSyncOn）",
+      "command": "D5LiveSyncViewSyncOn"
+    },
+    {
+      "id": "a410",
+      "alias": "D33",
+      "macro": "D5LiveSyncViewSyncOff",
+      "separator": " ",
+      "name": "D5 视角同步关闭",
+      "category": "插件",
+      "description": "D5 视角同步关闭（D5LiveSyncViewSyncOff）",
+      "command": "D5LiveSyncViewSyncOff"
+    },
+    {
+      "id": "a411",
+      "alias": "D1",
+      "macro": "D5LiveSyncStart",
+      "separator": " ",
+      "name": "D5 同步",
+      "category": "插件",
+      "description": "D5 同步（D5LiveSyncStart）",
+      "command": "D5LiveSyncStart"
+    },
+    {
+      "id": "a412",
+      "alias": "D11",
+      "macro": "D5LiveSyncStart",
+      "separator": " ",
+      "name": "D5 同步",
+      "category": "插件",
+      "description": "D5 同步（D5LiveSyncStart）",
+      "command": "D5LiveSyncStart"
+    },
+    {
+      "id": "a413",
+      "alias": "OC",
+      "macro": "OrientCameraToSrf",
+      "separator": " ",
+      "name": "相机对齐曲面",
+      "category": "视图",
+      "description": "相机对齐曲面（OrientCameraToSrf）",
+      "command": "OrientCameraToSrf",
+      "modifiedAt": "2026-10-26T00:00:00+08:00"
+    }
+  ],
+  "txt": "YSID ToolbarReset\r\nYS '_4View ZEA\r\nV _MaxViewport\r\nB '_SetDisplayMode _Viewport=_Active _Mode=_Wireframe\r\nN1 '_SetDisplayMode _Viewport=_Active _Mode=_Shaded1\r\nM '_SetDisplayMode _Viewport=_Active _Mode=_Rendered\r\nGU ! _Gumball _Toggle\r\nHI ! _History _Record _Enter\r\nEX ! _ExtractSrf\r\nK '_Zoom\r\nKK '_Zoom _Selected\r\nSE '_SelCrv\r\nSW '_SelPt\r\nSR '_SelSrf\r\nSQ ! _SelDup\r\nH ! _Hide\r\nHH ! _Show\r\nHJ '_Invert\r\nHHH ! _ShowSelected\r\nPO ! _Points\r\nCV ! _Curve\r\nXC ! _Polyline\r\nCC ! _Line _BothSides\r\nCVV ! _InterpCrv\r\nCVVV ! _InterpcrvOnSrf\r\nFU fullscreen\r\nOP ! _Options\r\nCF ! _Divide _Pause _Length\r\nCG ! _Divide\r\nVF ! _Helix\r\nVG ! _Spiral\r\nSD ! _Lock\r\nDS ! _Unlock\r\nCU ! _Circle\r\nVC ! _Pipe _Pause _Cap=_No _Thick=_No\r\nCVB ! _TweenCurves\r\nCI ! _Ellipse\r\nCO ! _Sphere\r\nCP ! _Ellipsoid\r\nCJ ! _Rectangle\r\nCK ! _Polygon _Mode=_Inscribed\r\nCL ! _Box\r\nD ! _Scale1D\r\nDD ! _Scale2D\r\nDDD ! _Scale\r\nS ! _Sweep1\r\nSS ! _Sweep2\r\nW ! _Revolve _Pause _Pause _Pause  _Output=_Surface\r\nL ! _Loft\r\nZZ ! _Move\r\nO ! _BooleanSplit\r\nP ! _Patch\r\nU ! _Blend\r\nI ! _PlanarSrf\r\nJ ! _Join\r\nE ! _Explode\r\nY ! _Split\r\nT ! _Trim\r\nF ! _FilletEdge _Pause _P=_Yes\r\nG ! _Mirror _Copy=_Yes\r\nR ! _Rebuild\r\nXX ! _Rotate\r\nBL ! _BlendSrf\r\nFG _ExtrudeCrv\r\nX ! _SetPt\r\nWW ! _RailRevolve _S\r\nVB ! _Flip\r\nFF ! _BlendEdge _Pause _P=_Yes\r\nA ! _Project\r\nFFF ! _FilletSrf\r\nQ ! _Offset _\r\nQQ ! _OffsetSrf\r\nUU ! _BlendCrv\r\nJJ ! _Group\r\nEE ! _Ungroup\r\nYY ! _SplitEdge\r\nTT ! _MergeEdge\r\nBM ! _DraftAngleAnalysis\r\nBN ! _Zebra\r\nYU ! _ExtendSrf\r\nYK ! _SrfSeam\r\nSH ! _ShrinkTrimmedSrfToEdge\r\nBK ! _MatchSrf\r\nBJ ! _MergeSrf\r\nDF ! _Fillet _Dynamic=_Yes\r\nBZ ! _Dim\r\nFGG _ExtrudeSrf\r\nAS ! _InsertKnot\r\nSA ! _RemoveKnot\r\nZX ! _DupEdge\r\nNM ! _Intersect\r\nAR ! _ArrayPolar\r\nAT ! _Array\r\nPL ! _Plane\r\nTU ! _TurnTable\r\nUV '_SelU\r\nVU '_SelV\r\nYI ! _ExtendDynamic _Type=_Natural\r\nRR ! _FitCrv\r\nRRR ! _FitSrf\r\nJK ! _Cap\r\nBKK ! _Match\r\nOO ! _BooleanUnion\r\nBNM _ShowEdges\r\nBO ! _CageEdit\r\nZD ! _Make2D\r\nGH ! _Mirror _Pause _Y\r\nHG ! _Mirror _Pause _X\r\nAQ ! _Picture\r\nYII ! _Extend _Enter _Type=_Arc _Pause _ToPoint\r\nDFF ! _FilletCorners\r\nAA ! _Pull\r\nZXX ! _ExtractIsoCurve\r\nKL ! _CreateUVCrv\r\nLK ! _FlowAlongSrf\r\nTY ! _Untrim _KeepTrimObjects=_No\r\nWZ ! _TextObject\r\nXXX ! _Rotate3D\r\nBB ! _Copy\r\nDW ! _Orient _Pause _S _A _Copy=_Yes\r\nDWW ! _Orient3Pt _Copy=_Yes _S=_Yes\r\nLKK ! _Flow\r\nLJF ! _Twist\r\nAE ! _ArrayCrv\r\nUVN ! _MoveUVN\r\nBX ! _DimAligned\r\nBC ! _DimAngle\r\nWQ ! _Bend\r\nGR ! _Radiate\r\nDOT ! _Dot\r\nYD ! _RoundHole\r\nBOO ! _BoundingBox\r\nYP ! _Smash\r\nJE ! _JoinEdge\r\nZXXX ! _ExtractWireframe\r\nBV ! _DimRadius\r\nBVV ! _Leader\r\nUI ! _EdgeSrf\r\nJY ! _MakeUniform\r\nAQQ _SetObjectDisplayMode\r\nDE ! _ChangeDegree _Pause _Deformable=_Yes\r\nWE ! _AreaCentroid\r\nWEE ! _VolumeCentroid\r\nQQQ ! _VariableOffsetSrf\r\nYDD ! _PlaceHole\r\nQW ! _OffsetCrvOnSrf\r\nQWW ! _Fin\r\nYKK ! _CrvSeam\r\nPLL ! _SrfPt\r\nDEL ! _RemoveMultiKnot\r\nVBN ! _CurvatureGraph\r\nAW ! _ArrayLinear\r\nGRA grasshopper\r\nRX ! _SoftMove\r\nQX ! _Shear\r\nVBB ! _Dir\r\nPH ! _Smooth\r\nDJ ! _Contour\r\nRT ! _RebuildEdges\r\nDFFF ! _Chamfer\r\nXV _Between\r\nCCV ! _CurveThroughPt\r\nERT ! _ConvertToSingleSpans _I _B\r\nOOO ! _BooleanDifference\r\nKKK _DollyZoom\r\nFFFF ! _ChamferEdge _Pause _P=_Yes\r\nHO ! _HidePt\r\nHOO ! ShowPt\r\nHOP ! _InvertPt\r\nQQQQ ! _Shell\r\nCZ ! _Line _Normal\r\nCUU ! _Circle _P _V\r\nPOO ! _CrvStart\r\nLKKK ! _Splop\r\nII ! _NetworkSrf\r\nZXC ! _CrvDeviation\r\nPM '_CPlane _3Point\r\nGUU _GumballReset\r\nNO Notes\r\nQA -ViewportProperties _W _R !\r\nFE ! _FilletEdge _Edit\r\nDELL ! _RemoveAllNakedMicroEdges\r\nOV ! _OneView _Enter\r\nOVV ! _OneView _E _Enter\r\nVI -ViewCaptureToFile\r\nML ! _MeshFromLines _Pause _Pause '_SelLast _ToSubD _D=_Yes _Enter\r\nMN ! _UnifyMeshNormals\r\nMF ! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No\r\nTM ! _ExtractControlPolygon\r\nTNN ! _ToNurbs _Pause _D=_Yes _Enter _Undo _SetRedrawOff -Layer _O TN-SubD _Enter -ChangeLayer _N TN-SubD _Copy _Pause _InPlace  _ChangeToCurrentLayer -Layer _F TN-SubD _Enter _ToNurbs _Pause _D=_Yes _Enter _SetRedrawOn\r\nMDD ! _Subdivide _Pause _NoEcho _Undo _SetRedrawOff -Layer _O MD-SudD _Enter -ChangeLayer _N MD-SudD _Copy _Pause _InPlace _Subdivide _Pause Enter _ChangeToCurrentLayer -Layer _F MD-SudD _Enter _SetRedrawOn\r\nTNM ! _ToSubD _Pause _D=_Yes _Enter\r\nMQ ! _MeshPlane\r\nMW ! _MeshBox\r\nME ! _MeshCylinder _Solid=_No\r\nMR ! _MeshSphere\r\nMT ! _MeshTorus\r\nFZ ! _BackgroundBitmap _Place _Pause _Pause _Grayscale=_No !\r\nFX ! _BackgroundBitmap _Remove !\r\nFC ! _BackgroundBitmap _Move _Pause _Pause !\r\nFV ! _BackgroundBitmap _Scale _Pause _Pause _Pause !\r\nMP '_CPlane _World _Top\r\nZQ ! _MakePeriodic\r\nGHH ! _Mirror _Pause _Z\r\nXQ ! _SubDPlane\r\nXW ! _SubDBox\r\nXE ! _SubDCylinder _Solid=_No\r\nXR ! _SubDSphere\r\nXT ! _SubDTorus\r\nXY ! _MultiPipe\r\nASD ! _InsertPoint\r\nAD ! _InsertEdge _Type=_Loop\r\nAC ! _Crease\r\nRC ! _RemoveCrease\r\nSL ! _Slide\r\nBF ! _Bevel\r\nBR ! _Bridge\r\nGT ! _Reflect\r\nOFF ! _OffsetSubD _Solid=_Yes _Deletelput=_Yes\r\nJS ! _Stitch\r\nQU ! _QuadRemesh\r\nXA _SelectionFilterVertices\r\nXS _SelectionFilterEdges\r\nXD _SelectionFilterFaces\r\nXF _SelectionFilterNone\r\nTG '_SubDFaceEdgeVertexToggle\r\nFH ! _BackgroundBitmap _Visible=_No !\r\nFHH ! _BackgroundBitmap _Visible=_Yes !\r\nWB ! _PackageManager\r\nYH ! _-NamedView Save _Pause _Enter\r\nHY ! _-NamedView _Restore _Pause _Enter\r\nXCV ! _ContinueCurve\r\nDDDD ! _ScalePositions\r\n3DM ! _Rescue3dmFile\r\nSDD ! _LockViewport\r\nET SoftTransform _Enable=_No _Enter\r\nER SoftTransform\r\nName ! _NamedSelections\r\nMFF ! _3DFace _Output=_SubD  _PolygonType=_Quad _N=_No _A\r\nDZ ! _Align _Pause _ToCurve\r\nDX ! _Align _Pause _ToLine\r\nDC ! _Align _Pause _ToFitPlane\r\nDV ! _Align _Pause _ToPlane\r\nDVV ! _Align _Pause _ToPlane _3Point\r\nIO NoEcho -Options _C _S _C=_No _Enterend\r\nOI NoEcho -Options _C _S _C=_Yes _Enterend\r\nBMN ! _ShowEnds\r\nOL import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\One Line-2.0.gh\"\r\nEEE ! _ExplodeBlock\r\nKS KeyShotRender\r\nKU KeyShotUpdate\r\nSSX ! _SubDSweep2\r\nSX ! _SubDSweep1\r\nLX ! _SubDLoft\r\nMM ! _MakeSubDFriendly\r\nAV ! _AlignVertices\r\nJJJ ! _Block\r\nFUU CommandPrompt _S _T _Enter\r\nIX ! _Fill\r\nFB ! _BackgroundBitmap _Align _Pause _Pause _Pause _Pause !\r\nMG '_SetDisplayMode _Viewport=_Active _Mode=_Ghosted\r\nBCV ! _DimCurveLength\r\nTE ! _Text\r\nJB NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.2 _Enterend\r\nJM NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=1 _Enterend\r\nJN NoEcho -_DocumentProperties _Mesh _AdvancedOptions _AspectRatio=1 _Density=0.6 _Enterend\r\nKLL ! _ApplyCrv\r\nWH ! _What\r\nGI ! _GumballAlignment _CPlane\r\nGO ! _GumballAlignment _Object\r\nGP ! _GumballAlignment _World\r\nGY ! _GumballRelocate _Pause _Pause _Enter\r\nST '_SelPolySrf\r\nGF ! _RadiateFind\r\nGTT ! _RemoveSymmetry\r\nYYY ! _Intersect _Pause _SetRedrawOff '_Invert _Split '_SelPt _Enter '_Invert _Delete _SetRedrawOn\r\nRFG ! _Circle _FitPoints _Pause '_SelLast -Rebuild _D=3 _D=Yes _P _Pause _Enter _ExtrudeCrv _Pause _Solid=_No _B=_No _L=_Yes _Output=_SubD 2 _Enter\r\nPOM '_CPlane _Object\r\nDQ ! _Distribute\r\nWX ! _Revolve _Pause _Pause _Pause _Output=_SubD\r\nJPM ! _ClippingPlane\r\nSZ ShowZBuffer\r\nHP ! _HistoryPurge _A\r\nMD ! _Subdivide\r\nTN ! _ToNurbs _D=_Yes\r\nSY '_SelMesh\r\nSU '_SelSubD\r\nBFF !_SubdExpandEdges\r\nDAC DivideAlongCreases\r\nHHM ShowRenderMesh\r\nHM HideRenderMesh\r\nEM ExtractRenderMesh\r\nHF ! _Heightfield\r\nXH ! _SetPerFaceColorByFacePack\r\nXHH ! _RemovePerFaceColors _Pause _Enter\r\nXN ! _Xnurbs\r\nADD ! _Inset\r\nOK import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\Hole array-AT2.0.gh\"\r\nGH2 _NoEcho _SetRedrawOff -Squish _Enter _SplitSeams=_No _Enter  _SelLast -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn\r\nGH1 _NoEcho _SetRedrawOff -Mesh _Pause _D _A _Angle=2 _AspectRatio=1 _Enter _Enter _SelLast  -_ChangeLayer _pause  _N Mesh _Enter _SetRedrawOn\r\nGH3 _NoEcho _SetRedrawOff -_Layer _F Mesh _Enter _SetRedrawOn\r\nGH4 _NoEcho _SetRedrawOff -_Layer _O Mesh _Enter _SetRedrawOn\r\nTMM ! _Mesh\r\nM2 -Squish _Enter _SplitSeams=_No _Enter\r\nOKK import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\Hole array-AR2.0.gh\"\r\nLKJ import \"C:\\Yunshang Rhino8.0 Behaviour package(Windows)20240120\\GH\\FlowAlongSrf-2.0.gh\"\r\nZXM ! _DupMeshEdge\r\nYYYY ! _SplitDisjointMesh\r\nOPS ! _Containers\r\nBVC ! _DimVolume\r\nPP ! _PushPull\r\nYR ! _SplitRefitSurface _CreateBeziers=_Yes _Deletelput=_Yes _Pause _Pause _Degree=5\r\nACC ! _SubDCrease\r\nES EnscapeStartCommand\r\nSTL ShrinkWrap\r\nPMC ! _Hatch\r\nAM '_AutoAlignCPlane _Enabled _Enter\r\nYUU ! _ExtendTrimmedSrf\r\nRH RhinoHair\r\nCZZ ! _Line _Normal\r\nMK ! _ExtractControlPolygon\r\nPMM '_CPlane _World _Top\r\nSF SelectionFilter\r\nGXY ! _Reflect\r\nQUAD ! _QuadRemesh\r\nLL _Box\r\nCH ! _Cylinder\r\nFZZ ! _BackgroundBitmap _Grayscale=_No !\r\nJPL ! _ClippingPlane\r\nDG _Line _Normal _Pause _Pause 0.001 _NoEcho _Plane a '_SelLast 0 10 10 SetRedrawOff _SelLast '_CPlane _Object _Move v '_SelLast 0 200 _CPlane _World _Top _SelNone _SelSmall 0.01 Delete Enter SetRedrawOn\r\nS1 '_SelSubD\r\nYX .X 0\r\nCB circle\r\nAB _ApplyBoxMapping\r\nABB _MatchMapping\r\nS2 '_SelMesh\r\nSQQ '_SelBlockInstance\r\nMA _MatchProperties\r\nPU Purge\r\nVV _-ViewportProperties _Projection _Toggle _Parallel\r\nZ1 '_CPlane\r\nZ2 '_CPlane _3POINT\r\nMB _MeshBox\r\nX1 ! _-SetPt XSet=Yes YSet=No ZSet=No Alignment=World\r\nX2 ! _-SetPt XSet=No YSet=Yes ZSet=No Alignment=World\r\nX3 ! _-SetPt XSet=No YSet=No ZSet=Yes Alignment=World\r\nTC _MatchLayer\r\nS0 _Select _Pause _SelNone _-SelLayer _Pick _SelPrev _Enter _Isolate _SelNone\r\nCCC CloseCrv\r\nLA '_lasso\r\nMWW _MappingWidget\r\nE3 EnscapeEnableOrDisableCameraSyncCommand\r\nE1 EnscapeOpenMaterialEditorCommand\r\nE2 EnscapeOpenAssetLibraryBrowserCommand\r\nE4 Sun\r\nVVV _-ViewportProperties _Projection _TwoPointPerspective\r\nVVA _PerspectiveAngle\r\nGG _Slide\r\nexx _Silhouette\r\nMJ Area\r\nS4 '_SelDim\r\nNN '_SetDisplayMode _Shaded2\r\nS3 '_SelLight\r\nV1 '_SetDisplayMode _Viewport=_Active _Mode=_Arctic\r\nCD Length\r\nB1 block\r\nB2 blockmanager\r\nSTT SelText\r\nV2 '_SetDisplayMode _Viewport=_Active _Mode=_Diagram\r\nV3 '_SetDisplayMode _Viewport=_Active _Mode=_Ghosted\r\nP0 _DisableClippingPlane\r\nP9 _EnableClippingPlane\r\nCTC ChangeToCurrentLayer\r\nSC SelClippingPlane\r\nS5 '_SelLayer\r\nQ1 '_SetView _Wrold _Top\r\nQ2 '_SetView _Wrold _Left\r\nQ3 '_SetView _Wrold _Front\r\nQ11 '_SetView _Wrold _Perspective\r\nQ22 '_SetView _Wrold _Right\r\nQ33 '_SetView _Wrold _Back\r\nV5 '_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive\r\nV11 '_SetDisplayMode _Viewport=_Active _Mode=_ArcticLines\r\nV4 '_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines\r\nVRI '_SetDisplayMode _Viewport=_Active _Mode=_VRayInteractive\r\nVR _vrayRender\r\nRV !_vrayRender Interactive\r\nN '_SetDisplayMode _Viewport=_Active _Mode=_Shaded\r\nESS ! _ExtractLineTypeSegments\r\nESOP EnscapeOpenGeneralSettingsCommand\r\nEOP EnscapeOpenGeneralSettingsCommand\r\nMC _MergeCoplanarFace\r\nMCC _MergeAllCoplanarFaces\r\nEED _ExtrudeSubD\r\nA1 _Isometric _NE\r\nA2 _Isometric _NW\r\nA3 _Isometric _SE\r\nA4 _Isometric _SW\r\nR1 ! _vrayRender Interactive\r\nNL _Line _Normal _Pause\r\nC2 Crv2View\r\nWS worksession\r\nW1 _selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _save\r\nW2 _selall _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _save\r\nW3 _selall _ExplodeBlock _Isometric _SE _MaxViewport '_SetDisplayMode _Viewport=_Active _Mode=_Rendered _MergeAllCoplanarFaces _UnifyMeshNormals _Purge _save\r\nT1 ! _ToSubD _Pause _D=_Yes _Enter _ExtractControlPolygon\r\nT2 ! _Explode _UnifyMeshNormals _join\r\nY6 ! _Split _Point\r\nM1 '_SetDisplayMode _Viewport=_Active _Mode=_RenderedLines\r\nD3 D5LiveSyncViewSyncOn\r\nD33 D5LiveSyncViewSyncOff\r\nD1 D5LiveSyncStart\r\nD11 D5LiveSyncStart\r\nOC OrientCameraToSrf\r\n",
+  "updatedAt": "2026-12-02T10:01:24.757Z"
+}
