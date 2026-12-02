@@ -461,3 +461,5 @@ aside .sidebar-tools{padding-bottom:22px;margin-bottom:0}
 
 /* Five visible rows, unlimited scrollable history. */
 .title-history #versions{max-height:200px;overflow-y:auto;overflow-x:hidden}
+
+#categories .category-divider{height:1px;min-height:1px;background:#383838;margin:10px 12px;flex-shrink:0}
